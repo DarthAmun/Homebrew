@@ -1,211 +1,27 @@
 {
  "homebrews": [
   {
-   "id": "cultivator",
+   "id": "conduit",
    "system": "Pathfinder 2e",
    "type": "Class",
    "files": [
     {
+     "kind": "pdf",
+     "label": "PDF",
+     "name": "conduit.pdf",
+     "version": "22",
+     "size": 45484530,
+     "hash": "780a9defef"
+    },
+    {
      "kind": "startome",
      "label": "StarTome import",
-     "name": "cultivator-startome.json",
-     "version": "27",
-     "size": 508820,
-     "hash": "2dd5e0181a"
+     "name": "conduit-startome.json",
+     "version": "23",
+     "size": 1291037,
+     "hash": "0f500800a9"
     }
    ],
-   "history": [
-    {
-     "version": "27",
-     "date": "2026-12-22",
-     "text": "Six Strike Arts whose save only happens on a hit now name that save in their text instead of a Defense line."
-    }
-   ],
-   "sections": [
-    [
-     "design-pillars",
-     "Design pillars"
-    ],
-    [
-     "class-chassis",
-     "Class chassis"
-    ],
-    [
-     "qi-flow",
-     "Qi Flow"
-    ],
-    [
-     "techniques-and-realms",
-     "Techniques and realms"
-    ],
-    [
-     "cultivator-feats",
-     "Cultivator feats"
-    ],
-    [
-     "path-sword",
-     "Path: Sword"
-    ],
-    [
-     "path-poison",
-     "Path: Poison"
-    ],
-    [
-     "path-paper",
-     "Path: Paper"
-    ],
-    [
-     "path-ink",
-     "Path: Ink"
-    ],
-    [
-     "path-shadow",
-     "Path: Shadow"
-    ],
-    [
-     "path-meridian",
-     "Path: Meridian"
-    ],
-    [
-     "path-golden-bell",
-     "Path: Golden Bell"
-    ],
-    [
-     "path-drunken-fist",
-     "Path: Drunken Fist"
-    ],
-    [
-     "path-tribulation",
-     "Path: Tribulation"
-    ],
-    [
-     "cultivator-items",
-     "Cultivator items"
-    ],
-    [
-     "counter-techniques",
-     "Counter-techniques"
-    ],
-    [
-     "appendix-art-stat-blocks",
-     "Appendix: Art stat blocks"
-    ]
-   ],
-   "title": "Cultivator",
-   "version": "27",
-   "tagline": "A class of qi, blade and heaven.",
-   "summary": "A martial class that fights with qi techniques instead of spells. Build flow with your Forms, spend it on Arts, and break through realm after realm.",
-   "ground": "#0c5b4c",
-   "accent": "#f6e7b4",
-   "updated": "2026-12-22",
-   "facts": {
-    "Key attribute": "Wisdom",
-    "Hit Points": "8 per level",
-    "Paths": "9"
-   },
-   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M262 48 A166 166 0 1 0 352 134\" class=\"w\"/><path d=\"M268 66 A146 146 0 1 0 336 146\" class=\"f\"/><circle cx=\"270.7\" cy=\"115.7\" r=\"7\" class=\"s\"/><path d=\"M279.1 123.6 A110 110 0 0 1 302.7 160.6\" class=\"f\"/><circle cx=\"306.3\" cy=\"171.5\" r=\"7\" class=\"s\"/><path d=\"M308.6 182.8 A110 110 0 0 1 306.7 226.6\" class=\"f\"/><circle cx=\"303.4\" cy=\"237.6\" r=\"7\" class=\"s\"/><path d=\"M298.9 248.2 A110 110 0 0 1 272.2 283.0\" class=\"f\"/><circle cx=\"263.1\" cy=\"290.1\" r=\"7\" class=\"s\"/><path d=\"M253.3 296.2 A110 110 0 0 1 211.5 309.4\" class=\"f\"/><circle cx=\"200.0\" cy=\"310.0\" r=\"7\" class=\"s\"/><path d=\"M188.5 309.4 A110 110 0 0 1 146.7 296.2\" class=\"f\"/><circle cx=\"136.9\" cy=\"290.1\" r=\"7\" class=\"s\"/><path d=\"M127.8 283.0 A110 110 0 0 1 101.1 248.2\" class=\"f\"/><circle cx=\"96.6\" cy=\"237.6\" r=\"7\" class=\"s\"/><path d=\"M93.3 226.6 A110 110 0 0 1 91.4 182.8\" class=\"f\"/><circle cx=\"93.7\" cy=\"171.5\" r=\"7\" class=\"s\"/><path d=\"M97.3 160.6 A110 110 0 0 1 120.9 123.6\" class=\"f\"/><circle cx=\"129.3\" cy=\"115.7\" r=\"7\" class=\"s\"/><path d=\"M200 56 L213 82 L209 262 L191 262 L187 82Z\" /><path d=\"M200 84 L200 250\" class=\"f\"/><path d=\"M160 262 Q200 282 240 262 Q200 296 160 262Z\" class=\"s\"/><path d=\"M194 284 L194 336 L206 336 L206 284\" /><circle cx=\"200.0\" cy=\"347.0\" r=\"10\" /><path d=\"M200 357 Q188 376 200 392 M200 357 Q212 372 206 388\" class=\"f\"/></svg>",
-   "doc": "1000de36dd",
-   "artKind": "scene",
-   "art": "ce10b251ac",
-   "images": [
-    {
-     "at": "Path: Sword",
-     "name": "img-path-sword.webp",
-     "w": 1200,
-     "h": 721,
-     "hash": "7b60479f39"
-    },
-    {
-     "at": "Path: Poison",
-     "name": "img-path-poison.webp",
-     "w": 934,
-     "h": 722,
-     "hash": "5b4bdc3b8c"
-    },
-    {
-     "at": "Path: Paper",
-     "name": "img-path-paper.webp",
-     "w": 1038,
-     "h": 754,
-     "hash": "a1ef76ec62"
-    },
-    {
-     "at": "Path: Ink",
-     "name": "img-path-ink.webp",
-     "w": 1200,
-     "h": 707,
-     "hash": "5dac5deab9"
-    },
-    {
-     "at": "Path: Shadow",
-     "name": "img-path-shadow.webp",
-     "w": 1200,
-     "h": 652,
-     "hash": "ef2ae5aaf3"
-    },
-    {
-     "at": "Path: Meridian",
-     "name": "img-path-meridian.webp",
-     "w": 1011,
-     "h": 749,
-     "hash": "aa32da40c5"
-    },
-    {
-     "at": "Path: Golden Bell",
-     "name": "img-path-golden-bell.webp",
-     "w": 831,
-     "h": 752,
-     "hash": "48b277e7b6"
-    },
-    {
-     "at": "Path: Drunken Fist",
-     "name": "img-path-drunken-fist.webp",
-     "w": 907,
-     "h": 747,
-     "hash": "bff0497751"
-    },
-    {
-     "at": "Path: Tribulation",
-     "name": "img-path-tribulation.webp",
-     "w": 977,
-     "h": 758,
-     "hash": "26d832be5c"
-    },
-    {
-     "at": "Techniques and realms",
-     "name": "img-techniques-and-realms.webp",
-     "w": 1200,
-     "h": 670,
-     "hash": "a8a5ec634c"
-    },
-    {
-     "at": "The venom codex",
-     "name": "img-the-venom-codex.webp",
-     "w": 1200,
-     "h": 654,
-     "hash": "63f15840a6"
-    },
-    {
-     "at": "Heaven's Notice, the Tribulation and Tempered",
-     "name": "img-heavens-notice-the-tribulation-and-tempered.webp",
-     "w": 1200,
-     "h": 647,
-     "hash": "889011c963"
-    },
-    {
-     "at": "Poison Arts",
-     "name": "img-poison-arts.webp",
-     "w": 1200,
-     "h": 624,
-     "hash": "f9fa352d9c"
-    }
-   ]
-  },
-  {
-   "id": "conduit",
-   "system": "Pathfinder 2e",
-   "type": "Class",
-   "files": [],
    "history": [
     {
      "version": "23",
@@ -500,7 +316,548 @@
     "Domains": "16"
    },
    "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><circle cx=\"200.0\" cy=\"200.0\" r=\"186\" class=\"f\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"150\" /><circle cx=\"200.0\" cy=\"200.0\" r=\"58\" /><circle cx=\"200.0\" cy=\"200.0\" r=\"46\" class=\"f\"/><path d=\"M200.0 142.0 L200.0 65.0\" /><path d=\"M200.0 35.0 L210.5 50.0 L200.0 65.0 L189.5 50.0Z\" class=\"g\"/><path d=\"M200.0 50.0 L338.6 257.4\" class=\"f\"/><path d=\"M222.2 146.4 L251.7 75.3\" class=\"f\"/><path d=\"M257.4 46.4 L267.9 61.4 L257.4 76.4 L246.9 61.4Z\" class=\"h\"/><path d=\"M257.4 61.4 L306.1 306.1\" class=\"f\"/><path d=\"M241.0 159.0 L295.5 104.5\" /><path d=\"M306.1 78.9 L316.6 93.9 L306.1 108.9 L295.6 93.9Z\" class=\"g\"/><path d=\"M306.1 93.9 L257.4 338.6\" class=\"f\"/><path d=\"M253.6 177.8 L324.7 148.3\" class=\"f\"/><path d=\"M338.6 127.6 L349.1 142.6 L338.6 157.6 L328.1 142.6Z\" class=\"h\"/><path d=\"M338.6 142.6 L200.0 350.0\" class=\"f\"/><path d=\"M258.0 200.0 L335.0 200.0\" /><path d=\"M350.0 185.0 L360.5 200.0 L350.0 215.0 L339.5 200.0Z\" class=\"g\"/><path d=\"M350.0 200.0 L142.6 338.6\" class=\"f\"/><path d=\"M253.6 222.2 L324.7 251.7\" class=\"f\"/><path d=\"M338.6 242.4 L349.1 257.4 L338.6 272.4 L328.1 257.4Z\" class=\"h\"/><path d=\"M338.6 257.4 L93.9 306.1\" class=\"f\"/><path d=\"M241.0 241.0 L295.5 295.5\" /><path d=\"M306.1 291.1 L316.6 306.1 L306.1 321.1 L295.6 306.1Z\" class=\"g\"/><path d=\"M306.1 306.1 L61.4 257.4\" class=\"f\"/><path d=\"M222.2 253.6 L251.7 324.7\" class=\"f\"/><path d=\"M257.4 323.6 L267.9 338.6 L257.4 353.6 L246.9 338.6Z\" class=\"h\"/><path d=\"M257.4 338.6 L50.0 200.0\" class=\"f\"/><path d=\"M200.0 258.0 L200.0 335.0\" /><path d=\"M200.0 335.0 L210.5 350.0 L200.0 365.0 L189.5 350.0Z\" class=\"g\"/><path d=\"M200.0 350.0 L61.4 142.6\" class=\"f\"/><path d=\"M177.8 253.6 L148.3 324.7\" class=\"f\"/><path d=\"M142.6 323.6 L153.1 338.6 L142.6 353.6 L132.1 338.6Z\" class=\"h\"/><path d=\"M142.6 338.6 L93.9 93.9\" class=\"f\"/><path d=\"M159.0 241.0 L104.5 295.5\" /><path d=\"M93.9 291.1 L104.4 306.1 L93.9 321.1 L83.4 306.1Z\" class=\"g\"/><path d=\"M93.9 306.1 L142.6 61.4\" class=\"f\"/><path d=\"M146.4 222.2 L75.3 251.7\" class=\"f\"/><path d=\"M61.4 242.4 L71.9 257.4 L61.4 272.4 L50.9 257.4Z\" class=\"h\"/><path d=\"M61.4 257.4 L200.0 50.0\" class=\"f\"/><path d=\"M142.0 200.0 L65.0 200.0\" /><path d=\"M50.0 185.0 L60.5 200.0 L50.0 215.0 L39.5 200.0Z\" class=\"g\"/><path d=\"M50.0 200.0 L257.4 61.4\" class=\"f\"/><path d=\"M146.4 177.8 L75.3 148.3\" class=\"f\"/><path d=\"M61.4 127.6 L71.9 142.6 L61.4 157.6 L50.9 142.6Z\" class=\"h\"/><path d=\"M61.4 142.6 L306.1 93.9\" class=\"f\"/><path d=\"M159.0 159.0 L104.5 104.5\" /><path d=\"M93.9 78.9 L104.4 93.9 L93.9 108.9 L83.4 93.9Z\" class=\"g\"/><path d=\"M93.9 93.9 L338.6 142.6\" class=\"f\"/><path d=\"M177.8 146.4 L148.3 75.3\" class=\"f\"/><path d=\"M142.6 46.4 L153.1 61.4 L142.6 76.4 L132.1 61.4Z\" class=\"h\"/><path d=\"M142.6 61.4 L350.0 200.0\" class=\"f\"/><path d=\"M200 164 Q208 192 236 200 Q208 208 200 236 Q192 208 164 200 Q192 192 200 164Z\" class=\"s\"/></svg>",
-   "doc": "1f3809b1dd"
+   "doc": "1f3809b1dd",
+   "artKind": "scene",
+   "art": "dcb854f23f",
+   "images": [
+    {
+     "at": "Water domain",
+     "name": "img-water-domain.webp",
+     "w": 1200,
+     "h": 698,
+     "hash": "88e930f2e3"
+    },
+    {
+     "at": "Pools (1st, signature feature)",
+     "name": "img-pools-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 593,
+     "hash": "31b1bff2eb"
+    },
+    {
+     "at": "Water domain tree",
+     "name": "img-water-domain-tree.webp",
+     "w": 932,
+     "h": 1200,
+     "hash": "e1f222e9c6"
+    },
+    {
+     "at": "Fire domain",
+     "name": "img-fire-domain.webp",
+     "w": 961,
+     "h": 702,
+     "hash": "abc681dfc1"
+    },
+    {
+     "at": "Heat (1st, signature feature)",
+     "name": "img-heat-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 665,
+     "hash": "cbb250b13d"
+    },
+    {
+     "at": "Fire domain tree",
+     "name": "img-fire-domain-tree.webp",
+     "w": 1033,
+     "h": 1200,
+     "hash": "5e8d4dba85"
+    },
+    {
+     "at": "Sand domain",
+     "name": "img-sand-domain.webp",
+     "w": 634,
+     "h": 720,
+     "hash": "100d6bb811"
+    },
+    {
+     "at": "Sand (1st, signature feature)",
+     "name": "img-sand-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 588,
+     "hash": "c99e48a76c"
+    },
+    {
+     "at": "Sand domain tree",
+     "name": "img-sand-domain-tree.webp",
+     "w": 1017,
+     "h": 1200,
+     "hash": "f6f0b20dc8"
+    },
+    {
+     "at": "Ice domain",
+     "name": "img-ice-domain.webp",
+     "w": 1200,
+     "h": 697,
+     "hash": "a9faa21ade"
+    },
+    {
+     "at": "Formations (1st, signature feature)",
+     "name": "img-formations-1st-signature-feature.webp",
+     "w": 1192,
+     "h": 695,
+     "hash": "6300437b59"
+    },
+    {
+     "at": "Ice domain tree",
+     "name": "img-ice-domain-tree.webp",
+     "w": 967,
+     "h": 1200,
+     "hash": "51c6292fb5"
+    },
+    {
+     "at": "Gravity domain",
+     "name": "img-gravity-domain.webp",
+     "w": 931,
+     "h": 705,
+     "hash": "bf44c982c6"
+    },
+    {
+     "at": "Gravity (1st, signature feature)",
+     "name": "img-gravity-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 661,
+     "hash": "cc642f88f3"
+    },
+    {
+     "at": "Gravity domain tree",
+     "name": "img-gravity-domain-tree.webp",
+     "w": 1018,
+     "h": 1200,
+     "hash": "c6239638ee"
+    },
+    {
+     "at": "Wood domain",
+     "name": "img-wood-domain.webp",
+     "w": 641,
+     "h": 710,
+     "hash": "9c0247ecc6"
+    },
+    {
+     "at": "Grove (1st, signature feature)",
+     "name": "img-grove-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 627,
+     "hash": "31d60baba3"
+    },
+    {
+     "at": "Wood domain tree",
+     "name": "img-wood-domain-tree.webp",
+     "w": 992,
+     "h": 1200,
+     "hash": "7c32c0cef4"
+    },
+    {
+     "at": "Lightning domain",
+     "name": "img-lightning-domain.webp",
+     "w": 1200,
+     "h": 629,
+     "hash": "08db2e6d15"
+    },
+    {
+     "at": "Charge (1st, signature feature)",
+     "name": "img-charge-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 621,
+     "hash": "31fcf9643f"
+    },
+    {
+     "at": "Lightning domain tree",
+     "name": "img-lightning-domain-tree.webp",
+     "w": 1004,
+     "h": 1200,
+     "hash": "a205d72b02"
+    },
+    {
+     "at": "Time domain",
+     "name": "img-time-domain.webp",
+     "w": 522,
+     "h": 674,
+     "hash": "52ea8a380d"
+    },
+    {
+     "at": "Delay (1st, signature feature)",
+     "name": "img-delay-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 673,
+     "hash": "156911f781"
+    },
+    {
+     "at": "Time domain tree",
+     "name": "img-time-domain-tree.webp",
+     "w": 1018,
+     "h": 1200,
+     "hash": "e5feb4fe30"
+    },
+    {
+     "at": "Fate domain",
+     "name": "img-fate-domain.webp",
+     "w": 815,
+     "h": 745,
+     "hash": "3aec9d5a5d"
+    },
+    {
+     "at": "Omens (1st, signature feature)",
+     "name": "img-omens-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 654,
+     "hash": "28e307dd12"
+    },
+    {
+     "at": "Fate domain tree",
+     "name": "img-fate-domain-tree.webp",
+     "w": 978,
+     "h": 1200,
+     "hash": "441edf022f"
+    },
+    {
+     "at": "Mimic domain",
+     "name": "img-mimic-domain.webp",
+     "w": 721,
+     "h": 730,
+     "hash": "c445b8cdd0"
+    },
+    {
+     "at": "Echoes (1st, signature feature)",
+     "name": "img-echoes-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 449,
+     "hash": "adb693f83d"
+    },
+    {
+     "at": "Mimic domain tree",
+     "name": "img-mimic-domain-tree.webp",
+     "w": 966,
+     "h": 1200,
+     "hash": "eb67fea813"
+    },
+    {
+     "at": "Slime domain",
+     "name": "img-slime-domain.webp",
+     "w": 1006,
+     "h": 689,
+     "hash": "241e0ba7b1"
+    },
+    {
+     "at": "Blobs (1st, signature feature)",
+     "name": "img-blobs-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 597,
+     "hash": "43905e126b"
+    },
+    {
+     "at": "Slime domain tree",
+     "name": "img-slime-domain-tree.webp",
+     "w": 1006,
+     "h": 1200,
+     "hash": "673fc20e6a"
+    },
+    {
+     "at": "Strings domain",
+     "name": "img-strings-domain.webp",
+     "w": 575,
+     "h": 689,
+     "hash": "90bfb6aa65"
+    },
+    {
+     "at": "Strings (1st, signature feature)",
+     "name": "img-strings-1st-signature-feature.webp",
+     "w": 423,
+     "h": 726,
+     "hash": "5fce1d8de4"
+    },
+    {
+     "at": "Strings domain tree",
+     "name": "img-strings-domain-tree.webp",
+     "w": 979,
+     "h": 1200,
+     "hash": "e23ea39682"
+    },
+    {
+     "at": "Ghost domain",
+     "name": "img-ghost-domain.webp",
+     "w": 889,
+     "h": 754,
+     "hash": "7bd0beb876"
+    },
+    {
+     "at": "Shade (1st, signature feature)",
+     "name": "img-shade-1st-signature-feature.webp",
+     "w": 997,
+     "h": 686,
+     "hash": "2bcfa14021"
+    },
+    {
+     "at": "Ghost domain tree",
+     "name": "img-ghost-domain-tree.webp",
+     "w": 1019,
+     "h": 1200,
+     "hash": "53e8ec3ca4"
+    },
+    {
+     "at": "Virus domain",
+     "name": "img-virus-domain.webp",
+     "w": 947,
+     "h": 745,
+     "hash": "03f071500b"
+    },
+    {
+     "at": "Contagion (1st, signature feature)",
+     "name": "img-contagion-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 600,
+     "hash": "ab82401ea0"
+    },
+    {
+     "at": "Virus domain tree",
+     "name": "img-virus-domain-tree.webp",
+     "w": 1005,
+     "h": 1200,
+     "hash": "1e9567818c"
+    },
+    {
+     "at": "Stars domain",
+     "name": "img-stars-domain.webp",
+     "w": 616,
+     "h": 693,
+     "hash": "4800a17326"
+    },
+    {
+     "at": "Stars (1st, signature feature)",
+     "name": "img-stars-1st-signature-feature.webp",
+     "w": 1200,
+     "h": 606,
+     "hash": "67e5dd6732"
+    },
+    {
+     "at": "Stars domain tree",
+     "name": "img-stars-domain-tree.webp",
+     "w": 1061,
+     "h": 1200,
+     "hash": "d4e2ed3246"
+    },
+    {
+     "at": "Seals domain",
+     "name": "img-seals-domain.webp",
+     "w": 994,
+     "h": 726,
+     "hash": "6653b5f887"
+    },
+    {
+     "at": "Seals (1st, signature feature)",
+     "name": "img-seals-1st-signature-feature.webp",
+     "w": 750,
+     "h": 693,
+     "hash": "5b89117ed8"
+    },
+    {
+     "at": "Seals domain tree",
+     "name": "img-seals-domain-tree.webp",
+     "w": 1019,
+     "h": 1200,
+     "hash": "c928738dcd"
+    }
+   ]
+  },
+  {
+   "id": "cultivator",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [
+    {
+     "kind": "startome",
+     "label": "StarTome import",
+     "name": "cultivator-startome.json",
+     "version": "27",
+     "size": 508820,
+     "hash": "2dd5e0181a"
+    }
+   ],
+   "history": [
+    {
+     "version": "27",
+     "date": "2026-12-22",
+     "text": "Six Strike Arts whose save only happens on a hit now name that save in their text instead of a Defense line."
+    }
+   ],
+   "sections": [
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "class-chassis",
+     "Class chassis"
+    ],
+    [
+     "qi-flow",
+     "Qi Flow"
+    ],
+    [
+     "techniques-and-realms",
+     "Techniques and realms"
+    ],
+    [
+     "cultivator-feats",
+     "Cultivator feats"
+    ],
+    [
+     "path-sword",
+     "Path: Sword"
+    ],
+    [
+     "path-poison",
+     "Path: Poison"
+    ],
+    [
+     "path-paper",
+     "Path: Paper"
+    ],
+    [
+     "path-ink",
+     "Path: Ink"
+    ],
+    [
+     "path-shadow",
+     "Path: Shadow"
+    ],
+    [
+     "path-meridian",
+     "Path: Meridian"
+    ],
+    [
+     "path-golden-bell",
+     "Path: Golden Bell"
+    ],
+    [
+     "path-drunken-fist",
+     "Path: Drunken Fist"
+    ],
+    [
+     "path-tribulation",
+     "Path: Tribulation"
+    ],
+    [
+     "cultivator-items",
+     "Cultivator items"
+    ],
+    [
+     "counter-techniques",
+     "Counter-techniques"
+    ],
+    [
+     "appendix-art-stat-blocks",
+     "Appendix: Art stat blocks"
+    ]
+   ],
+   "title": "Cultivator",
+   "version": "27",
+   "tagline": "A class of qi, blade and heaven.",
+   "summary": "A martial class that fights with qi techniques instead of spells. Build flow with your Forms, spend it on Arts, and break through realm after realm.",
+   "ground": "#0c5b4c",
+   "accent": "#f6e7b4",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Wisdom",
+    "Hit Points": "8 per level",
+    "Paths": "9"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M262 48 A166 166 0 1 0 352 134\" class=\"w\"/><path d=\"M268 66 A146 146 0 1 0 336 146\" class=\"f\"/><circle cx=\"270.7\" cy=\"115.7\" r=\"7\" class=\"s\"/><path d=\"M279.1 123.6 A110 110 0 0 1 302.7 160.6\" class=\"f\"/><circle cx=\"306.3\" cy=\"171.5\" r=\"7\" class=\"s\"/><path d=\"M308.6 182.8 A110 110 0 0 1 306.7 226.6\" class=\"f\"/><circle cx=\"303.4\" cy=\"237.6\" r=\"7\" class=\"s\"/><path d=\"M298.9 248.2 A110 110 0 0 1 272.2 283.0\" class=\"f\"/><circle cx=\"263.1\" cy=\"290.1\" r=\"7\" class=\"s\"/><path d=\"M253.3 296.2 A110 110 0 0 1 211.5 309.4\" class=\"f\"/><circle cx=\"200.0\" cy=\"310.0\" r=\"7\" class=\"s\"/><path d=\"M188.5 309.4 A110 110 0 0 1 146.7 296.2\" class=\"f\"/><circle cx=\"136.9\" cy=\"290.1\" r=\"7\" class=\"s\"/><path d=\"M127.8 283.0 A110 110 0 0 1 101.1 248.2\" class=\"f\"/><circle cx=\"96.6\" cy=\"237.6\" r=\"7\" class=\"s\"/><path d=\"M93.3 226.6 A110 110 0 0 1 91.4 182.8\" class=\"f\"/><circle cx=\"93.7\" cy=\"171.5\" r=\"7\" class=\"s\"/><path d=\"M97.3 160.6 A110 110 0 0 1 120.9 123.6\" class=\"f\"/><circle cx=\"129.3\" cy=\"115.7\" r=\"7\" class=\"s\"/><path d=\"M200 56 L213 82 L209 262 L191 262 L187 82Z\" /><path d=\"M200 84 L200 250\" class=\"f\"/><path d=\"M160 262 Q200 282 240 262 Q200 296 160 262Z\" class=\"s\"/><path d=\"M194 284 L194 336 L206 336 L206 284\" /><circle cx=\"200.0\" cy=\"347.0\" r=\"10\" /><path d=\"M200 357 Q188 376 200 392 M200 357 Q212 372 206 388\" class=\"f\"/></svg>",
+   "doc": "1000de36dd",
+   "artKind": "scene",
+   "art": "ce10b251ac",
+   "images": [
+    {
+     "at": "Path: Sword",
+     "name": "img-path-sword.webp",
+     "w": 1200,
+     "h": 721,
+     "hash": "7b60479f39"
+    },
+    {
+     "at": "Path: Poison",
+     "name": "img-path-poison.webp",
+     "w": 934,
+     "h": 722,
+     "hash": "5b4bdc3b8c"
+    },
+    {
+     "at": "Path: Paper",
+     "name": "img-path-paper.webp",
+     "w": 1038,
+     "h": 754,
+     "hash": "a1ef76ec62"
+    },
+    {
+     "at": "Path: Ink",
+     "name": "img-path-ink.webp",
+     "w": 1200,
+     "h": 707,
+     "hash": "5dac5deab9"
+    },
+    {
+     "at": "Path: Shadow",
+     "name": "img-path-shadow.webp",
+     "w": 1200,
+     "h": 652,
+     "hash": "ef2ae5aaf3"
+    },
+    {
+     "at": "Path: Meridian",
+     "name": "img-path-meridian.webp",
+     "w": 1011,
+     "h": 749,
+     "hash": "aa32da40c5"
+    },
+    {
+     "at": "Path: Golden Bell",
+     "name": "img-path-golden-bell.webp",
+     "w": 831,
+     "h": 752,
+     "hash": "48b277e7b6"
+    },
+    {
+     "at": "Path: Drunken Fist",
+     "name": "img-path-drunken-fist.webp",
+     "w": 907,
+     "h": 747,
+     "hash": "bff0497751"
+    },
+    {
+     "at": "Path: Tribulation",
+     "name": "img-path-tribulation.webp",
+     "w": 977,
+     "h": 758,
+     "hash": "26d832be5c"
+    },
+    {
+     "at": "Techniques and realms",
+     "name": "img-techniques-and-realms.webp",
+     "w": 1200,
+     "h": 670,
+     "hash": "a8a5ec634c"
+    },
+    {
+     "at": "The venom codex",
+     "name": "img-the-venom-codex.webp",
+     "w": 1200,
+     "h": 654,
+     "hash": "63f15840a6"
+    },
+    {
+     "at": "Heaven's Notice, the Tribulation and Tempered",
+     "name": "img-heavens-notice-the-tribulation-and-tempered.webp",
+     "w": 1200,
+     "h": 647,
+     "hash": "889011c963"
+    },
+    {
+     "at": "Poison Arts",
+     "name": "img-poison-arts.webp",
+     "w": 1200,
+     "h": 624,
+     "hash": "f9fa352d9c"
+    }
+   ]
   },
   {
    "id": "monstrumologist",
@@ -790,5 +1147,5 @@
    "doc": "245c1e3673"
   }
  ],
- "index": "b3a3da51be"
+ "index": "0c000bf78e"
 }
