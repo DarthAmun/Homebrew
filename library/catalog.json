@@ -1,6 +1,214 @@
 {
  "homebrews": [
   {
+   "id": "soulbow",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [
+    {
+     "kind": "startome",
+     "label": "StarTome import",
+     "name": "soulbow-startome.json",
+     "version": "9.2",
+     "size": 146697,
+     "hash": "5afd39fd3b"
+    }
+   ],
+   "history": [
+    {
+     "version": "9.2",
+     "date": "2026-12-22",
+     "text": "Storm gains lightning rods, so lone targets still get arced. Bloom gains a healing blossom from Pollen Burst and Sap Arrow. The page now has its art, the feat tree as a diagram, and a StarTome import to download."
+    }
+   ],
+   "sections": [
+    [
+     "overview",
+     "Overview"
+    ],
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "class-chassis",
+     "Class chassis"
+    ],
+    [
+     "class-features",
+     "Class features"
+    ],
+    [
+     "shared-engine",
+     "Shared engine"
+    ],
+    [
+     "paths-at-a-glance",
+     "Paths at a glance"
+    ],
+    [
+     "building-a-soulbow",
+     "Building a Soulbow"
+    ],
+    [
+     "sun-path",
+     "Sun path"
+    ],
+    [
+     "storm-path",
+     "Storm path"
+    ],
+    [
+     "frost-path",
+     "Frost path"
+    ],
+    [
+     "iron-path",
+     "Iron path"
+    ],
+    [
+     "bloom-path",
+     "Bloom path"
+    ],
+    [
+     "soulbow-feat-tree",
+     "Soulbow feat tree"
+    ],
+    [
+     "soulbow-items",
+     "Soulbow items"
+    ],
+    [
+     "soulbow-archetype",
+     "Soulbow archetype"
+    ],
+    [
+     "appendix-soulbow-feat-stat-blocks",
+     "Appendix: Soulbow feat stat blocks"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Soulbow",
+   "version": "9.2",
+   "tagline": "The magic is in the draw.",
+   "summary": "A magical archer who builds tension with every draw and lets it loose in flights of arrows. No spells loaded onto arrows: the bow itself does the work.",
+   "ground": "#0f5f86",
+   "accent": "#ffe27d",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Dexterity",
+    "Hit Points": "8 per level",
+    "Paths": "5"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M150 20 Q172 40 178 62 Q300 130 300 200 Q300 270 178 338 Q172 360 150 380\" class=\"w\"/><path d=\"M164 62 Q274 134 274 200 Q274 266 164 338\" class=\"f\"/><path d=\"M152 24 L62 200 L152 376\" /><path d=\"M62 200 L372 200\" /><path d=\"M390 200 L356 184 L366 200 L356 216Z\" class=\"s\"/><path d=\"M62 200 L40 184 M76 200 L54 184 M90 200 L68 184 M62 200 L40 216 M76 200 L54 216 M90 200 L68 216\" /><path d=\"M298.0 96.0 L307.0 108.0 L298.0 120.0 L289.0 108.0Z\" class=\"g\"/><path d=\"M314.0 142.0 L323.0 154.0 L314.0 166.0 L305.0 154.0Z\" class=\"g\"/><path d=\"M314.0 234.0 L323.0 246.0 L314.0 258.0 L305.0 246.0Z\" class=\"g\"/><path d=\"M298.0 280.0 L307.0 292.0 L298.0 304.0 L289.0 292.0Z\" class=\"g\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"92\" class=\"f\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"20\" /></svg>",
+   "doc": "d60433a97e",
+   "artKind": "scene",
+   "art": "4908b1c405",
+   "images": [
+    {
+     "at": "Shared engine",
+     "name": "img-shared-engine.webp",
+     "w": 1200,
+     "h": 676,
+     "hash": "bca1e06592"
+    },
+    {
+     "at": "Sun path",
+     "name": "img-sun-path.webp",
+     "w": 1200,
+     "h": 726,
+     "hash": "cca12db96b"
+    },
+    {
+     "at": "Solar Lance",
+     "name": "img-solar-lance.webp",
+     "w": 1200,
+     "h": 624,
+     "hash": "16cc300988"
+    },
+    {
+     "at": "Storm path",
+     "name": "img-storm-path.webp",
+     "w": 1200,
+     "h": 657,
+     "hash": "b02fb45864"
+    },
+    {
+     "at": "Chain Shot",
+     "name": "img-chain-shot.webp",
+     "w": 1200,
+     "h": 613,
+     "hash": "4770a22292"
+    },
+    {
+     "at": "Frost path",
+     "name": "img-frost-path.webp",
+     "w": 1087,
+     "h": 729,
+     "hash": "d62f096f78"
+    },
+    {
+     "at": "Glacier Prison",
+     "name": "img-glacier-prison.webp",
+     "w": 848,
+     "h": 666,
+     "hash": "625908d487"
+    },
+    {
+     "at": "Iron path",
+     "name": "img-iron-path.webp",
+     "w": 1200,
+     "h": 594,
+     "hash": "bbcadf6ae6"
+    },
+    {
+     "at": "Bloom path",
+     "name": "img-bloom-path.webp",
+     "w": 1200,
+     "h": 677,
+     "hash": "491f234a7f"
+    },
+    {
+     "at": "Spore Arrow",
+     "name": "img-spore-arrow.webp",
+     "w": 1200,
+     "h": 631,
+     "hash": "58d7ba7868"
+    },
+    {
+     "at": "Soulbow feat tree",
+     "name": "img-soulbow-feat-tree.webp",
+     "w": 942,
+     "h": 1200,
+     "hash": "546be18375"
+    },
+    {
+     "at": "Soulbow items",
+     "name": "img-soulbow-items.webp",
+     "w": 1200,
+     "h": 612,
+     "hash": "d8110213f5"
+    },
+    {
+     "at": "Soulbow archetype",
+     "name": "img-soulbow-archetype.webp",
+     "w": 706,
+     "h": 753,
+     "hash": "944d16673b"
+    },
+    {
+     "at": "Plummet Shot",
+     "name": "img-plummet-shot.webp",
+     "w": 1200,
+     "h": 638,
+     "hash": "4f4965d655"
+    }
+   ]
+  },
+  {
    "id": "shaman",
    "system": "Pathfinder 2e",
    "type": "Class",
@@ -1693,104 +1901,7 @@
    },
    "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M60 172 Q200 40 340 172 Q200 292 60 172Z\" /><path d=\"M86 172 Q200 66 314 172 Q200 266 86 172Z\" class=\"f\"/><circle cx=\"200.0\" cy=\"170.0\" r=\"54\" /><path d=\"M200 118 Q222 170 200 222 Q178 170 200 118Z\" class=\"s\"/><path d=\"M88.0 129.4 L58.6 112.4\" /><path d=\"M116.0 118.6 L92.0 94.5\" /><path d=\"M144.0 109.7 L127.0 80.3\" /><path d=\"M172.0 103.2 L163.2 70.4\" /><path d=\"M200.0 100.0 L200.0 66.0\" /><path d=\"M228.0 103.2 L236.8 70.4\" /><path d=\"M256.0 109.7 L273.0 80.3\" /><path d=\"M284.0 118.6 L308.0 94.5\" /><path d=\"M312.0 129.4 L341.4 112.4\" /><path d=\"M200 300 Q130 262 46 286 L46 372 Q130 346 200 380 Q270 346 354 372 L354 286 Q270 262 200 300 L200 380\" /><path d=\"M72 302 Q130 290 178 312\" class=\"f\"/><path d=\"M328 302 Q270 290 222 312\" class=\"f\"/><path d=\"M72 320 Q130 308 178 330\" class=\"f\"/><path d=\"M328 320 Q270 308 222 330\" class=\"f\"/><path d=\"M72 338 Q130 326 178 348\" class=\"f\"/><path d=\"M328 338 Q270 326 222 348\" class=\"f\"/></svg>",
    "doc": "431d7aa320"
-  },
-  {
-   "id": "soulbow",
-   "system": "Pathfinder 2e",
-   "type": "Class",
-   "files": [],
-   "history": [
-    {
-     "version": "9.2",
-     "date": "2026-12-22",
-     "text": "Storm gains lightning rods, so lone targets still get arced. Bloom gains a healing blossom from Pollen Burst and Sap Arrow."
-    }
-   ],
-   "sections": [
-    [
-     "overview",
-     "Overview"
-    ],
-    [
-     "design-pillars",
-     "Design pillars"
-    ],
-    [
-     "class-chassis",
-     "Class chassis"
-    ],
-    [
-     "class-features",
-     "Class features"
-    ],
-    [
-     "shared-engine",
-     "Shared engine"
-    ],
-    [
-     "paths-at-a-glance",
-     "Paths at a glance"
-    ],
-    [
-     "building-a-soulbow",
-     "Building a Soulbow"
-    ],
-    [
-     "sun-path",
-     "Sun path"
-    ],
-    [
-     "storm-path",
-     "Storm path"
-    ],
-    [
-     "frost-path",
-     "Frost path"
-    ],
-    [
-     "iron-path",
-     "Iron path"
-    ],
-    [
-     "bloom-path",
-     "Bloom path"
-    ],
-    [
-     "soulbow-feat-tree",
-     "Soulbow feat tree"
-    ],
-    [
-     "soulbow-items",
-     "Soulbow items"
-    ],
-    [
-     "soulbow-archetype",
-     "Soulbow archetype"
-    ],
-    [
-     "appendix-soulbow-feat-stat-blocks",
-     "Appendix: Soulbow feat stat blocks"
-    ],
-    [
-     "sources",
-     "Sources"
-    ]
-   ],
-   "title": "Soulbow",
-   "version": "9.2",
-   "tagline": "The magic is in the draw.",
-   "summary": "A magical archer who builds tension with every draw and lets it loose in flights of arrows. No spells loaded onto arrows: the bow itself does the work.",
-   "ground": "#0f5f86",
-   "accent": "#ffe27d",
-   "updated": "2026-12-22",
-   "facts": {
-    "Key attribute": "Dexterity",
-    "Hit Points": "8 per level",
-    "Paths": "5"
-   },
-   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M150 20 Q172 40 178 62 Q300 130 300 200 Q300 270 178 338 Q172 360 150 380\" class=\"w\"/><path d=\"M164 62 Q274 134 274 200 Q274 266 164 338\" class=\"f\"/><path d=\"M152 24 L62 200 L152 376\" /><path d=\"M62 200 L372 200\" /><path d=\"M390 200 L356 184 L366 200 L356 216Z\" class=\"s\"/><path d=\"M62 200 L40 184 M76 200 L54 184 M90 200 L68 184 M62 200 L40 216 M76 200 L54 216 M90 200 L68 216\" /><path d=\"M298.0 96.0 L307.0 108.0 L298.0 120.0 L289.0 108.0Z\" class=\"g\"/><path d=\"M314.0 142.0 L323.0 154.0 L314.0 166.0 L305.0 154.0Z\" class=\"g\"/><path d=\"M314.0 234.0 L323.0 246.0 L314.0 258.0 L305.0 246.0Z\" class=\"g\"/><path d=\"M298.0 280.0 L307.0 292.0 L298.0 304.0 L289.0 292.0Z\" class=\"g\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"92\" class=\"f\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"20\" /></svg>",
-   "doc": "d60433a97e"
   }
  ],
- "index": "348f946fcc"
+ "index": "ee7e2e7cf4"
 }

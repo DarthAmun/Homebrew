@@ -1,0 +1,4038 @@
+{
+ "version": 2,
+ "app": "startome",
+ "type": "homebrew",
+ "exportedAt": "2026-11-15T12:00:00.000Z",
+ "rules": [
+  {
+   "id": "3de6b41a-a93d-54c7-9e6b-733f19448cee",
+   "origin": "user",
+   "kind": "class",
+   "game": "pf2e",
+   "name": "Soulbow",
+   "sortName": "soulbow",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "The Soulbow is a magical archer class: its magic lives in the draw and the flight, not in spells loaded onto arrows. This draft holds the shared engine, five element paths (Sun, Storm, Frost, Iron and Bloom), a shared feat tree and the class items.\n\n### Design pillars\n\nThe Soulbow is a martial archer whose power comes from charged shots, not from spell slots or a higher attack bonus.\n\n- **The bow is the soul.** You bind your soul into one bow, your soulbow. Tension, Loose and flights only work with it.\n- **Draw and release.** You build Tension with Draw Taut. Your next attack or flight with the soulbow releases all of it: a huge effect if it lands, a small one if it doesn't.\n- **Flights, not spells.** Flights are what your soulbow fires instead of a plain arrow: a beam of sunlight, an arrow that bursts, a chain of lightning. Each is one action, and the more Tension you release into it, the more it does.\n- **A miss still counts.** Every flight has a glancing effect, so a big release that misses still does something small that fits the flight.\n- **Five elements, each with a twist.** Sun (fire), Storm (air), Frost (water), Iron (metal) and Bloom (wood). The engine is shared; the content isn't.\n\n**What it is not**\n\n- Not a spell glued to an arrow. A path can deal fire, but the fire comes from what the soulbow fires, never from a \"cast *fireball*, then shoot\" step.\n- Not a Fighter or Gunslinger subclass. Accuracy stays on the Ranger track; the extra power comes from Tension.\n- Not the Ranger. No Hunt Prey, no animal companion, no warden spells.\n- Not the Kineticist with a bow. The element sets the flavor and the damage type, but everything runs on Tension and your soulbow: no impulses, no kinetic gate, no aura.\n\n**Chassis comparison (Archives of Nethys)**\n\n| Class or spell | What we take | What we leave |\n| --- | --- | --- |\n| [Ranger](https://2e.aonprd.com/Classes.aspx?ID=9) | Weapon track (expert 5th, master 13th), weapon specialization at 7th and 15th | Hunt Prey, 10 HP, medium armor, legendary Perception and Reflex |\n| [Kineticist](https://2e.aonprd.com/Classes.aspx?ID=23) | Class DC track (expert 7th, master 15th, legendary 19th), magic that isn't spells | Constitution key, overflow, aura |\n| [Fighter](https://2e.aonprd.com/Classes.aspx?ID=35) | Damage benchmark for martial Strikes (weapon mastery at 5th, specialization at 7th) | Its accuracy |\n| [Disintegrate](https://2e.aonprd.com/Spells.aspx?ID=1492) | Benchmark for an attack roll that lands one huge hit | Spell slots |\n| [Fireball](https://2e.aonprd.com/Spells.aspx?ID=119) | Benchmark for area flights (6d6 at rank 3, +2d6 per rank) | Spell slots |\n| Gunslinger | Nothing on purpose: its weapon accuracy is too high for a class with Tension on top | Everything |\n\n### Class chassis\n\nThe Soulbow has 8 Hit Points per level, Dexterity as its key attribute, the Ranger's weapon track and the Kineticist's class DC track.\n\n- **Key attribute:** Dexterity\n- **Hit Points:** 8 plus your Constitution modifier per level\n- **Perception:** expert\n- **Saving throws:** Fortitude trained, Reflex expert, Will expert\n- **Skills:** trained in Acrobatics and your path's skill, plus a number of skills equal to 3 plus your Intelligence modifier\n- **Attacks:** trained in simple weapons, martial weapons and unarmed attacks\n- **Defenses:** trained in light armor and unarmored defense\n- **Class DC:** trained in Soulbow class DC\n- **Soulbow:** during your daily preparations, you bind your soul to one bow (any weapon in the bow group, such as a shortbow, a longbow or their composite versions; never a crossbow). Draw Taut, Loose and flights work only with your soulbow. Runes on it work as normal. If it's lost or destroyed, you bind a new bow during your next daily preparations.\n\n| Level | Class features |\n| --- | --- |\n| 1 | Ancestry and background, attribute boosts, initial proficiencies, path, soulbow, Draw Taut and Tension, Loose, flights, Soulbow feat |\n| 2 | Soulbow feat, skill feat |\n| 3 | General feat, skill increase, Fortitude Expertise, path feature |\n| 4 | Soulbow feat, skill feat |\n| 5 | Attribute boosts, ancestry feat, skill increase, Weapon Expertise, path flight |\n| 6 | Soulbow feat, skill feat |\n| 7 | General feat, skill increase, Soulbow Expertise, Tempered Reflexes, Weapon Specialization, 2 tension dice per Tension, path feature |\n| 8 | Soulbow feat, skill feat |\n| 9 | Ancestry feat, skill increase, Ready String, path flight, path feature |\n| 10 | Attribute boosts, Soulbow feat, skill feat |\n| 11 | General feat, skill increase, Light Armor Expertise, Perception Mastery, Resolve, path feature |\n| 12 | Soulbow feat, skill feat |\n| 13 | Ancestry feat, skill increase, Weapon Mastery, 3 tension dice per Tension |\n| 14 | Soulbow feat, skill feat |\n| 15 | Attribute boosts, general feat, skill increase, Greater Weapon Specialization, Soulbow Mastery, path feature |\n| 16 | Soulbow feat, skill feat |\n| 17 | Ancestry feat, skill increase, Light Armor Mastery |\n| 18 | Soulbow feat, skill feat |\n| 19 | General feat, skill increase, Soulbow Legend, path apex |\n| 20 | Attribute boosts, Soulbow feat, skill feat |\n\nProficiency increases: weapons expert at 5th and master at 13th; class DC expert at 7th, master at 15th and legendary at 19th; armor expert at 11th and master at 17th; Fortitude expert at 3rd; Reflex master at 7th; Will and Perception master at 11th.\n\n> [!note] Weapon Expertise\n> A Soulbow's Weapon Expertise (5th) also grants the critical specialization effects of the bow group with the soulbow.\n\n### Building a Soulbow\n\nA Soulbow is built around Dexterity, a bow that fits the path's range, and a first feat that supports the path's rhythm.\n\n- **Attributes:** Dexterity first (attacks, Reflex, class DC). Then Constitution (8 Hit Points and light armor) and Wisdom (Perception and Will). With a composite bow, a little Strength adds damage.\n- **Bow:** the longbow (1d8, 100-foot range increment) suits most paths. Its volley 30 feet trait gives a –2 penalty against targets within 30 feet; a Soulbow who fights close takes the shortbow (1d6, 60-foot range increment). Sun's beams don't use the bow's range, so the longbow costs Sun nothing.\n- **Skills:** Acrobatics and your path's skill come free. Athletics suits Iron, Religion comes with Sun.\n- **Armor:** light armor; leather or studded leather until you can afford better.\n\n| Path | Suggested 1st-level feat | Plays like |\n| --- | --- | --- |\n| Sun | Sparing Shot | Saves up for wide beams; light and anti-undead |\n| Storm | Clean Release | Spreads lightning across the field |\n| Frost | Hunter's Breath | Freezes the front line in place |\n| Iron | Hunter's Breath | One slow, huge shot every other turn |\n| Bloom | Hunter's Breath | Heals allies and weakens foes with spores |\n\n**A sample 1st-level turn (Sun, longbow):** Turn 1: Draw Taut, Draw Taut, Stride to get a clear line past your allies. Turn 2: Draw Taut, Solar Lance at full draw (a 60-foot beam, 15 feet wide, 3d8 fire with a basic Reflex save, dazzling those who fail), Strike at 0 Tension.\n\n### Feat tree\n\nAll paths share one feat tree with three branches and a root: 37 feats, of which you pick 11 (at 1st, 2nd, 4th and every even level after that). Prerequisites stay inside a branch; the root feats need nothing. Full stat blocks are in the appendix.\n\n| Level | Draw (tempo) | Release (striker) | Fletching (controller) | Root |\n| --- | --- | --- | --- | --- |\n| 1 | {{feat: Hunter's Breath}}: +1 Tension at initiative with Perception | {{feat: Clean Release}}: full-draw Strikes ignore concealment | {{feat: Sparing Shot}}: leave one creature out of a save flight | {{feat: Bound to the String}}: your soulbow can't be disarmed and comes when called |\n| 2 | {{feat: Unbroken Draw}}: keep Tension when stunned or paralyzed | {{feat: Patient Aim}}: +1 on your first release if you didn't move | {{feat: Lasting Mark}}: a rider lasts to the end of your next turn | {{feat: Windwise Archer}}: +2 to Seek and predict weather |\n| 4 | {{feat: Stepping Draw}} (Hunter's Breath or Unbroken Draw): Step and Draw Taut in 1 action | {{feat: Soul-Piercing}} (Clean Release): tension dice ignore resistance 5 | {{feat: Graze}} (Sparing Shot): glancing effects from 1 Tension |  |\n| 6 | {{feat: Deep Draw}} (Stepping Draw): 3 Tension in 2 actions | {{feat: Split Release}} (Patient Aim): Loose at two targets | {{feat: Pinpoint Rider}} (Lasting Mark): a critical hit worsens the rider's save | {{feat: Shifted Soul}}: switch a release to your path's bypass type |\n| 8 | {{feat: Reactive Draw}} (Unbroken Draw): Draw Taut as a reaction | {{feat: Heart Shot}} (Soul-Piercing): a full-draw critical hit slows | {{feat: Spreading Flight}} (Graze): a save flight's area grows 5 feet |  |\n| 10 | {{feat: Overdraw}} (Deep Draw): Tension maximum +1 | {{feat: Retrace the Shot}} (Split Release or Heart Shot): reroll a missed full draw | {{feat: Recovered Draw}} (Graze or Pinpoint Rider): keep 1 Tension when a full draw glances | {{feat: Far Soul}}: +30 feet range increment |\n| 12 | {{feat: Echoing Release}} (Reactive Draw): keep 1 Tension after a hit | {{feat: Bursting Dice}} (Soul-Piercing): highest tension dice roll again | {{feat: Curving Flight}} (Spreading Flight): flights ignore lesser cover |  |\n| 14 | {{feat: Soul Surge}} (Overdraw): 2 Tension as a free action | {{feat: Unerring Release}} (Bursting Dice): +1 on full-draw releases | {{feat: Heavy Glance}} (Recovered Draw): stronger glancing effects |  |\n| 16 | {{feat: Endless Draw}} (Echoing Release or Soul Surge): keep half your Tension on a critical hit | {{feat: Executioner's Release}} (Unerring Release): bigger dice against wounded foes | {{feat: Forked Fletching}} (Curving Flight): a full-draw hit's riders reach a second creature |  |\n| 18 | {{feat: Breath of Eternity}} (Endless Draw): start encounters with 2 more Tension | {{feat: Star-Splitter}} (Executioner's Release): extra tension bonus on a critical hit | {{feat: Near Miss}} (Heavy Glance): turn a missed full draw into a small hit |  |\n| 20 | {{feat: Bow Without End}} (Breath of Eternity): Draw Taut as a free action | {{feat: Final Arrow}} (Star-Splitter): release 2 more Tension than you have | {{feat: Soul Volley}} (Forked Fletching or Near Miss): two flights from one release |  |\n\n**How the branches play:** Draw makes the slow build faster and safer (tempo). Release turns each big shot into a surer, harder hit (striker). Fletching shapes what a flight does besides damage: cleaner areas, longer riders and better glancing effects (controller). Every path can use every branch: Sun and Bloom lean on Fletching to keep allies out of the blast and to stretch dazzled and sickened, Iron on Release, Frost and Storm on Draw to release more often.\n\n### Archetype\n\n\n\n- {{feat: Soulbow Dedication}} (2)\n- {{feat: Basic Soulbow Technique}} (4)\n- {{feat: Soulbow Resiliency}} (4)\n- {{feat: Path Initiate}} (4)\n- {{feat: Advanced Soulbow Technique}} (6)\n- {{feat: Path Adept}} (8)\n- {{feat: Taut Soul}} (10)\n\n### Items\n\n- {{item: Path Arrow}}\n- {{item: Lodestar Quiver}}\n- {{item: Overdrawn Arrow}}\n- {{item: Overdrawn Arrow (Greater)}}\n- {{item: Tensioning Rune}}\n- {{item: Tensioning Rune (Greater)}}\n\n### Benchmarks and balance notes\n\nA 3-Tension release costs four actions over two turns and is lost on a miss, so on a hit it should deal roughly what a Fighter deals with those four actions, at a 55–60% hit chance.\n\n**Official reference points**\n\n- **Fighter, 7th level:** a greatsword Strike deals 2d12 + 4 Strength + 3 weapon specialization = 20 on a hit (weapon mastery at 5th, specialization at 7th). Four actions of Strikes average roughly 37 damage with the multiple attack penalty, so a 3-Tension Loose at 7th should deal about 60–65 on a hit.\n- ***Disintegrate*:** a 2-action spell with an attack roll and a basic Fortitude save; 12d10 = 66 at rank 6 (11th level), 18d10 = 99 at rank 9 (17th level). It uses a spell slot; a Soulbow release is unlimited but costs twice the actions.\n\n**Soulbow damage on a hit** (Strike plus tension dice and bonus)\n\n| Level | Strike (longbow, approx.) | Loose, 3 Tension | d10 flight, 3 Tension | d8 flight, 3 Tension | Iron Loose at maximum |\n| --- | --- | --- | --- | --- | --- |\n| 1st | 4.5 | 24 | 21 | 18 | 4 Tension: 25 |\n| 4th | 9 | 34.5 | 31.5 | 28.5 | 4 Tension: 38.5 |\n| 7th | 11 | 59 | 53 | 47 | 4 Tension: 66 |\n| 10th | 11 | 65 | 59 | 53 | 4 Tension: 75 |\n| 13th | 16.5 | 93 | 84 | 75 | 5 Tension: 119 |\n| 16th | 19.5 | 102 | 93 | 84 | 5 Tension: 134 |\n| 19th | 24 | 109.5 | 100.5 | 91.5 | 5 Tension: 147.5 |\n\nStrike values assume striking at 4th, greater striking at 12th and major striking at 19th, weapon specialization, and no attribute to damage; they're approximate. A release never rolls more than 9 tension dice. A critical hit doubles all of it.\n\n**Open questions**\n\n- [ ] Iron from 13th: 119–148 on a hit for six actions. Playtest; Weight could add half your level instead.\n- [ ] Critical hits: a full-draw crit doubles up to 9d12 + 27 and can delete a boss. Watch it.\n- [ ] Glancing effects are small by design. Graze (4th) lowers the threshold to 1 Tension and Heavy Glance (14th) adds the tension bonus; check that a missed full draw still stings.\n- [ ] Overdraw feat on Iron: maximum 5, then 6 from 11th. A 6-Tension Loose at 19th adds three times your level in flat damage. Playtest or cap Iron at 5.\n- [ ] Softening misses: Retrace the Shot, Recovered Draw, Near Miss, the lodestar quiver and every Glancing entry. Together they may take too much risk out of the class.\n- [ ] Sun: scorching light and White Sun ignore fire resistance for free (the official Overwhelming Energy costs a 10th-level feat and an action). Dawn's Mercy heals a whole beam; Crown of Noon adds about 27 free damage per round.\n- [ ] Storm: every flight arcs, Chain Shot up to three times (four with Branching Tempest), and Storm Front chooses its targets. Compare with Sun in play.\n- [ ] Frost: rime lasts the whole fight; Glacier Prison's restrained has no incapacitation trait.\n- [ ] Bloom: Pollen Burst and Sap Arrow against the official *heal*; is Bloom the best healer by too wide a margin?\n- [ ] Soul Volley (20th): two flights from one release, once per encounter. Playtest.\n- [ ] Check the names Soulbow, Loose, Flight (trait), Fletching (trait) and the new flight and feat names against StarTome.\n\n**Not drafted yet:** path-specific feats (only where a good idea comes naturally), creature versions.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "facts": {
+    "HP per level": 8,
+    "Key attribute": "Dexterity",
+    "Perception": "Expert (Master at 11)",
+    "Fortitude": "Trained (Expert at 3)",
+    "Reflex": "Expert (Master at 7)",
+    "Will": "Expert (Master at 11)",
+    "Trained skills": "Acrobatics and your path's skill, plus 3 + your Intelligence modifier"
+   },
+   "features": [
+    {
+     "level": 1,
+     "name": "Soulbow Bond"
+    },
+    {
+     "level": 1,
+     "name": "Soulbow Path"
+    },
+    {
+     "level": 1,
+     "name": "Tension"
+    },
+    {
+     "level": 1,
+     "name": "Flights"
+    },
+    {
+     "level": 3,
+     "name": "Fortitude Expertise"
+    },
+    {
+     "level": 3,
+     "name": "Path Feature"
+    },
+    {
+     "level": 5,
+     "name": "Path Flight"
+    },
+    {
+     "level": 5,
+     "name": "Weapon Expertise"
+    },
+    {
+     "level": 7,
+     "name": "Path Feature"
+    },
+    {
+     "level": 7,
+     "name": "Soulbow Expertise"
+    },
+    {
+     "level": 7,
+     "name": "Tempered Reflexes"
+    },
+    {
+     "level": 7,
+     "name": "Tension Dice"
+    },
+    {
+     "level": 7,
+     "name": "Weapon Specialization"
+    },
+    {
+     "level": 9,
+     "name": "Path Feature"
+    },
+    {
+     "level": 9,
+     "name": "Path Flight"
+    },
+    {
+     "level": 9,
+     "name": "Ready String"
+    },
+    {
+     "level": 11,
+     "name": "Path Feature"
+    },
+    {
+     "level": 11,
+     "name": "Light Armor Expertise"
+    },
+    {
+     "level": 11,
+     "name": "Perception Mastery"
+    },
+    {
+     "level": 11,
+     "name": "Resolve"
+    },
+    {
+     "level": 13,
+     "name": "Tension Dice"
+    },
+    {
+     "level": 13,
+     "name": "Weapon Mastery"
+    },
+    {
+     "level": 15,
+     "name": "Path Feature"
+    },
+    {
+     "level": 15,
+     "name": "Greater Weapon Specialization"
+    },
+    {
+     "level": 15,
+     "name": "Soulbow Mastery"
+    },
+    {
+     "level": 17,
+     "name": "Light Armor Mastery"
+    },
+    {
+     "level": 19,
+     "name": "Path Apex"
+    },
+    {
+     "level": 19,
+     "name": "Soulbow Legend"
+    }
+   ]
+  },
+  {
+   "id": "2ce68a7a-e84f-5099-a5eb-4a849f7f4bf7",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Draw Taut",
+   "sortName": "draw taut",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "concentrate",
+    "manipulate",
+    "soulbow"
+   ],
+   "description": "*Soulbow class action*\n\nYou pull the string back and pour your soul into it. You gain 1 Tension, up to your maximum. Draw Taut doesn't have the attack trait, so it doesn't count toward your multiple attack penalty.\n\n*Name note:* not \"Draw\", because drawing a weapon is already an Interact use in the core rules.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-action"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You're wielding your soulbow"
+  },
+  {
+   "id": "38b74a5b-0279-5ce6-a1b7-2d2985f5e3c5",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Loose",
+   "sortName": "loose",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "soulbow"
+   ],
+   "description": "*Soulbow class action*\n\nYou let the whole draw go in one plain, brutal shot. Make a Strike with your soulbow. On a hit, add your tension dice as d12s of the bow's damage type, plus your tension bonus. At 1st level that's 1d12 per Tension released, so 3d12 at full draw. Loose has no rider and no glancing effect: it's the most raw damage you have, and the purest gamble.\n\n*Name note:* not \"Release\", because that's a basic action in the core rules.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-action"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You're wielding your soulbow and have at least 1 Tension"
+  },
+  {
+   "id": "3f8f0870-c530-551b-a330-3c8df9ebe365",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Solar Lance",
+   "sortName": "solar lance",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "fire",
+    "flight",
+    "light",
+    "magical",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 1st level · Sun path*\n\n**Area** beam (60-foot line, 5 feet wide); **Defense** basic Reflex save against your class DC; **Damage** d8 fire per tension die, plus your tension bonus\n\nYou fire a lance of sunlight instead of an arrow, and it burns everything in its path, friend or foe.\n\n**1+ Tension** Each creature in the area takes the damage.\n\n**2 Tension** The beam is 10 feet wide.\n\n**3 Tension** The beam is 15 feet wide. A creature that fails its save is also dazzled until the start of your next turn.\n\n**Glancing** The glare lingers: one creature of your choice in the area is dazzled until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You have at least 1 Tension"
+  },
+  {
+   "id": "be616e3e-951a-54bb-beb2-514265a3f96b",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Sunburst Arrow",
+   "sortName": "sunburst arrow",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "fire",
+    "flight",
+    "magical",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 1st level · Sun path*\n\n**Damage** d10 fire per tension die, plus your tension bonus, to the target; d6 fire splash per tension die to the others\n\nMake a Strike with your soulbow. The arrowhead holds a spark of the sun that bursts when it strikes.\n\n**1+ Tension** On a hit, the target takes the damage, and each other creature within 5 feet of the target takes the splash, with a basic Reflex save against your class DC.\n\n**2 Tension** The blast reaches each other creature within 10 feet of the target.\n\n**3 Tension** The blast reaches each other creature within 15 feet of the target. The target and each creature that fails its save are also dazzled until the start of your next turn.\n\n**Glancing** The arrow bursts as it passes: the target takes 1d6 fire damage per Tension you released.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "2ebdd6f0-bf70-51dc-889a-98dc5cc060b8",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Searing Glare",
+   "sortName": "searing glare",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "fire",
+    "flight",
+    "light",
+    "magical",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 5th level · Sun path*\n\n**Damage** d8 fire per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. The arrow trails a flare of noon light into the target's eyes.\n\n**1+ Tension** On a hit, the target takes the damage and is dazzled until the end of your next turn. Until then, it sheds bright light in a 10-foot radius, can't be concealed, hidden or undetected to creatures that can see that light, and can't Hide.\n\n**2 Tension** The dazzled condition and the light last 1 minute.\n\n**3 Tension** The target must also succeed at a Fortitude save against your class DC or be blinded until the start of your next turn (until the end of its next turn on a critical failure).\n\n**Glancing** The flare still catches the target's eyes: it's dazzled until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "8f2eb875-9185-570e-80f0-5f36398b02bc",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Dawn's Mercy",
+   "sortName": "dawn's mercy",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "fire",
+    "flight",
+    "healing",
+    "light",
+    "magical",
+    "soulbow",
+    "vitality"
+   ],
+   "description": "*Soulbow flight · 9th level · Sun path*\n\n**Area** beam (60-foot line, 5 feet wide); **Defense** basic Reflex save against your class DC (enemies only); **Damage** d6 fire per tension die to enemies; allies regain d6 Hit Points per tension die\n\nYou fire a beam of dawn light that scorches your enemies and mends your allies. It's the one Sun flight you can safely fire through your friends.\n\n**1+ Tension** Each enemy in the area takes the damage; undead take vitality damage instead of fire. Each ally in the area regains Hit Points equal to the healing roll.\n\n**2 Tension** The beam is 10 feet wide.\n\n**3 Tension** The beam is 15 feet wide, and each ally in the area also gains temporary Hit Points equal to your tension bonus for 1 minute.\n\n**Glancing** If at least one enemy was in the area and none of them failed its save, the warmth stays with your allies: each ally in the area gains a +1 status bonus to saving throws until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You have at least 1 Tension"
+  },
+  {
+   "id": "85303a70-3cc8-57c5-a4fd-8cc166c65694",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Chain Shot",
+   "sortName": "chain shot",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "air",
+    "attack",
+    "electricity",
+    "flight",
+    "magical",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 1st level · Storm path*\n\n**Damage** d10 electricity per tension die, plus your tension bonus, to the target; d6 electricity splash per tension die to each arc\n\nMake a Strike with your soulbow. Lightning rides the arrow and leaps on when it strikes.\n\n**1+ Tension** On a hit, the target takes the damage, and the lightning arcs once.\n\n**2 Tension** The lightning arcs up to twice.\n\n**3 Tension** The lightning arcs up to three times, and each arc can jump 20 feet instead of 10.\n\n**Glancing** The lightning grounds beside the target: one creature of your choice within 10 feet of the target, other than the target, takes 1d6 electricity damage per Tension you released, with a basic Reflex save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "f8f6c45d-7b0f-565c-b0a3-4a43a1ea66c6",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Thunderclap Arrow",
+   "sortName": "thunderclap arrow",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "air",
+    "attack",
+    "electricity",
+    "flight",
+    "magical",
+    "sonic",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 1st level · Storm path*\n\n**Damage** d8 electricity per tension die, plus your tension bonus; arc d6 electricity splash per tension die\n\nMake a Strike with your soulbow. The arrow breaks the air on impact with a clap of thunder.\n\n**1+ Tension** On a hit, the target takes the damage and is pushed 5 feet away from you.\n\n**2 Tension** The push is 10 feet.\n\n**3 Tension** The push is 15 feet. After the push, the target must succeed at a Fortitude save against your class DC or be knocked prone.\n\n**Glancing** The thunder still rolls over the target: it's deafened until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "abc6a6f7-d2a6-5f25-8edb-6e24bc1c6c4c",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Storm Front",
+   "sortName": "storm front",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "air",
+    "electricity",
+    "flight",
+    "magical",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 5th level · Storm path*\n\n**Area** 10-foot burst within your bow's first range increment; **Defense** basic Reflex save against your class DC; **Damage** d8 electricity per tension die, plus your tension bonus; arc d6 electricity splash per tension die to one creature outside the area\n\nYou fire into the sky, and lightning strikes down on the creatures you pick out below. The flight affects only the creatures in the area that you choose.\n\n**1+ Tension** Each creature you choose in the area takes the damage.\n\n**2 Tension** The burst is 15 feet.\n\n**3 Tension** The burst is 20 feet. A creature that fails its save also can't use reactions until the start of your next turn.\n\n**Glancing** The thunder rattles them: one creature you chose in the area can't use reactions until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You have at least 1 Tension"
+  },
+  {
+   "id": "e75067f3-6e4e-5afd-816a-994a8cb5580d",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Ride the Lightning",
+   "sortName": "ride the lightning",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "air",
+    "attack",
+    "electricity",
+    "flight",
+    "magical",
+    "soulbow",
+    "teleportation"
+   ],
+   "description": "*Soulbow flight · 9th level · Storm path*\n\n**Damage** d10 electricity per tension die, plus your tension bonus; arc d6 electricity splash per tension die\n\nMake a Strike with your soulbow, then ride the bolt you left in the air.\n\n**1+ Tension** On a hit, the target takes the damage. Then you can Step.\n\n**2 Tension** Instead of Stepping, you can teleport up to 15 feet to an unoccupied space you can see, or to an unoccupied space next to one of your lightning rods within 60 feet.\n\n**3 Tension** You can teleport up to 30 feet instead, and the lightning arcs one extra time.\n\n**Glancing** You still ride the spark: you can Step.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "c0a4cfc2-23f3-5c19-b81c-90ac11c15169",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Rime Shot",
+   "sortName": "rime shot",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "cold",
+    "flight",
+    "magical",
+    "soulbow",
+    "water"
+   ],
+   "description": "*Soulbow flight · 1st level · Frost path*\n\n**Damage** d10 cold per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. The arrow freezes whatever it touches.\n\n**1+ Tension** On a hit, the target takes the damage, and its rime increases by 1.\n\n**2 Tension** Its rime increases by 2 instead.\n\n**3 Tension** Its rime increases by 3 instead.\n\n**Glancing** Frost still settles on the target: its rime increases by 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "292b4aaf-51f9-5dcf-a283-0735adcaf664",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Frozen Ground",
+   "sortName": "frozen ground",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "cold",
+    "flight",
+    "magical",
+    "soulbow",
+    "water"
+   ],
+   "description": "*Soulbow flight · 1st level · Frost path*\n\n**Area** 10-foot burst within your bow's first range increment; **Defense** basic Reflex save against your class DC; **Damage** d8 cold per tension die, plus your tension bonus\n\nYou fire into the ground, and frost bursts outward and sets as ice.\n\n**1+ Tension** Each creature in the area takes the damage. The area becomes ice until the start of your next turn.\n\n**2 Tension** The ice lasts for 1 minute.\n\n**3 Tension** The burst is 15 feet. A creature that fails its save also gains rime 1 (rime 2 on a critical failure).\n\n**Glancing** The cold still bites: one creature of your choice in the area gains rime 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You have at least 1 Tension"
+  },
+  {
+   "id": "083906ca-0e2e-546e-8e27-d9706feb1a30",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Shatter Shot",
+   "sortName": "shatter shot",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "cold",
+    "flight",
+    "magical",
+    "soulbow",
+    "water"
+   ],
+   "description": "*Soulbow flight · 5th level · Frost path*\n\n**Damage** d10 cold per tension die, plus your tension bonus\n\nMake a Strike with your soulbow at a creature crusted in ice, and break the ice apart.\n\n**1+ Tension** On a hit, the target takes the damage. If it has rime, its rime ends, and it takes 1d10 additional piercing damage per rime value it had.\n\n**2 Tension** The additional damage is 1d12 per rime value instead.\n\n**3 Tension** If the target had rime 3, it must also succeed at a Fortitude save against your class DC or be slowed 1 until the end of its next turn.\n\n**Glancing** The ice cracks but holds: if the target has rime, it's off-guard until the start of your next turn; if it doesn't, it gains rime 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "6640180f-94c7-5f50-8132-6366cffa3754",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Glacier Prison",
+   "sortName": "glacier prison",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "cold",
+    "flight",
+    "magical",
+    "soulbow",
+    "water"
+   ],
+   "description": "*Soulbow flight · 9th level · Frost path*\n\n**Damage** d8 cold per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. Ice climbs from the arrow up the target's legs.\n\n**1+ Tension** On a hit, the target takes the damage, and its rime increases by 1.\n\n**2 Tension** The target must also succeed at a Fortitude save against your class DC or be immobilized until the start of your next turn.\n\n**3 Tension** On a failed save, the target is immobilized until it Escapes (DC equal to your class DC) instead. On a critical failure, it's also restrained until the end of its next turn.\n\n**Glancing** Ice still closes around the target's feet: it takes a –10-foot status penalty to its Speeds until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "64f90036-6d49-536b-9033-52f30dd58eac",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Plummet Shot",
+   "sortName": "plummet shot",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "flight",
+    "magical",
+    "metal",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 1st level · Iron path*\n\n**Damage** d10 bludgeoning per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. The arrow gains its weight mid-flight and drops onto the target like a falling anvil.\n\n**1+ Tension** On a hit, the target takes the damage and is pushed 5 feet away from you.\n\n**3 Tension** The target must also succeed at a Fortitude save against your class DC or be knocked prone.\n\n**4 Tension** The push is 10 feet, and the target takes a –2 circumstance penalty to the Fortitude save.\n\n**5 Tension** (11th level) On a failed save, the anchor also pins the target to the ground: it's prone and immobilized until the anchor is pulled out.\n\n**Glancing** The impact shakes the ground at the target's feet: it's off-guard until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "0e29abe1-4c90-5e22-9dc4-126a67a1aa83",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Settle",
+   "sortName": "settle",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "flight",
+    "magical",
+    "metal",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 1st level · Iron path*\n\n**Targets** the creature with that anchor; **Defense** basic Fortitude save against your class DC; **Damage** d8 bludgeoning per tension die, plus your tension bonus\n\nYou fire a weightless shaft into your own anchor and push all your Tension into it. It's the safe way to cash in Tension on a creature you already hit.\n\n**1+ Tension** The target takes the damage.\n\n**3 Tension** If it fails its save, it's also knocked prone.\n\n**4 Tension** It's also off-guard until the start of your next turn, as it sags under the weight.\n\n**5 Tension** (11th level) On a failure, the anchor's Speed penalty doubles until the anchor is pulled out. On a critical failure, the target is also immobilized until then.\n\n**Glancing** The anchor still drags: the target can't Step until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "One of your anchors is in a creature within your bow's range, and you have at least 1 Tension"
+  },
+  {
+   "id": "d3854d8b-d43a-5604-8231-d5df8c104a95",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Armor Breaker",
+   "sortName": "armor breaker",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "flight",
+    "magical",
+    "metal",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 5th level · Iron path*\n\n**Damage** d10 bludgeoning per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. The arrow hits like a hammer and dents whatever it strikes.\n\n**1+ Tension** On a hit, the target takes the damage and a –1 circumstance penalty to AC until the start of your next turn.\n\n**3 Tension** The penalty is –2. If the target has a raised shield, the shield also takes the damage (its Hardness applies).\n\n**4 Tension** The dent stays: while this anchor stays in the target, it keeps a –1 circumstance penalty to AC after the –2 penalty ends.\n\n**5 Tension** (11th level) The target's armor buckles: it's also clumsy 1 while the anchor stays in it (clumsy 2 on a critical hit).\n\n**Glancing** The arrow glances off and leaves a dent: the target takes a –1 circumstance penalty to AC until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "f7c83e5e-84bf-5d35-8801-6428bcee7f68",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Grounding Shot",
+   "sortName": "grounding shot",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "flight",
+    "magical",
+    "metal",
+    "soulbow"
+   ],
+   "description": "*Soulbow flight · 9th level · Iron path*\n\n**Damage** d8 bludgeoning per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. The arrow drags the target down with its weight.\n\n**1+ Tension** On a hit, the target takes the damage and a –10-foot status penalty to its Speeds until the start of your next turn. A flying target also descends 20 feet (no falling damage unless it lands on the ground).\n\n**3 Tension** While the anchor stays in the target, it can't Fly higher than 5 feet above the ground.\n\n**4 Tension** A flying target descends 40 feet instead and takes falling damage if it lands on the ground. The Speed penalty lasts while the anchor stays in it.\n\n**5 Tension** (11th level) The target must also succeed at a Fortitude save against your class DC or be immobilized until the end of your next turn (until the anchor is pulled out on a critical failure).\n\n**Glancing** The arrow's pull still catches the target: a flying target descends 10 feet.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "2802608d-155e-5c0b-b44d-5a5280eaca88",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Spore Arrow",
+   "sortName": "spore arrow",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "flight",
+    "magical",
+    "poison",
+    "soulbow",
+    "wood"
+   ],
+   "description": "*Soulbow flight · 1st level · Bloom path*\n\n**Damage** d8 poison per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. The arrowhead is a seed pod packed with spores.\n\n**1+ Tension** On a hit, the target takes the damage and must succeed at a Fortitude save against your class DC or be sickened 1.\n\n**2 Tension** The pod bursts: each enemy within 5 feet of the target also attempts the save.\n\n**3 Tension** A creature that fails the save is sickened 2 instead (sickened 3 on a critical failure).\n\n**Glancing** The pod splits as it passes: the target takes 1d6 poison damage per Tension you released.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "81981299-d884-5519-9a08-f7f13e5347f7",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Pollen Burst",
+   "sortName": "pollen burst",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "flight",
+    "healing",
+    "magical",
+    "poison",
+    "soulbow",
+    "vitality",
+    "wood"
+   ],
+   "description": "*Soulbow flight · 1st level · Bloom path*\n\n**Area** 10-foot burst within your bow's first range increment; **Defense** Fortitude save against your class DC (enemies only); **Damage** allies regain d4 Hit Points per tension die (d6 from 11th level)\n\nYou fire a flower into the middle of the fight. It bursts into a cloud that heals your allies and chokes your enemies.\n\n**1+ Tension** Each ally in the area regains the Hit Points. Each enemy in the area must succeed at the save or be sickened 1.\n\n**2 Tension** The burst is 15 feet.\n\n**3 Tension** Each ally in the area can also reduce its frightened or sickened condition by 1.\n\n**Glancing** If at least one enemy was in the area and none of them failed its save, the pollen lingers: each ally in the area gains temporary Hit Points equal to the Tension you released until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You have at least 1 Tension"
+  },
+  {
+   "id": "884f9642-a64a-538b-9d35-e0ff5c73b03f",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Briar Wall",
+   "sortName": "briar wall",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "flight",
+    "magical",
+    "soulbow",
+    "wood"
+   ],
+   "description": "*Soulbow flight · 5th level · Bloom path*\n\n**Area** 20-foot line within your bow's first range increment; **Defense** basic Reflex save against your class DC; **Damage** d8 piercing per tension die, plus your tension bonus\n\nYou fire a seed into the ground, and a hedge of briars tears up through it.\n\n**1+ Tension** Each enemy in the area takes the damage. The line becomes briars until the end of your next turn: difficult terrain, and a creature that moves into it takes piercing damage equal to your tension bonus (minimum 1).\n\n**2 Tension** The line is 30 feet, and the briars last 1 minute.\n\n**3 Tension** An enemy that fails its save is also immobilized until it Escapes (DC equal to your class DC).\n\n**Glancing** The briars still take root: they last 1 minute.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "requirements": "You have at least 1 Tension"
+  },
+  {
+   "id": "d917d2dd-8122-5043-991e-9da2e0841318",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Sap Arrow",
+   "sortName": "sap arrow",
+   "level": 0,
+   "rarity": "common",
+   "traits": [
+    "attack",
+    "flight",
+    "healing",
+    "magical",
+    "poison",
+    "soulbow",
+    "vitality",
+    "wood"
+   ],
+   "description": "*Soulbow flight · 9th level · Bloom path*\n\n**Damage** d8 poison per tension die, plus your tension bonus\n\nMake a Strike with your soulbow. The arrow drinks the target's strength and carries it to a friend.\n\n**1+ Tension** On a hit, the target takes the damage, and one ally within 30 feet of the target regains Hit Points equal to half the damage the target took.\n\n**2 Tension** The ally can also end one source of persistent damage on itself.\n\n**3 Tension** Two allies within 30 feet of the target each regain the Hit Points.\n\n**Glancing** A little sap still flows: one ally within 30 feet of the target regains 1d6 Hit Points per Tension you released.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "flight",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive"
+  },
+  {
+   "id": "1f510a4f-0cca-51eb-84d7-2aed7d2523a9",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soulbow Dedication",
+   "sortName": "soulbow dedication",
+   "level": 2,
+   "rarity": "common",
+   "traits": [
+    "archetype",
+    "dedication",
+    "multiclass"
+   ],
+   "description": "You bind your soul to one bow during your daily preparations, as a Soulbow does. You become trained in Acrobatics (or another skill if you already are) and in Soulbow class DC, with Dexterity as its key attribute. You gain Draw Taut and Loose. Your Tension maximum is 2, you roll 1 tension die per Tension at every level, and you have no tension bonus.\n\n**Special** You can't select another dedication feat until you have gained two other feats from the Soulbow archetype.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "archetype"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "archetype",
+   "cost": null,
+   "prerequisites": [
+    "Dexterity +2"
+   ]
+  },
+  {
+   "id": "600f284f-9467-55b7-b530-b0cd54a72261",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Basic Soulbow Technique",
+   "sortName": "basic soulbow technique",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "archetype"
+   ],
+   "description": "You gain a 1st- or 2nd-level Soulbow feat.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "archetype"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "archetype",
+   "cost": null,
+   "prerequisites": [
+    "Soulbow Dedication"
+   ]
+  },
+  {
+   "id": "2f8a39fa-ec06-50f8-a1e8-efac0d63090a",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soulbow Resiliency",
+   "sortName": "soulbow resiliency",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "archetype"
+   ],
+   "description": "You gain 3 extra Hit Points for each Soulbow archetype class feat you have, including feats you select later.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "archetype"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "archetype",
+   "cost": null,
+   "prerequisites": [
+    "Soulbow Dedication",
+    "a class that grants no more than 8 + your Constitution modifier Hit Points per level"
+   ]
+  },
+  {
+   "id": "8097410f-c74d-5d1f-a60c-cb2ac47624d6",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Path Initiate",
+   "sortName": "path initiate",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "archetype"
+   ],
+   "description": "Choose a path. You gain one of its 1st-level flights, with the part of its signature that flight needs (beams for Sun, arcs for Storm, rime for Frost, anchors for Iron, the spore rule for Bloom). Your flights gain the path's element trait. You don't gain the rest of the signature or the path's features.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "archetype"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "archetype",
+   "cost": null,
+   "prerequisites": [
+    "Soulbow Dedication"
+   ]
+  },
+  {
+   "id": "58135ae9-cd39-5014-84ca-9ab7bcf0f131",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Advanced Soulbow Technique",
+   "sortName": "advanced soulbow technique",
+   "level": 6,
+   "rarity": "common",
+   "traits": [
+    "archetype"
+   ],
+   "description": "You gain a Soulbow feat of up to half your level. For its prerequisites, your Soulbow level is half your character level.\n\n**Special** You can select this feat more than once. Each time, you gain another Soulbow feat.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "archetype"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "archetype",
+   "cost": null,
+   "prerequisites": [
+    "Basic Soulbow Technique"
+   ]
+  },
+  {
+   "id": "9d55046f-0732-5978-9632-2c1593988f33",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Path Adept",
+   "sortName": "path adept",
+   "level": 8,
+   "rarity": "common",
+   "traits": [
+    "archetype"
+   ],
+   "description": "You gain your path's other 1st-level flight and the rest of its signature rule (for example Sun's scorching light or Bloom's thorns against poison-immune foes). Iron's Heavy Draw raises your Tension maximum by 1 instead of setting it to 4.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "archetype"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "archetype",
+   "cost": null,
+   "prerequisites": [
+    "Path Initiate"
+   ]
+  },
+  {
+   "id": "f4651d47-65b8-5e4b-a818-b5ddaaf141fe",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Taut Soul",
+   "sortName": "taut soul",
+   "level": 10,
+   "rarity": "common",
+   "traits": [
+    "archetype"
+   ],
+   "description": "Your Tension maximum increases to 3, and you roll 2 tension dice per Tension.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "archetype"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "archetype",
+   "cost": null,
+   "prerequisites": [
+    "Soulbow Dedication"
+   ]
+  },
+  {
+   "id": "fdcdf4da-ed63-5dff-b3a5-eb68f3869713",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Hunter's Breath",
+   "sortName": "hunter's breath",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "You breathe in time with the string before the fight begins. When you roll Perception for initiative, you start the encounter with 1 Tension (2 from 9th level, with ready string).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "0d90a39f-f4aa-5e3f-bb47-593f9d543aa0",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Clean Release",
+   "sortName": "clean release",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "When you make a full-draw release with a Strike (Loose or a flight with the attack trait), you don't need to attempt the flat check against a concealed target.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "03240889-4596-5466-901b-ade5f825f92c",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Sparing Shot",
+   "sortName": "sparing shot",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "When you use a save flight, you can choose one creature in its area; the flight doesn't affect that creature. From 9th level, you can choose two.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "d6dec688-aebf-5eea-91e7-fcd96ce7e12f",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Bound to the String",
+   "sortName": "bound to the string",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "Your soulbow can't be Disarmed while you have 1 or more Tension. Once per hour, you can Interact to call your soulbow; it flies to your hand from up to 1 mile away.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "129ef01c-107c-5be0-846f-e57447f0ad42",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Unbroken Draw",
+   "sortName": "unbroken draw",
+   "level": 2,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "You don't lose Tension when you become stunned or paralyzed. You still lose it when you fall unconscious or stop wielding your soulbow.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "82c71cfa-ac8f-50a0-ae9b-376475ea1db5",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Patient Aim",
+   "sortName": "patient aim",
+   "level": 2,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "If you haven't used a move action this turn, you gain a +1 circumstance bonus to the attack roll of your first release of 2 or more Tension this turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "d02d7c48-66ad-589f-b4cb-7f0a5fa807c8",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Lasting Mark",
+   "sortName": "lasting mark",
+   "level": 2,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "When one of your flights gives a creature a condition that lasts until the start of your next turn, it lasts until the end of your next turn instead.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [],
+   "frequency": "once per round"
+  },
+  {
+   "id": "f2182f07-67b5-5990-8cad-cec677b72e83",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Windwise Archer",
+   "sortName": "windwise archer",
+   "level": 2,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "You gain a +2 circumstance bonus to Perception checks to Seek creatures within your bow's first range increment and to Survival checks to predict the weather. Strong wind doesn't give you a penalty to ranged attacks.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "e59638ad-7e2a-5e1f-865e-7296e26bbcf2",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Stepping Draw",
+   "sortName": "stepping draw",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "You Step, then Draw Taut.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": 1,
+   "prerequisites": [
+    "Hunter's Breath or Unbroken Draw"
+   ],
+   "frequency": "once per round"
+  },
+  {
+   "id": "4e35f5fb-65b6-59e5-9e08-ce8bd04ec306",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soul-Piercing",
+   "sortName": "soul-piercing",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "Your tension dice ignore 5 points of the target's resistance (10 from 12th level).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Clean Release"
+   ]
+  },
+  {
+   "id": "757cf12b-db25-5ae8-abb0-3b65aea006af",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Graze",
+   "sortName": "graze",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "Your flights' Glancing entries also happen when you released only 1 Tension.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Sparing Shot"
+   ]
+  },
+  {
+   "id": "3272f132-d7a3-5636-8813-01f453dd271a",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Deep Draw",
+   "sortName": "deep draw",
+   "level": 6,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "You pull the string all the way back in one long breath. You gain 3 Tension, up to your maximum.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": 2,
+   "prerequisites": [
+    "Stepping Draw"
+   ],
+   "frequency": "once per encounter"
+  },
+  {
+   "id": "aea6dd6d-e7ab-576e-bd64-214334760d6d",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Split Release",
+   "sortName": "split release",
+   "level": 6,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "Make two Loose Strikes against two different targets and divide your Tension between them (at least 1 each). Both use your current multiple attack penalty; it increases only after both.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": 2,
+   "prerequisites": [
+    "Patient Aim"
+   ],
+   "requirements": "You have at least 2 Tension"
+  },
+  {
+   "id": "c8a2b578-3591-5ca7-912c-89b523ec35a6",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Pinpoint Rider",
+   "sortName": "pinpoint rider",
+   "level": 6,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "When a flight with the attack trait critically hits, the target's result on any save that flight calls for is one degree of success worse.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Lasting Mark"
+   ]
+  },
+  {
+   "id": "de42765e-57ae-589a-833c-ec6f5905bf2c",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Shifted Soul",
+   "sortName": "shifted soul",
+   "level": 6,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "When you release Tension with Loose or a flight, you can change the damage type of the tension dice to your path's bypass type (listed in your path's details).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "127d8fc5-f098-5cd6-822e-20995095e98e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Reactive Draw",
+   "sortName": "reactive draw",
+   "level": 8,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "You Draw Taut.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": "reaction",
+   "prerequisites": [
+    "Unbroken Draw"
+   ],
+   "trigger": "An enemy within your bow's first range increment ends a move action"
+  },
+  {
+   "id": "1e523cbd-6203-5443-9115-f85263790bb1",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Heart Shot",
+   "sortName": "heart shot",
+   "level": 8,
+   "rarity": "common",
+   "traits": [
+    "incapacitation",
+    "release",
+    "soulbow"
+   ],
+   "description": "When you critically hit with a full-draw release, the target must succeed at a Fortitude save against your class DC or be slowed 1 until the end of its next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Soul-Piercing"
+   ]
+  },
+  {
+   "id": "de5aa050-db88-5eb4-af2f-4b5651ccbc18",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Spreading Flight",
+   "sortName": "spreading flight",
+   "level": 8,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "When you use a save flight, increase its area by 5 feet: a burst's radius, an emanation's radius or a line's width.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Graze"
+   ],
+   "frequency": "once per round"
+  },
+  {
+   "id": "cf301aeb-159a-5975-a122-2a6dd2493eb2",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Overdraw",
+   "sortName": "overdraw",
+   "level": 10,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "Your Tension maximum increases by 1. Tension above 3 follows the overdraw rule: each point adds flat damage equal to your level instead of tension dice.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Deep Draw"
+   ]
+  },
+  {
+   "id": "3c1c5f71-2c00-5b82-b5bf-8bc6109d34cd",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Retrace the Shot",
+   "sortName": "retrace the shot",
+   "level": 10,
+   "rarity": "common",
+   "traits": [
+    "fortune",
+    "release",
+    "soulbow"
+   ],
+   "description": "Reroll the attack roll and use the second result. The flight glances only if the second roll misses too.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": "free",
+   "prerequisites": [
+    "Split Release or Heart Shot"
+   ],
+   "trigger": "Your full-draw release misses",
+   "frequency": "once per encounter"
+  },
+  {
+   "id": "d8715ccf-389f-5654-9271-286d42b5a01a",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Recovered Draw",
+   "sortName": "recovered draw",
+   "level": 10,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "You keep 1 Tension. This doesn't stack with other effects that let you keep Tension after a failed release (Counterweight, the lodestar quiver).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": "free",
+   "prerequisites": [
+    "Graze or Pinpoint Rider"
+   ],
+   "trigger": "Your full-draw flight glances",
+   "frequency": "once per encounter"
+  },
+  {
+   "id": "6b34c6e9-8658-5b00-a978-59f4d25b809f",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Far Soul",
+   "sortName": "far soul",
+   "level": 10,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "Your soulbow's range increment increases by 30 feet.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "584ff888-4676-554f-9347-4d46b1276fec",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Echoing Release",
+   "sortName": "echoing release",
+   "level": 12,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "When a release of 2 or more Tension hits, you keep 1 Tension.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Reactive Draw"
+   ],
+   "frequency": "once per round"
+  },
+  {
+   "id": "c74cddf3-5807-57b6-afeb-f10d0f65d799",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Bursting Dice",
+   "sortName": "bursting dice",
+   "level": 12,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "When a tension die rolls its highest number, roll one more die of the same size and add it. You can add at most 3 extra dice per release.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Soul-Piercing"
+   ]
+  },
+  {
+   "id": "e1c5212c-4807-5dad-b260-f49c0f95be66",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Curving Flight",
+   "sortName": "curving flight",
+   "level": 12,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "Your flights ignore lesser cover. A full-draw flight with the attack trait also ignores the AC bonus from standard cover.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Spreading Flight"
+   ]
+  },
+  {
+   "id": "7a770f4f-0646-541b-94c0-6e1a63e1a2fb",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soul Surge",
+   "sortName": "soul surge",
+   "level": 14,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "You gain 2 Tension, up to your maximum.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": "free",
+   "prerequisites": [
+    "Overdraw"
+   ],
+   "frequency": "once per encounter"
+  },
+  {
+   "id": "a6a1b770-3b7f-5f8a-aa62-757578eb3874",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Unerring Release",
+   "sortName": "unerring release",
+   "level": 14,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "You gain a +1 circumstance bonus to attack rolls with full-draw releases.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Bursting Dice"
+   ]
+  },
+  {
+   "id": "e9084917-23bb-56a4-b4fd-937f3162ca2e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Heavy Glance",
+   "sortName": "heavy glance",
+   "level": 14,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "A glancing effect that deals damage adds your tension bonus. A condition from a glancing effect that lasts until the start of your next turn lasts until the end of your next turn instead.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Recovered Draw"
+   ]
+  },
+  {
+   "id": "e368dd42-4196-500d-a2e2-5953f892d4fb",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Endless Draw",
+   "sortName": "endless draw",
+   "level": 16,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "When you critically hit with a release, you keep half the Tension you released (rounded down).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Echoing Release or Soul Surge"
+   ]
+  },
+  {
+   "id": "6d63c160-829b-5d3f-82e8-e9560baae651",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Executioner's Release",
+   "sortName": "executioner's release",
+   "level": 16,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "Against a creature at or below half its maximum Hit Points, your tension dice are one size larger (d12s add 1 per die instead).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Unerring Release"
+   ]
+  },
+  {
+   "id": "3f206e3e-526b-5393-b0ab-d84abe97f923",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Forked Fletching",
+   "sortName": "forked fletching",
+   "level": 16,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "When a full-draw flight with the attack trait hits, choose one other creature within 10 feet of the target. That creature is affected by the flight's riders as if it had been hit, attempting any saves they call for, but it takes none of the flight's damage.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Curving Flight"
+   ],
+   "frequency": "once per round"
+  },
+  {
+   "id": "b23106a7-b3a9-5a61-bfd0-50a6280bc7ea",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Breath of Eternity",
+   "sortName": "breath of eternity",
+   "level": 18,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "You start each encounter with 2 more Tension, up to your maximum.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Endless Draw"
+   ]
+  },
+  {
+   "id": "2ee5ea19-fe03-5544-8035-02624d12c77d",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Star-Splitter",
+   "sortName": "star-splitter",
+   "level": 18,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "When you critically hit with a full-draw release, add your tension bonus once more after doubling.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Executioner's Release"
+   ]
+  },
+  {
+   "id": "32a76637-e8dd-5413-b45c-e451025981a1",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Near Miss",
+   "sortName": "near miss",
+   "level": 18,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "The flight hits instead, but only its 1+ Tension stage applies, and it doesn't add your tension bonus.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": "free",
+   "prerequisites": [
+    "Heavy Glance"
+   ],
+   "trigger": "Your full-draw flight with the attack trait misses but doesn't critically miss",
+   "frequency": "once per encounter"
+  },
+  {
+   "id": "5f68a261-1421-5e7d-bdbc-8c19082b5e6e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Bow Without End",
+   "sortName": "bow without end",
+   "level": 20,
+   "rarity": "common",
+   "traits": [
+    "draw",
+    "soulbow"
+   ],
+   "description": "Once per round, you can Draw Taut as a free action.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "draw"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Breath of Eternity"
+   ]
+  },
+  {
+   "id": "0341919c-39c0-5a0d-9deb-bdd733d1763b",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Final Arrow",
+   "sortName": "final arrow",
+   "level": 20,
+   "rarity": "common",
+   "traits": [
+    "release",
+    "soulbow"
+   ],
+   "description": "When you release Tension, it counts as 2 more Tension than you have, even above your maximum.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "release"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Star-Splitter"
+   ],
+   "frequency": "once per day"
+  },
+  {
+   "id": "5bad2e01-313f-527b-9f60-d5719470c638",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soul Volley",
+   "sortName": "soul volley",
+   "level": 20,
+   "rarity": "common",
+   "traits": [
+    "fletching",
+    "soulbow"
+   ],
+   "description": "You use two different flights of your path, one after the other. You release your Tension once, and both flights use the full amount. Flights with the attack trait both use your current multiple attack penalty, which increases only after both.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "feat",
+    "fletching"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "class",
+   "cost": 2,
+   "prerequisites": [
+    "Forked Fletching or Near Miss"
+   ],
+   "frequency": "once per encounter",
+   "requirements": "You have at least 3 Tension"
+  },
+  {
+   "id": "df135dcc-d075-5a82-bcae-bd41d6e1344a",
+   "origin": "user",
+   "kind": "item",
+   "game": "pf2e",
+   "name": "Path Arrow",
+   "sortName": "path arrow",
+   "level": 3,
+   "rarity": "common",
+   "traits": [
+    "consumable",
+    "magical"
+   ],
+   "description": "**Activate** 1 action (manipulate)\n\nEach path arrow is made for one path and works only with that path's flights. When you release 1 or more Tension through a flight with it, the flight gains the arrow's benefit.\n\n- **Sunstone arrow (Sun):** a beam is 5 feet wider.\n- **Stormglass arrow (Storm):** the lightning arcs one more time.\n- **Rimecore arrow (Frost):** each creature whose rime the flight increases gains 1 more.\n- **Leadheart arrow (Iron):** the anchor can't be pulled out until the end of your next turn.\n- **Seedpod arrow (Bloom):** each ally the flight heals regains additional Hit Points equal to the Tension you released.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "item"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "ammunition",
+   "price": {
+    "cp": 1000
+   },
+   "bulk": 0,
+   "usage": "loaded in a bow (arrow)",
+   "subcategory": "ammunition",
+   "activation": [
+    {
+     "cost": 1,
+     "traits": [
+      "manipulate"
+     ],
+     "text": "Interact"
+    }
+   ]
+  },
+  {
+   "id": "60168e5f-b16f-561e-8c34-105170bb626d",
+   "origin": "user",
+   "kind": "item",
+   "game": "pf2e",
+   "name": "Lodestar Quiver",
+   "sortName": "lodestar quiver",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "magical"
+   ],
+   "description": "A quiver of dark leather stitched with a silver star. Once per hour, when a full-draw release of yours fails, you keep 1 Tension. This doesn't stack with other effects that let you keep Tension after a failed release (Counterweight, Recovered Draw).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "item"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "equipment",
+   "price": {
+    "cp": 9000
+   },
+   "bulk": 1,
+   "usage": "worn"
+  },
+  {
+   "id": "9696c001-7901-5a9f-bc64-7dac3ead8d2a",
+   "origin": "user",
+   "kind": "item",
+   "game": "pf2e",
+   "name": "Overdrawn Arrow",
+   "sortName": "overdrawn arrow",
+   "level": 4,
+   "rarity": "common",
+   "traits": [
+    "consumable",
+    "magical"
+   ],
+   "description": "**Activate** 1 action (manipulate)\n\nThe shaft is wound with a second, glowing string. When you release Tension with this arrow (Loose or a flight), it counts as 1 more Tension than you released, even above your maximum.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "item"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "ammunition",
+   "price": {
+    "cp": 1500
+   },
+   "bulk": 0,
+   "usage": "loaded in a bow (arrow)",
+   "subcategory": "ammunition",
+   "activation": [
+    {
+     "cost": 1,
+     "traits": [
+      "manipulate"
+     ],
+     "text": "Interact"
+    }
+   ]
+  },
+  {
+   "id": "2a6140c5-af15-541a-a7a3-452ac21749dd",
+   "origin": "user",
+   "kind": "item",
+   "game": "pf2e",
+   "name": "Overdrawn Arrow (Greater)",
+   "sortName": "overdrawn arrow (greater)",
+   "level": 12,
+   "rarity": "common",
+   "traits": [
+    "consumable",
+    "magical"
+   ],
+   "description": "**Activate** 1 action (manipulate)\n\nThe shaft is wound with a second, glowing string. When you release Tension with this arrow (Loose or a flight), it counts as 1 more Tension than you released, even above your maximum.\n\n**Greater:** It counts as 2 more Tension.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "item"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "ammunition",
+   "price": {
+    "cp": 35000
+   },
+   "bulk": 0,
+   "usage": "loaded in a bow (arrow)",
+   "subcategory": "ammunition",
+   "activation": [
+    {
+     "cost": 1,
+     "traits": [
+      "manipulate"
+     ],
+     "text": "Interact"
+    }
+   ]
+  },
+  {
+   "id": "46f89bbb-e97e-5e4d-8dff-299398e7ac46",
+   "origin": "user",
+   "kind": "item",
+   "game": "pf2e",
+   "name": "Tensioning Rune",
+   "sortName": "tensioning rune",
+   "level": 8,
+   "rarity": "common",
+   "traits": [
+    "magical",
+    "rune"
+   ],
+   "description": "The string hums softly as it's drawn. While this rune is on your soulbow, the first time you Draw Taut in each encounter, you gain 2 Tension instead of 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "item"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "equipment",
+   "price": {
+    "cp": 50000
+   },
+   "bulk": 0,
+   "usage": "etched onto a weapon in the bow group",
+   "subcategory": "rune"
+  },
+  {
+   "id": "e1db5b92-a448-5292-96d8-777a6119d9e0",
+   "origin": "user",
+   "kind": "item",
+   "game": "pf2e",
+   "name": "Tensioning Rune (Greater)",
+   "sortName": "tensioning rune (greater)",
+   "level": 15,
+   "rarity": "common",
+   "traits": [
+    "magical",
+    "rune"
+   ],
+   "description": "The string hums softly as it's drawn. While this rune is on your soulbow, the first time you Draw Taut in each encounter, you gain 2 Tension instead of 1.\n\n**Greater:** Also, once per encounter, you can Draw Taut as a free action.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "item"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "equipment",
+   "price": {
+    "cp": 650000
+   },
+   "bulk": 0,
+   "usage": "etched onto a weapon in the bow group",
+   "subcategory": "rune"
+  },
+  {
+   "id": "5d4bce6e-dd68-5d84-beb2-39364bf8e287",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Tension",
+   "sortName": "tension",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "Every path uses the same pieces: Draw Taut builds Tension, and your next attack or flight with the soulbow releases all of it.\n\nTension is how hard your soulbow is drawn. Your maximum is 3 (Iron's is higher). Tension carries over between turns, but only during an encounter:\n\n- You start each encounter with 0 Tension (1 from 9th level) and lose all of it when the encounter ends.\n- You lose all your Tension if you stop wielding your soulbow, or if you become paralyzed, stunned or unconscious.\n- **Every release takes everything.** Any attack you make with your soulbow (a Strike, Loose or a flight) and any flight without an attack roll releases all your Tension, whether it hits or misses. A plain Strike wastes it, so release it with Loose or a flight.\n- **Full draw** means releasing 3 or more Tension at once. **Overdraw** means Tension above 3, which Iron and the Overdraw feat allow. Tension above 3 adds no tension dice; each point above 3 adds flat damage equal to your level instead.\n\n\nActions: {{action: Draw Taut}}, {{action: Loose}}.\n\n#### Tension dice and tension bonus\n\nEach Tension you release adds tension dice and a flat tension bonus. You get 1 die per Tension at 1st level, 2 at 7th and 3 at 13th, so a release never rolls more than 9 dice (overdraw adds flat damage instead of dice). The tension bonus is half your level (rounded down) per Tension released, so it's 0 at 1st level.\n\n| Released by | Die | Tension bonus |\n| --- | --- | --- |\n| Loose | d12, the bow's damage type | yes |\n| A Strike flight focused on damage, or with a light rider (dazzled, a 5-foot push, off-guard) | d10, named by the flight | yes |\n| A Strike flight with a strong rider (blinded, immobilized, prone, slowed) | d8, named by the flight | yes |\n| A save flight (a beam, a burst, a target that saves; basic save) | d8, named by the flight | yes |\n| Splash around a target (creatures near the target; basic save) | d6, named by the flight | no |\n\nTension dice and the tension bonus double on a critical hit or a critical failure, like other damage. Splash damage doesn't double on a critical hit.\n\n**Damage examples** (tension dice and bonus only, average in brackets; the bow's normal Strike damage comes on top for Strikes)\n\n| Level | Loose, 1 Tension | Loose, 2 Tension | Loose, full draw | d10 flight, full draw | d8 flight or area, full draw | d6 splash, full draw |\n| --- | --- | --- | --- | --- | --- | --- |\n| 1st | 1d12 (6.5) | 2d12 (13) | 3d12 (19.5) | 3d10 (16.5) | 3d8 (13.5) | 3d6 (10.5) |\n| 4th | 1d12+2 (8.5) | 2d12+4 (17) | 3d12+6 (25.5) | 3d10+6 (22.5) | 3d8+6 (19.5) | 3d6 (10.5) |\n| 7th | 2d12+3 (16) | 4d12+6 (32) | 6d12+9 (48) | 6d10+9 (42) | 6d8+9 (36) | 6d6 (21) |\n| 10th | 2d12+5 (18) | 4d12+10 (36) | 6d12+15 (54) | 6d10+15 (48) | 6d8+15 (42) | 6d6 (21) |\n| 13th | 3d12+6 (25.5) | 6d12+12 (51) | 9d12+18 (76.5) | 9d10+18 (67.5) | 9d8+18 (58.5) | 9d6 (31.5) |\n| 16th | 3d12+8 (27.5) | 6d12+16 (55) | 9d12+24 (82.5) | 9d10+24 (73.5) | 9d8+24 (64.5) | 9d6 (31.5) |\n| 19th | 3d12+9 (28.5) | 6d12+18 (57) | 9d12+27 (85.5) | 9d10+27 (76.5) | 9d8+27 (67.5) | 9d6 (31.5) |\n\nWorked example: at 7th level you Draw Taut three times, then Loose with a longbow. On a hit that's 2d8 + 2 (the Strike) plus 6d12 + 9, about 59 damage.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "2bef4fb6-b348-5560-8407-805b70329b36",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Flights",
+   "sortName": "flights",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "**Flight (trait).** A flight is something your soulbow fires that releases your Tension into an effect. It isn't a spell; it has the magical trait and your path's element trait. Every flight is 1 action and releases all your Tension. There are two kinds, and the traits tell them apart:\n\n- **Strike flights** have the **attack** trait. You make a Strike with your soulbow: it uses your bow's range, applies and counts toward your multiple attack penalty, and can hit or miss. At 0 Tension, a Strike flight is a normal Strike and nothing more.\n- **Save flights** don't have the attack trait. There's no attack roll: each creature in the flight's area, or its target, attempts the save in its Defense line against your Soulbow class DC. Most save flights have an area. A save flight doesn't count toward your multiple attack penalty, and you need at least 1 Tension to use one.\n\n**How to read a flight.** Every flight uses the same layout:\n\n- the name, the level you gain it and its traits;\n- Requirements (if any), Actions, then Area or Targets (save flights only);\n- Defense (only when a save always happens) and Damage: the tension die and its damage type;\n- one sentence on what the soulbow fires;\n- the stages: **1+ Tension** applies whenever you release 1 or more; **2 Tension** and **3 Tension** add to it (stages are cumulative). Iron adds **4 Tension** and **5 Tension**;\n- **Glancing:** what still happens when a big release fails.\n\n**Glancing.** A flight's Glancing entry happens when you released 2 or more Tension and the flight fails: a Strike flight misses (a failure or critical failure), or no creature fails its save against a save flight. A glancing effect only uses what its entry names; it never adds the tension dice or the tension bonus unless it says so. It points only at things the rules can name exactly: the target, the target's space, or a creature or square next to the target.\n\n**Saves from riders** use your Soulbow class DC. A rider that calls for a save after a hit names the save in its text, and the flight has no Defense line.\n\n**Flights by level:** you know your path's first two flights at 1st level, its third at 5th and its fourth at 9th. The number next to a flight's name is the level you gain it.\n\n#### Typical rhythm\n\nTurn 1: Strike, Draw Taut, Draw Taut. Turn 2: Draw Taut, a full-draw Loose or flight, then a Strike at 0 Tension. Draw Taut doesn't count toward your multiple attack penalty, so the release is at full accuracy. A Strike before the release would waste the Tension.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "41a87833-6376-5968-96d3-e90b978a7c84",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soulbow Bond",
+   "sortName": "soulbow bond",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "You bind your soul to one bow each day, as described under the class chassis. Your class abilities work only with that bow.\n\n**Soulbow:** during your daily preparations, you bind your soul to one bow (any weapon in the bow group, such as a shortbow, a longbow or their composite versions; never a crossbow). Draw Taut, Loose and flights work only with your soulbow. Runes on it work as normal. If it's lost or destroyed, you bind a new bow during your next daily preparations.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "98e0396d-5e87-5e5f-9263-a2314eb20950",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Path Feature",
+   "sortName": "path feature",
+   "level": 3,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "You gain the feature of that level from your path's table. {{feat: Sun Path}}, {{feat: Storm Path}}, {{feat: Frost Path}}, {{feat: Iron Path}}, {{feat: Bloom Path}}.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "9bf03da6-523b-5486-b940-e45fdfca3319",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Path Flight",
+   "sortName": "path flight",
+   "level": 5,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "You gain your path's third flight at 5th level and its fourth at 9th. The flights are listed under each path.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "1813b4bb-a33d-584a-ae9f-e8ab5200d573",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soulbow Expertise",
+   "sortName": "soulbow expertise",
+   "level": 7,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "Your proficiency rank for your Soulbow class DC increases to expert.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "7e37a538-d630-55f8-9777-6a0b6f85b350",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Tension Dice",
+   "sortName": "tension dice",
+   "level": 7,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "You roll 2 tension dice per Tension released from 7th level and 3 from 13th.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "d6e5908e-73af-5044-8faf-add6b6beb7ab",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Ready String",
+   "sortName": "ready string",
+   "level": 9,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "You start each encounter with 1 Tension.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "b06dd7ec-ee93-55e0-b771-32ca59bd5a2f",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soulbow Mastery",
+   "sortName": "soulbow mastery",
+   "level": 15,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "Your proficiency rank for your Soulbow class DC increases to master.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "e84ac688-98d8-5848-a391-0361066dbc0b",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Path Apex",
+   "sortName": "path apex",
+   "level": 19,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "You gain your path's apex. See each path.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "e03fcc09-b44e-5b56-b2a9-3a8dca4c614d",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soulbow Legend",
+   "sortName": "soulbow legend",
+   "level": 19,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "Your proficiency rank for your Soulbow class DC increases to legendary.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "f4a91b4c-1a62-5013-8e1a-eb168345c3f7",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Soulbow Path",
+   "sortName": "soulbow path",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "Choose one of five paths: Sun, Storm, Frost, Iron or Bloom. Your path gives you:\n\n- its element trait, which your flights gain, and its trained skill (if you're already trained in it, you become trained in another skill of your choice);\n- its signature rule;\n- two flights at 1st level, a third at 5th and a fourth at 9th;\n- path features at 3rd, 7th, 9th, 11th and 15th, and its apex at 19th.\n\nYou can change your path only by retraining, like any other class choice, with your GM's approval.\n\nChoose one: {{feat: Sun Path}}, {{feat: Storm Path}}, {{feat: Frost Path}}, {{feat: Iron Path}}, {{feat: Bloom Path}}.\n\nFive paths, one per element, each with a twist: each is strong in two things and pays in a third. Every path also has Loose for raw damage.\n\n| Path | Element | Twist | Role | Flight damage | Strong at | Weak at | Status |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Sun | fire | sunlight beams | Area striker | fire | Groups at range, invisible foes, fire resistance | Fire immunity before 11th, allies in the beam | Version 8 |\n| Storm | air | lightning and thunder | Multi-target striker | electricity | Several spread-out foes, knockback | Single tough foes | Version 8 |\n| Frost | water | ice and rime | Controller | cold | Slowing and immobilizing, icy ground | Raw damage | Version 8 |\n| Iron | metal | weight | Heavy hitter | bludgeoning | Biggest single hit, prone and pinning | Speed, swarms, worst misses | Version 8 |\n| Bloom | wood | flowers and spores | Support | poison, healing | Sickening foes, healing allies, briars | Damage, flying foes | Version 8 |\n\nNeighbours, so overlaps stay deliberate:\n\n- **Sun versus Storm:** both hit groups. Sun burns everything in a straight, wide beam, friends included; Storm picks its targets one by one as the lightning jumps.\n- **Frost versus Iron:** both lock enemies down. Frost slows several foes and covers the ground in ice; Iron pins one foe hard and hits harder.\n- **Bloom versus Frost:** both shape the battlefield. Frost makes ground slippery and slows; Bloom grows briars and spore clouds that weaken foes and heal allies.\n\n**Candidates (not built):** Crystal (earth: gem shards that split a shot onto a second target), and the retired paths Wind, Portal, Wood, Shadow, Omen and Hail. Their best ideas can return as flights or feats.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "path"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [],
+   "choices": [
+    "soulbow-path"
+   ]
+  },
+  {
+   "id": "57723248-8975-5195-a04b-83b5a72a4f1f",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Sun Path",
+   "sortName": "sun path",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*\"Stand behind me, not beside me.\"*\n\n| Detail | Sun |\n| --- | --- |\n| Element | fire |\n| Trained skill | Religion |\n| Flight damage | fire; bypass feat at 6th: force |\n| Strong at | groups at range, invisible creatures, foes with fire resistance |\n| Weak at | fire-immune foes before 11th level, allies standing in the beam |\n| Not Storm | Sun burns everything in a straight line, friends included; Storm chooses its targets |\n\n**Signature: Sunlight.** Your soulbow fires sunlight. Sun flights have the fire and light traits. Two of them are **beams**: save flights whose area is a line that starts at you, 60 feet long and 5 feet wide unless the flight says otherwise. A beam hits every creature in it, allies included, and doesn't use your bow's range. An invisible creature in a beam's area or hit by a Sun flight is concealed to you, instead of hidden or undetected, until the start of your next turn.\n\n**Scorching light.** Fire damage from your Sun flights ignores an amount of fire resistance equal to half your level (minimum 1). A creature's immunity to fire still applies until White Sun at 11th level.\n\n**Sunlit Loose.** Your Loose can fly as a ray of sunlight instead of an arrow. This changes only how it looks: it's still a Strike with your bow's range and damage type.\n\n**Benchmarks**\n\n| Level | Solar Lance at full draw (4 actions with the draws) | [Fireball](https://2e.aonprd.com/Spells.aspx?ID=119) at the highest rank (2 actions) |\n| --- | --- | --- |\n| 1st | 3d8 (13.5), 15-foot-wide beam | not available (burning hands, rank 1: 2d6, 7) |\n| 7th | 6d8+9 (36) | rank 4: 8d6 (28), 20-foot burst |\n| 13th | 9d8+18 (58.5) | rank 7: 14d6 (49) |\n| 19th | 9d8+27 (67.5) | rank 10: 20d6 (70) |\n\n**Pros:** the best area damage of the class, beams that grow with Tension, fire that burns through resistance, anti-invisibility built in, and one beam that heals. **Cons:** fire immunity stops Sun flights until White Sun (or the bypass feat at 6th), beams don't spare allies until Warning Glint and Dawn's Mercy, and a full-draw beam needs a clear line. **Balance flags:** Scorching light and White Sun follow the official [Overwhelming Energy](https://2e.aonprd.com/Feats.aspx?ID=4743) (feat 10: ignore resistance equal to your level), but Sun gets it for free; watch it. Dawn's Mercy heals every ally in a beam for 1 action; compare it with the 3-action *heal* in play. Crown of Noon adds about 27 free damage per round for up to 10 rounds; watch it.\n\n#### Flights\n\n- {{action: Solar Lance}} (1st level)\n- {{action: Sunburst Arrow}} (1st level)\n- {{action: Searing Glare}} (5th level)\n- {{action: Dawn's Mercy}} (9th level)\n\n#### Path features\n\n- 3rd: {{feat: Dawnlight}}\n- 7th: {{feat: Warning Glint}}\n- 9th: {{feat: Long Light}}\n- 11th: {{feat: White Sun}}\n- 15th: {{feat: Zenith}}\n- 19th: {{feat: Crown of Noon}}",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [],
+   "optionOf": [
+    "soulbow-path"
+   ]
+  },
+  {
+   "id": "24689514-5a13-5abf-90d0-156aac0f3e73",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Storm Path",
+   "sortName": "storm path",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*\"Choose who the lightning finds.\"*\n\n| Detail | Storm |\n| --- | --- |\n| Element | air |\n| Trained skill | Nature |\n| Flight damage | electricity (the thunder adds the sonic trait); bypass feat at 6th: sonic |\n| Strong at | several foes spread out, knocking enemies back, mobility |\n| Weak at | one tough foe alone, foes resistant to electricity |\n| Not Sun | Sun burns everything in a straight line, friends included; Storm's lightning jumps only to creatures you choose |\n\n**Signature: Arcing lightning.** Your soulbow fires lightning and thunder. Every Storm flight **arcs**: when it damages its target (or, for Storm Front, at least one creature), the lightning jumps to another creature of your choice within 10 feet of a creature it damaged, never to one it already affected. The arc deals **arc damage**: d6 electricity splash per tension die you released, with a basic Reflex save against your class DC (no tension bonus). You choose every arc, so you can always leave your allies out or let the lightning ground instead. Some flights arc more than once; each further arc jumps from the last creature the lightning hit.\n\n**Lightning rods.** When a Storm flight with the attack trait hits at 2 or more Tension, or Storm Front damages at least one creature at 2 or more Tension, you can drive a crackling rod into an unoccupied square of your choice within 10 feet of the target (for Storm Front, within the area). You can have 2 rods at a time (3 from 11th level); placing another removes your oldest. Rods vanish at the end of the encounter, and a creature next to one can knock it over with an Interact action.\n\n- **Conductor:** an arc can jump to or from one of your rods within 30 feet as if the rod were a creature the lightning already hit. Once per flight, an arc that passes through a rod can strike the flight's target again, so a lone foe still feels the arc.\n- **Charged ground:** an enemy that ends its turn next to one of your rods takes electricity damage equal to half your level (minimum 1), once per round.\n\n**Benchmarks**\n\n| Level | Chain Shot at full draw: target (on a hit) | each arc (up to 3) | Sun's Solar Lance at full draw, each creature |\n| --- | --- | --- | --- |\n| 1st | 3d10 (16.5) | 3d6 (10.5) | 3d8 (13.5) |\n| 7th | 6d10+9 (42) | 6d6 (21) | 6d8+9 (36) |\n| 13th | 9d10+18 (67.5) | 9d6 (31.5) | 9d8+18 (58.5) |\n\n**Pros:** picks its targets, so it's the safest group damage for a party that fights in melee; pushes and mobility; few creatures resist electricity. **Cons:** everything starts with a hit (except Storm Front), arcs need foes within 10 feet of each other or a lightning rod nearby, and the target-plus-arcs pattern is weak against one big foe. **Balance flags:** Chain Shot at full draw can deal the target's damage plus three arcs; if that outpaces Sun in play, cap it at two arcs. Storm Front lets you choose which creatures it affects, which official area spells rarely allow; watch it. Lightning rods add half your level in electricity each round to an enemy that stays next to one, and give single targets an extra arc; check Storm against a lone boss and against Sun.\n\n#### Flights\n\n- {{action: Chain Shot}} (1st level)\n- {{action: Thunderclap Arrow}} (1st level)\n- {{action: Storm Front}} (5th level)\n- {{action: Ride the Lightning}} (9th level)\n\n#### Path features\n\n- 3rd: {{feat: Static Charge}}\n- 7th: {{feat: Long Arcs}}\n- 9th: {{feat: Forked Bolt}}\n- 11th: {{feat: Storm's Eye}}\n- 15th: {{feat: Branching Tempest}}\n- 19th: {{feat: Living Storm}}",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [],
+   "optionOf": [
+    "soulbow-path"
+   ]
+  },
+  {
+   "id": "046850fa-7a84-5f44-976d-33a77efca3c9",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Frost Path",
+   "sortName": "frost path",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*\"Hold still. You will anyway.\"*\n\n| Detail | Frost |\n| --- | --- |\n| Element | water |\n| Trained skill | Survival |\n| Flight damage | cold; bypass feat at 6th: piercing (icicles) |\n| Strong at | slowing and immobilizing, controlling the ground, single foes that rely on movement |\n| Weak at | raw damage, foes that ignore difficult terrain |\n| Not Iron | Iron pins one foe with one big hit; Frost builds ice up hit by hit and spreads it over the ground |\n\n**Signature: Rime.** Your soulbow fires ice. Frost flights have the cold and water traits. Many of them give **rime**, a value from 1 to 3 that works like a condition. A creature with rime takes a status penalty to its Speeds equal to 5 feet per rime value. At rime 3, it's also clumsy 1. When a flight increases rime, it adds to the creature's current value, up to 3. Rime doesn't fade on its own: it lasts until the end of the encounter, until fire damage melts all of it, or until it's broken off. **Breaking the ice** takes an Interact action, by the creature itself or by a creature next to it, and reduces the rime by 1. Your Loose builds rime too: when it hits, the target's rime increases by 1.\n\n**Ice** from a Frost flight is difficult terrain. It melts at the end of the encounter, or earlier if the flight says so.\n\n**Pros:** the strongest control of the class, it builds up over several turns, ice shapes the battlefield, and Shatter Shot turns the setup into a big hit. **Cons:** the lowest raw damage, enemies can spend actions breaking the ice, and flying or burrowing foes ignore the ice. **Balance flags:** Glacier Prison's critical failure (restrained) has no incapacitation trait; watch it against bosses. Rime no longer fades on its own, so a long fight can keep a foe at rime 3; watch how often enemies spend actions breaking the ice, and whether that's fun or a chore. Frostbite adds damage every turn; check it doesn't make Frost a damage path after all.\n\n#### Flights\n\n- {{action: Rime Shot}} (1st level)\n- {{action: Frozen Ground}} (1st level)\n- {{action: Shatter Shot}} (5th level)\n- {{action: Glacier Prison}} (9th level)\n\n#### Path features\n\n- 3rd: {{feat: Frostbite}}\n- 7th: {{feat: Black Ice}}\n- 9th: {{feat: Rime Lock}}\n- 11th: {{feat: Killing Frost}}\n- 15th: {{feat: Glacial Field}}\n- 19th: {{feat: Winter's Crown}}",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [],
+   "optionOf": [
+    "soulbow-path"
+   ]
+  },
+  {
+   "id": "cab2e410-4612-5e01-9a7e-121d11a1a370",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Iron Path",
+   "sortName": "iron path",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*\"Patience has weight.\"*\n\n| Detail | Iron |\n| --- | --- |\n| Element | metal |\n| Trained skill | Athletics |\n| Flight damage | bludgeoning; bypass feat at 6th: piercing |\n| Strong at | the single biggest hit, prone and pinning, very long shots |\n| Weak at | speed, swarms of weak foes, misses hurt the most |\n| Not Frost | Frost builds ice up hit by hit; Iron pins one foe with one big hit |\n\n**Signature: Heavy Draw.** Your soulbow fires arrows as heavy as anvils. Iron flights have the metal trait. Your Tension maximum is 4, and 5 from 11th level, so Iron can overdraw from 1st level. **Weight:** Tension above 3 adds no more tension dice. Instead, each point above 3 adds flat damage equal to your level, on top of the tension bonus.\n\n**Anchors.** When your Loose or an Iron flight with the attack trait hits, the arrow stays in the target as an **anchor**. A creature with an anchor in it takes a –5-foot status penalty to its Speeds. A creature can pull an anchor out of itself or an adjacent creature with an Interact action and a successful Athletics check against your class DC. You can have 2 anchors at a time (3 from 7th level, 4 from 15th); when you place one more, your oldest one falls out. Anchors fall out at the end of the encounter. Outside combat, an Iron arrow you fire into a wall, the ground or a tree holds like a piton that only 1,000 pounds of force can move, for 10 minutes.\n\n**Pros:** the highest single hit in the class, hard control (prone, pinned), Settle cashes in without an attack roll, and anchors are useful outside combat. **Cons:** the slowest path, a miss costs the most, poor against many small foes. **Balance flag:** a 5-Tension Loose at 19th is 9d12 + 27 + 38, about 124 plus the Strike; check it in play.\n\n#### Flights\n\n- {{action: Plummet Shot}} (1st level)\n- {{action: Settle}} (1st level)\n- {{action: Armor Breaker}} (5th level)\n- {{action: Grounding Shot}} (9th level)\n\n#### Path features\n\n- 3rd: {{feat: Featherweight}}\n- 7th: {{feat: Crushing Weight}}\n- 9th: {{feat: Counterweight}}\n- 11th: {{feat: Unbearable}}\n- 15th: {{feat: Meteor Shaft}}\n- 19th: {{feat: Mountainfall}}",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [],
+   "optionOf": [
+    "soulbow-path"
+   ]
+  },
+  {
+   "id": "a0b835dc-6dc9-5913-96b6-ce90431ac6bd",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Bloom Path",
+   "sortName": "bloom path",
+   "level": 1,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*\"Breathe in. One of us will feel better.\"*\n\n| Detail | Bloom |\n| --- | --- |\n| Element | wood |\n| Trained skill | Medicine |\n| Flight damage | poison; bypass feat at 6th: piercing (thorns) |\n| Strong at | healing several allies, sickening foes, briars that hold the line |\n| Weak at | raw damage, foes immune to poison and disease |\n| Not Sun | Sun's beams hit allies; Bloom's spores spare them and its pollen heals them |\n\n**Signature: Pollen and spores.** Your soulbow fires seed arrows that burst into flowers. Bloom flights have the wood trait. Their spores harm only your enemies: an ally in a Bloom flight's area or next to its target takes no damage from it and isn't affected by its harmful effects. Against a creature immune to poison, a Bloom flight's poison damage becomes piercing damage from the thorns in the spores.\n\n**Blossom.** When you release Pollen Burst or Sap Arrow at 2 or more Tension, you can open a blossom in an unoccupied square of your choice in Pollen Burst's area or next to Sap Arrow's target. You can have one blossom at a time; opening another closes the first. At the start of your turn, each ally next to the blossom regains Hit Points equal to half your level (minimum 1); this is a healing and vitality effect. A creature next to the blossom can trample it with an Interact action, and it wilts at the end of the encounter.\n\n**Benchmarks**\n\n| Level | Pollen Burst at full draw, each ally | [Heal](https://2e.aonprd.com/Spells.aspx?ID=1554), 3 actions, highest rank, each creature in 30 feet |\n| --- | --- | --- |\n| 1st | 3d4 (7.5), 15-foot burst | rank 1: 1d8 (4.5) |\n| 7th | 6d4 (15) | rank 4: 4d8 (18) |\n| 13th | 9d6 (31.5), with Evergreen | rank 7: 7d8 (31.5) |\n\n**Pros:** the class's support path, healing several allies, sickened is one of the best debuffs in the game, and its spores never hurt your friends. **Cons:** the lowest damage of the class, and healing costs the same full draw as an attack would. **Balance flags:** Pollen Burst heals a little more than a 3-action *heal* at 1st level and keeps pace after that, but it costs 4 actions with the draws and only reaches allies in the burst; watch it, since Tension can carry over between turns. Sap Arrow turns damage into healing; check it doesn't make Bloom the best healer in the party by a wide margin. The blossom heals a little every turn while you keep shooting; count it in that comparison.\n\n#### Flights\n\n- {{action: Spore Arrow}} (1st level)\n- {{action: Pollen Burst}} (1st level)\n- {{action: Briar Wall}} (5th level)\n- {{action: Sap Arrow}} (9th level)\n\n#### Path features\n\n- 3rd: {{feat: Gardener's Path}}\n- 7th: {{feat: Lingering Spores}}\n- 9th: {{feat: Overgrowth}}\n- 11th: {{feat: Evergreen}}\n- 15th: {{feat: Spring Eternal}}\n- 19th: {{feat: World Tree}}",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [],
+   "optionOf": [
+    "soulbow-path"
+   ]
+  },
+  {
+   "id": "03e9b3bf-457a-56a9-b432-ee8d42d983be",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Dawnlight",
+   "sortName": "dawnlight",
+   "level": 3,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Sun path feature · 3rd level*\n\nYour Sun flights attempt to counteract magical darkness in their area or on their target (counteract rank half your level rounded up; counteract modifier your class DC – 10).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Sun Path"
+   ]
+  },
+  {
+   "id": "0590f8d3-138a-5223-8d78-72b9a151dbbe",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Warning Glint",
+   "sortName": "warning glint",
+   "level": 7,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Sun path feature · 7th level*\n\nYour allies get a +2 circumstance bonus to saves against your Sun flights, and an ally who succeeds takes no damage instead of half.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Sun Path"
+   ]
+  },
+  {
+   "id": "c02ac6d5-4f8c-59fa-b810-d032e7bac0fa",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Long Light",
+   "sortName": "long light",
+   "level": 9,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Sun path feature · 9th level*\n\nYour beams are 90 feet long, and your Sun flights ignore lesser cover.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Sun Path"
+   ]
+  },
+  {
+   "id": "3cf43b99-139d-5aab-a913-d99d807ce99d",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "White Sun",
+   "sortName": "white sun",
+   "level": 11,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Sun path feature · 11th level*\n\nFire damage from your Sun flights ignores an amount of fire resistance equal to your level, instead of half. Against a creature immune to fire, your Sun flights deal force damage instead of fire.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Sun Path"
+   ]
+  },
+  {
+   "id": "fd307a6c-65ae-5d0f-a7d9-b0077fee1c2e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Zenith",
+   "sortName": "zenith",
+   "level": 15,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Sun path feature · 15th level*\n\nYour beams are 5 feet wider at every stage, and Sunburst Arrow's blast reaches 5 feet farther.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Sun Path"
+   ]
+  },
+  {
+   "id": "5a185ca7-6c01-5f32-922f-4aa3602384bd",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Crown of Noon",
+   "sortName": "crown of noon",
+   "level": 19,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Sun path feature · 19th level*\n\nOnce per encounter, as 2 actions (concentrate), a burning halo forms behind your shoulders for 1 minute. At the start of each of your turns, it fires a beam that you aim (6d8 fire, basic Reflex save against your class DC). It releases no Tension. While the halo burns, your beams are 5 feet wider.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "sun"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Sun Path"
+   ]
+  },
+  {
+   "id": "17f586cf-746a-558c-b91f-2155f914df62",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Static Charge",
+   "sortName": "static charge",
+   "level": 3,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Storm path feature · 3rd level*\n\nWhile you have 2 or more Tension, a creature that hits you with a melee Strike takes electricity damage equal to your Tension, once per round.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Storm Path"
+   ]
+  },
+  {
+   "id": "2fdbbe6e-8a05-5684-9b31-763d0fadeaaf",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Long Arcs",
+   "sortName": "long arcs",
+   "level": 7,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Storm path feature · 7th level*\n\nYour arcs jump 20 feet (30 feet at 3 Tension).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Storm Path"
+   ]
+  },
+  {
+   "id": "2a74f3a6-1ff4-58e3-9d1c-86c89c101dbb",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Forked Bolt",
+   "sortName": "forked bolt",
+   "level": 9,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Storm path feature · 9th level*\n\nThe first arc of each Storm flight also deals your tension bonus.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Storm Path"
+   ]
+  },
+  {
+   "id": "54a9f96a-3af9-5ad8-b184-844a386776b2",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Storm's Eye",
+   "sortName": "storm's eye",
+   "level": 11,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Storm path feature · 11th level*\n\nYour Storm flights ignore lesser cover, and their electricity and sonic damage ignores an amount of resistance equal to half your level.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Storm Path"
+   ]
+  },
+  {
+   "id": "f62a3293-651f-5801-adbf-e2e9d2df566c",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Branching Tempest",
+   "sortName": "branching tempest",
+   "level": 15,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Storm path feature · 15th level*\n\nEach Storm flight that arcs can arc one more time.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Storm Path"
+   ]
+  },
+  {
+   "id": "e0510183-082a-520a-925d-7e27a19c769e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Living Storm",
+   "sortName": "living storm",
+   "level": 19,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Storm path feature · 19th level*\n\nOnce per encounter, as 2 actions (concentrate), you wreathe yourself in a thunderhead for 1 minute. At the end of each of your turns, lightning strikes up to two creatures you choose within 60 feet, plus one creature next to each of your lightning rods, (5d8 electricity each, basic Reflex save against your class DC). It releases no Tension. While it lasts, you gain a +10-foot status bonus to your Speeds.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "storm"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Storm Path"
+   ]
+  },
+  {
+   "id": "4b45aeb9-777d-525f-b2be-3ff16d17ff68",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Frostbite",
+   "sortName": "frostbite",
+   "level": 3,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Frost path feature · 3rd level*\n\nA creature with rime takes cold damage equal to its rime value plus half your level at the start of its turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Frost Path"
+   ]
+  },
+  {
+   "id": "9aef7b68-7c5c-55cd-982c-94ee0c87bcb4",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Black Ice",
+   "sortName": "black ice",
+   "level": 7,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Frost path feature · 7th level*\n\nYour ice is also uneven ground (Acrobatics DC equal to your class DC – 5 to Balance).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Frost Path"
+   ]
+  },
+  {
+   "id": "09a90ba7-f98a-586e-a12d-09c3a8589ffd",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Rime Lock",
+   "sortName": "rime lock",
+   "level": 9,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Frost path feature · 9th level*\n\nRime's maximum is 4, and at rime 4 a creature is clumsy 2 instead of clumsy 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Frost Path"
+   ]
+  },
+  {
+   "id": "fc0edade-5425-5845-9615-d5f4415fdf68",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Killing Frost",
+   "sortName": "killing frost",
+   "level": 11,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Frost path feature · 11th level*\n\nCold damage from your Frost flights ignores an amount of cold resistance equal to half your level, and fire doesn't end rime from your flights.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Frost Path"
+   ]
+  },
+  {
+   "id": "442c0181-bf9d-57c3-999f-853d9a2695e9",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Glacial Field",
+   "sortName": "glacial field",
+   "level": 15,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Frost path feature · 15th level*\n\nFrozen Ground's burst is 5 feet larger, and its ice lasts until the end of the encounter.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Frost Path"
+   ]
+  },
+  {
+   "id": "7facfb62-4f45-5fac-a2b4-428e556cf29d",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Winter's Crown",
+   "sortName": "winter's crown",
+   "level": 19,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Frost path feature · 19th level*\n\nOnce per encounter, as 2 actions (concentrate), you radiate deep cold in a 30-foot emanation for 1 minute. An enemy that starts its turn in the emanation must succeed at a Fortitude save against your class DC or gain rime 1. While it lasts, your Frost flights increase rime by 1 more.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "frost"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Frost Path"
+   ]
+  },
+  {
+   "id": "d69c16bc-d339-5031-9226-eef9ddd5f51f",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Featherweight",
+   "sortName": "featherweight",
+   "level": 3,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Iron path feature · 3rd level*\n\nYour Loose and Iron flights at 1 Tension or less weigh nothing; double your bow's range increment for them.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Iron Path"
+   ]
+  },
+  {
+   "id": "c5de73d8-1274-5641-906c-24ca9d9075b4",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Crushing Weight",
+   "sortName": "crushing weight",
+   "level": 7,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Iron path feature · 7th level*\n\nAn anchor's Speed penalty becomes –10 feet.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Iron Path"
+   ]
+  },
+  {
+   "id": "7f7ee0a0-e7a3-5a53-b666-2ebc10d951e0",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Counterweight",
+   "sortName": "counterweight",
+   "level": 9,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Iron path feature · 9th level*\n\nWhen a full-draw release fails, you keep 1 Tension, on top of the flight's glancing effect.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Iron Path"
+   ]
+  },
+  {
+   "id": "fdd5e493-844b-55ef-abdb-da5a9a1a75d9",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Unbearable",
+   "sortName": "unbearable",
+   "level": 11,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Iron path feature · 11th level*\n\nYour Tension maximum is 5; the 5-Tension stages of your flights unlock.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Iron Path"
+   ]
+  },
+  {
+   "id": "c29c8927-a96c-5582-b552-9bff83b13b4b",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Meteor Shaft",
+   "sortName": "meteor shaft",
+   "level": 15,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Iron path feature · 15th level*\n\nA 5-Tension Plummet Shot also hits each creature next to the target with d6 bludgeoning splash per tension die (9d6 at 15th), with a basic Reflex save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Iron Path"
+   ]
+  },
+  {
+   "id": "a2f1c08e-83d9-582d-912c-595b9d34ba4e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Mountainfall",
+   "sortName": "mountainfall",
+   "level": 19,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Iron path feature · 19th level*\n\nOnce per encounter, when you release 5 Tension, roll the tension dice twice and add both results.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "iron"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Iron Path"
+   ]
+  },
+  {
+   "id": "078c491b-ade5-53f1-95a9-048fdadac28c",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Gardener's Path",
+   "sortName": "gardener's path",
+   "level": 3,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Bloom path feature · 3rd level*\n\nYour briars and the difficult terrain from your Bloom flights don't hinder you or your allies.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Bloom Path"
+   ]
+  },
+  {
+   "id": "78500572-934a-5675-86fd-e4d89e9ff5ed",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Lingering Spores",
+   "sortName": "lingering spores",
+   "level": 7,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Bloom path feature · 7th level*\n\nA creature sickened by your Bloom flight takes a –2 circumstance penalty to Fortitude saves to reduce that sickened condition by retching.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Bloom Path"
+   ]
+  },
+  {
+   "id": "56e2b571-ffe2-542d-b922-0b0dfef5085c",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Overgrowth",
+   "sortName": "overgrowth",
+   "level": 9,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Bloom path feature · 9th level*\n\nPollen Burst's burst and Briar Wall's line are 5 feet larger.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Bloom Path"
+   ]
+  },
+  {
+   "id": "b4c0c80e-3743-5820-9d74-f43720b90a50",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Evergreen",
+   "sortName": "evergreen",
+   "level": 11,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Bloom path feature · 11th level*\n\nPoison damage from your Bloom flights ignores an amount of poison resistance equal to half your level, and Pollen Burst heals d6 per tension die instead of d4.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Bloom Path"
+   ]
+  },
+  {
+   "id": "24bc2c2b-1082-503c-bc00-33908563f9a7",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Spring Eternal",
+   "sortName": "spring eternal",
+   "level": 15,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Bloom path feature · 15th level*\n\nAn ally who regains Hit Points from your Bloom flight also gains a +1 status bonus to AC until the start of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Bloom Path"
+   ]
+  },
+  {
+   "id": "f38fbaac-4274-5906-9efb-fc52501e7296",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "World Tree",
+   "sortName": "world tree",
+   "level": 19,
+   "rarity": "common",
+   "traits": [
+    "soulbow"
+   ],
+   "description": "*Bloom path feature · 19th level*\n\nOnce per encounter, as 2 actions (concentrate), a tree of living light grows in an unoccupied space within 30 feet for 1 minute. At the start of each of your turns, each ally within 30 feet of it regains 6d8 Hit Points, and each enemy within 30 feet of it must succeed at a Fortitude save against your class DC or be sickened 1. It releases no Tension.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: Soulbow",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "soulbow",
+    "class-feature",
+    "bloom"
+   ],
+   "createdAt": "2026-11-15T12:00:00.000Z",
+   "updatedAt": "2026-11-15T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [
+    "Bloom Path"
+   ]
+  }
+ ]
+}
