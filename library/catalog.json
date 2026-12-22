@@ -1,6 +1,73 @@
 {
  "homebrews": [
   {
+   "id": "delvewright",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [],
+   "history": [
+    {
+     "version": "1",
+     "date": "2026-12-22",
+     "text": "First draft: the core rules, eight base patterns and four paths. Class feats are still to come."
+    }
+   ],
+   "sections": [
+    [
+     "overview",
+     "Overview"
+    ],
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "class-overview",
+     "Class overview"
+    ],
+    [
+     "the-grain",
+     "The Grain"
+    ],
+    [
+     "patterns",
+     "Patterns"
+    ],
+    [
+     "reroute-and-keystone",
+     "Reroute and Keystone"
+    ],
+    [
+     "paths",
+     "Paths"
+    ],
+    [
+     "class-features-by-level",
+     "Class features by level"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Delvewright",
+   "version": "1",
+   "tagline": "Every dungeon has a grain. Read it.",
+   "summary": "Lay traps in the middle of a fight, spring them on command and turn a dungeon's own hazards against it. Every trap you disarm can become one of yours.",
+   "ground": "#414858",
+   "accent": "#ffc873",
+   "updated": "2026-12-22",
+   "status": "draft",
+   "facts": {
+    "Key attribute": "Intelligence",
+    "Hit Points": "8 per level",
+    "Paths": "4"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M50 350 L50 182 A150 150 0 0 1 169 35 M231 35 A150 150 0 0 1 350 182 L350 350\" class=\"w\"/><path d=\"M104 350 L104 182 A96 96 0 0 1 177 89 M223 89 A96 96 0 0 1 296 182 L296 350\"/><path d=\"M104 182 L50 182 M114 140 L65 116 M141 106 L108 64 M259 106 L292 64 M286 140 L335 116 M296 182 L350 182\"/><path d=\"M50 238 L104 238 M50 294 L104 294 M296 238 L350 238 M296 294 L350 294\"/><path d=\"M164 22 L236 22 L224 98 L200 116 L176 98Z\" class=\"g\"/><path d=\"M200 36 L214 60 L200 88 L186 60Z\" class=\"h\"/><path d=\"M124 340 L124 190 Q128 122 200 122 Q272 122 276 190 L276 340\" class=\"f\"/><path d=\"M144 336 L144 200 Q148 144 200 144 Q252 144 256 200 L256 336\" class=\"f\"/><path d=\"M164 330 L176 262 L188 330Z M188 330 L200 226 L212 330Z M212 330 L224 262 L236 330Z\"/><path d=\"M200 176 L212 192 L200 208 L188 192Z\" class=\"s\"/><path d=\"M24 350 L376 350\" class=\"w\"/><path d=\"M60 368 L340 368\" class=\"f\"/></svg>",
+   "doc": "9b0c90e8ba",
+   "features": []
+  },
+  {
    "id": "environments",
    "system": "Pathfinder 2e",
    "type": "Rules",
@@ -3057,5 +3124,5 @@
    ]
   }
  ],
- "index": "20dfa26a26"
+ "index": "9db5821ef1"
 }
