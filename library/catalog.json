@@ -1,6 +1,155 @@
 {
  "homebrews": [
   {
+   "id": "monstrumologist",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [
+    {
+     "kind": "pdf",
+     "label": "PDF",
+     "name": "monstrumologist.pdf",
+     "version": "20",
+     "size": 12970198,
+     "hash": "bec66dc692"
+    },
+    {
+     "kind": "startome",
+     "label": "StarTome import",
+     "name": "monstrumologist-startome.json",
+     "version": "20",
+     "size": 94117,
+     "hash": "d3b88f17c8"
+    }
+   ],
+   "history": [
+    {
+     "version": "20",
+     "date": "2026-12-22",
+     "text": "Share the Page now shares one filled line per action, or two once the page is complete. Each failed Field Research raises your bonus by 1, up to +3. The page now has all its art, plus the PDF and a StarTome import to download."
+    }
+   ],
+   "sections": [
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "what-it-is-not",
+     "What it is not"
+    ],
+    [
+     "the-engine-monster-pages",
+     "The engine: monster pages"
+    ],
+    [
+     "preparation-prepared-pages-and-kin-matches",
+     "Preparation: prepared pages and kin matches"
+    ],
+    [
+     "studies",
+     "Studies"
+    ],
+    [
+     "class-features-by-level",
+     "Class features by level"
+    ],
+    [
+     "class-feats",
+     "Class feats"
+    ],
+    [
+     "appendix-class-feat-stat-blocks",
+     "Appendix: class feat stat blocks"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Monstrumologist",
+   "version": "20",
+   "tagline": "Know the monster. Then use it.",
+   "summary": "A field researcher who fills in a page on every monster and turns finished pages into bonuses for the party, borrowed attacks or grafted body parts.",
+   "ground": "#4d5312",
+   "accent": "#f4e58a",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Intelligence",
+    "Hit Points": "6 per level",
+    "Studies": "3"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M60 172 Q200 40 340 172 Q200 292 60 172Z\" /><path d=\"M86 172 Q200 66 314 172 Q200 266 86 172Z\" class=\"f\"/><circle cx=\"200.0\" cy=\"170.0\" r=\"54\" /><path d=\"M200 118 Q222 170 200 222 Q178 170 200 118Z\" class=\"s\"/><path d=\"M88.0 129.4 L58.6 112.4\" /><path d=\"M116.0 118.6 L92.0 94.5\" /><path d=\"M144.0 109.7 L127.0 80.3\" /><path d=\"M172.0 103.2 L163.2 70.4\" /><path d=\"M200.0 100.0 L200.0 66.0\" /><path d=\"M228.0 103.2 L236.8 70.4\" /><path d=\"M256.0 109.7 L273.0 80.3\" /><path d=\"M284.0 118.6 L308.0 94.5\" /><path d=\"M312.0 129.4 L341.4 112.4\" /><path d=\"M200 300 Q130 262 46 286 L46 372 Q130 346 200 380 Q270 346 354 372 L354 286 Q270 262 200 300 L200 380\" /><path d=\"M72 302 Q130 290 178 312\" class=\"f\"/><path d=\"M328 302 Q270 290 222 312\" class=\"f\"/><path d=\"M72 320 Q130 308 178 330\" class=\"f\"/><path d=\"M328 320 Q270 308 222 330\" class=\"f\"/><path d=\"M72 338 Q130 326 178 348\" class=\"f\"/><path d=\"M328 338 Q270 326 222 348\" class=\"f\"/></svg>",
+   "doc": "431d7aa320",
+   "artKind": "scene",
+   "art": "5fafd9caa7",
+   "images": [
+    {
+     "at": "The engine: monster pages",
+     "name": "img-the-engine-monster-pages.webp",
+     "w": 891,
+     "h": 934,
+     "hash": "ecea3f8a1f"
+    },
+    {
+     "at": "The page",
+     "name": "img-the-page.webp",
+     "w": 1200,
+     "h": 749,
+     "hash": "aee49dc9bc"
+    },
+    {
+     "at": "Study the Evidence · Class Feature 1",
+     "name": "img-study-the-evidence-class-feature-1.webp",
+     "w": 1200,
+     "h": 805,
+     "hash": "59e60146ac"
+    },
+    {
+     "at": "Post-Mortem · Class Feature 3",
+     "name": "img-post-mortem-class-feature-3.webp",
+     "w": 1200,
+     "h": 805,
+     "hash": "c6383e78d5"
+    },
+    {
+     "at": "Professor",
+     "name": "img-professor.webp",
+     "w": 726,
+     "h": 1108,
+     "hash": "a4e1d717bf"
+    },
+    {
+     "at": "Chimerist",
+     "name": "img-chimerist.webp",
+     "w": 783,
+     "h": 1178,
+     "hash": "ec2106b0c3"
+    },
+    {
+     "at": "Grafter (experimental)",
+     "name": "img-grafter-experimental.webp",
+     "w": 782,
+     "h": 1104,
+     "hash": "c925708364"
+    },
+    {
+     "at": "Burn the Page",
+     "name": "img-burn-the-page.webp",
+     "w": 1024,
+     "h": 985,
+     "hash": "5336f58310"
+    },
+    {
+     "at": "Grafted Hide · Class Feature 1",
+     "name": "img-grafted-hide-class-feature-1.webp",
+     "w": 1152,
+     "h": 706,
+     "hash": "1d259efc31"
+    }
+   ]
+  },
+  {
    "id": "shaman",
    "system": "Pathfinder 2e",
    "type": "Class",
@@ -261,147 +410,6 @@
      "w": 154,
      "h": 480,
      "hash": "95b5595ccc"
-    }
-   ]
-  },
-  {
-   "id": "monstrumologist",
-   "system": "Pathfinder 2e",
-   "type": "Class",
-   "files": [
-    {
-     "kind": "startome",
-     "label": "StarTome import",
-     "name": "monstrumologist-startome.json",
-     "version": "20",
-     "size": 94117,
-     "hash": "d3b88f17c8"
-    }
-   ],
-   "history": [
-    {
-     "version": "20",
-     "date": "2026-12-22",
-     "text": "Share the Page now shares one filled line per action, or two once the page is complete. Each failed Field Research raises your bonus by 1, up to +3. The page now has all its art, and a StarTome import to download."
-    }
-   ],
-   "sections": [
-    [
-     "design-pillars",
-     "Design pillars"
-    ],
-    [
-     "what-it-is-not",
-     "What it is not"
-    ],
-    [
-     "the-engine-monster-pages",
-     "The engine: monster pages"
-    ],
-    [
-     "preparation-prepared-pages-and-kin-matches",
-     "Preparation: prepared pages and kin matches"
-    ],
-    [
-     "studies",
-     "Studies"
-    ],
-    [
-     "class-features-by-level",
-     "Class features by level"
-    ],
-    [
-     "class-feats",
-     "Class feats"
-    ],
-    [
-     "appendix-class-feat-stat-blocks",
-     "Appendix: class feat stat blocks"
-    ],
-    [
-     "sources",
-     "Sources"
-    ]
-   ],
-   "title": "Monstrumologist",
-   "version": "20",
-   "tagline": "Know the monster. Then use it.",
-   "summary": "A field researcher who fills in a page on every monster and turns finished pages into bonuses for the party, borrowed attacks or grafted body parts.",
-   "ground": "#4d5312",
-   "accent": "#f4e58a",
-   "updated": "2026-12-22",
-   "facts": {
-    "Key attribute": "Intelligence",
-    "Hit Points": "6 per level",
-    "Studies": "3"
-   },
-   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M60 172 Q200 40 340 172 Q200 292 60 172Z\" /><path d=\"M86 172 Q200 66 314 172 Q200 266 86 172Z\" class=\"f\"/><circle cx=\"200.0\" cy=\"170.0\" r=\"54\" /><path d=\"M200 118 Q222 170 200 222 Q178 170 200 118Z\" class=\"s\"/><path d=\"M88.0 129.4 L58.6 112.4\" /><path d=\"M116.0 118.6 L92.0 94.5\" /><path d=\"M144.0 109.7 L127.0 80.3\" /><path d=\"M172.0 103.2 L163.2 70.4\" /><path d=\"M200.0 100.0 L200.0 66.0\" /><path d=\"M228.0 103.2 L236.8 70.4\" /><path d=\"M256.0 109.7 L273.0 80.3\" /><path d=\"M284.0 118.6 L308.0 94.5\" /><path d=\"M312.0 129.4 L341.4 112.4\" /><path d=\"M200 300 Q130 262 46 286 L46 372 Q130 346 200 380 Q270 346 354 372 L354 286 Q270 262 200 300 L200 380\" /><path d=\"M72 302 Q130 290 178 312\" class=\"f\"/><path d=\"M328 302 Q270 290 222 312\" class=\"f\"/><path d=\"M72 320 Q130 308 178 330\" class=\"f\"/><path d=\"M328 320 Q270 308 222 330\" class=\"f\"/><path d=\"M72 338 Q130 326 178 348\" class=\"f\"/><path d=\"M328 338 Q270 326 222 348\" class=\"f\"/></svg>",
-   "doc": "431d7aa320",
-   "artKind": "scene",
-   "art": "5fafd9caa7",
-   "images": [
-    {
-     "at": "The engine: monster pages",
-     "name": "img-the-engine-monster-pages.webp",
-     "w": 891,
-     "h": 934,
-     "hash": "ecea3f8a1f"
-    },
-    {
-     "at": "The page",
-     "name": "img-the-page.webp",
-     "w": 1200,
-     "h": 749,
-     "hash": "aee49dc9bc"
-    },
-    {
-     "at": "Study the Evidence · Class Feature 1",
-     "name": "img-study-the-evidence-class-feature-1.webp",
-     "w": 1200,
-     "h": 805,
-     "hash": "59e60146ac"
-    },
-    {
-     "at": "Post-Mortem · Class Feature 3",
-     "name": "img-post-mortem-class-feature-3.webp",
-     "w": 1200,
-     "h": 805,
-     "hash": "c6383e78d5"
-    },
-    {
-     "at": "Professor",
-     "name": "img-professor.webp",
-     "w": 726,
-     "h": 1108,
-     "hash": "a4e1d717bf"
-    },
-    {
-     "at": "Chimerist",
-     "name": "img-chimerist.webp",
-     "w": 783,
-     "h": 1178,
-     "hash": "ec2106b0c3"
-    },
-    {
-     "at": "Grafter (experimental)",
-     "name": "img-grafter-experimental.webp",
-     "w": 782,
-     "h": 1104,
-     "hash": "c925708364"
-    },
-    {
-     "at": "Burn the Page",
-     "name": "img-burn-the-page.webp",
-     "w": 1024,
-     "h": 985,
-     "hash": "5336f58310"
-    },
-    {
-     "at": "Grafted Hide · Class Feature 1",
-     "name": "img-grafted-hide-class-feature-1.webp",
-     "w": 1152,
-     "h": 706,
-     "hash": "1d259efc31"
     }
    ]
   },
@@ -1992,5 +2000,5 @@
    ]
   }
  ],
- "index": "2343c2904a"
+ "index": "b13da12447"
 }
