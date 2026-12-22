@@ -1,6 +1,6 @@
 ## Design pillars
 
-The Cultivator is a martial class that fights with qi techniques instead of spells, and every path buys two of power, range and versatility by paying in the third. Written in Remaster wording; legacy material is used only as inspiration. Everything here is a first draft for your review.
+The Cultivator is a martial class that fights with qi techniques instead of spells, and every path buys two of power, range and versatility by paying in the third. Written in Remaster wording; legacy material is used only as inspiration.
 
 - **No spellcasting.** Techniques are class actions with the *technique* trait. They use no spell slots, no tradition and no spell attack rolls.
 - **At-will, but gated.** Basic techniques can be used every turn and build **qi flow**. Stronger techniques spend flow, so the best effects need set-up.
@@ -844,8 +844,6 @@ At 20th level you learn one of these two Transcendent Arts. Each can be used onc
 | The Bell That Tolls Forever | 5 |
 | Diamond Bell Body | 4 |
 
-**Open questions.** Interpose is now a swap, so it no longer duplicates Meridian's Share the Burden, but check it against Shadow Swap. Does the reaction budget survive Brass Rebuke, Echo, Interpose, Brass Shell and Heaven's Bell competing? Hitting you gives Resonance for free, so check that the loop doesn't reward standing still. Bosses with high Fortitude saves may shrug off the implosion, so test the numbers against level -1 and level +2 creatures. Body of the Bell raises the implosion to 1d8 per realm, which may be too much on top of Unmoving Bell's chain.
-
 ## Path: Drunken Fist
 
 The wuxia classic: the master who sways, stumbles and lets the enemy's own force do the work, so that the people who try to hit him end up hitting themselves. Its power comes from momentum and from the ground (forced movement, collisions and knocking enemies prone), and its trick is *Don't Hit Yourself*. Mobility is not one of the three poles of the rule of two, so it is a feature of the path, not the trade.
@@ -926,8 +924,6 @@ At 20th level you learn one of these two Transcendent Arts. Each can be used onc
 | --- | --- |
 | Heaven and Earth Turn Over | 5 |
 | The Immortal's Dream | 4 |
-
-**Open questions.** Forced movement and knockdown overlap with Sword's Disarm and Trip and with Golden Bell's Pushing Peal, so the three need clear roles. Big and flying creatures resist being moved or knocked prone, so the path needs Plan B tools against them (Dizzying Dance and Befuddling Aura are the answer so far). Don't Hit Yourself and the capstone make melee attackers feel bad, so check that they don't solve every duel on their own. Collision's one-per-round cap and its dice need to be compared with Strike Art benchmarks. Flow for distance moved is not in the path: it would reward kiting and pay flow outside Forms.
 
 ## Path: Tribulation
 
@@ -1025,8 +1021,6 @@ At 20th level you learn one of these two Transcendent Arts. Each can be used onc
 | --- | --- |
 | The Dragon of Heavenly Punishment | 5 |
 | Mandate of Heaven | 4 |
-
-**Open questions.** The Tribulation's free strike is half an Art for each target, but with four dragons at Ascension and Tempered on top it may still outrun the Strike Art benchmarks, so test it with and without the extra action. Check that the Tribulation really falls about every third Art: Practiced Arts give Notice too, and a run of cost-3 Arts reaches it in two. Tempered stacks cost reduction, damage, flow and an extra action by Ascension, which may be too much for one turn. A slowed or stunned turn on top of Tempered should sting, but test whether a bad save makes the reward feel wasted. Electricity resistance and immunity shut the path down until Soul, so its Arts should keep a few force or physical options. Lightning Veil, Judgment of Heaven and Survive the Thunder compete for one reaction. Mandate of Heaven puts a Tribulation on each of three turns, which is the most dangerous number here.
 
 ## Cultivator items
 

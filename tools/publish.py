@@ -33,6 +33,8 @@ def digest(p):
 
 def clean_doc(text, drop):
     text = text.replace('\r', '').replace('▲ ', '').replace('▲', '')
+    text = re.sub(r'^\*\*Open questions?\b.*\n?', '', text, flags=re.M)      # designer notes inside chapters
+    text = re.sub(r' ?Everything here is a first draft for your review\.', '', text)
     parts = re.split(r'^## (.+)$', text, flags=re.M)
     intro = []
     for para in re.split(r'\n\s*\n', parts[0]):
