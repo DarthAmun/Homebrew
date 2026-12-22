@@ -144,6 +144,7 @@ const key = s => s.toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').r
 
 function render(md, h) {
   const out = []; let plain = [], stat = null;
+  const heads = new Set([...md.matchAll(/^### (.+)$/gm)].map(m => m[1].trim()));
   const html = lines => marked.parse(lines.join('\n')).replace(/<table>/g, '<div class="scroll" tabindex="0"><table>').replace(/<\/table>/g, '</table></div>');
   const flush = () => {
     if (stat) {
@@ -152,7 +153,8 @@ function render(md, h) {
         if (!ICON[a.trim().toLowerCase()]) return m;
         act = glyph(a.trim().toLowerCase()); return '';
       }).replace(/; *(?=\n|$)/, '');
-      const pic = (h.images || []).find(x => x.at === stat.name);
+      // a ### heading with the same name already shows the picture
+      const pic = !heads.has(stat.name) && (h.images || []).find(x => x.at === stat.name);
       const own = (h.images || []).find(x => x.at === `${stat.name} · ${stat.label}`);
       const tok = own && own.w <= 1.3 * own.h;
       const art = !own ? '' : tok ? `<img class="token" src="${imgUrl(h, own)}" width="${own.w}" height="${own.h}" alt="" loading="lazy">` : plate(h, own);
