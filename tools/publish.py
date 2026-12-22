@@ -12,7 +12,8 @@
 Existing entries keep every field you don't pass. A --file replaces the earlier file of the same
 kind (pdf, startome, pathbuilder, other+name) and remembers the version it belongs to.
 --art is the big picture: an opaque cover fills the screen, a cutout PNG stands on the colour.
---chapter-art puts a picture at a chapter (## title, shown above it) or at a ### heading inside one.
+--chapter-art puts a picture at a chapter (## title, shown above it), at a ### heading inside one,
+or above a stat block (its bold name, e.g. "Water Initiate").
 """
 import argparse, datetime, hashlib, json, re, shutil, sys
 from pathlib import Path
@@ -37,6 +38,8 @@ def digest(p):
 def clean_doc(text, drop):
     text = text.replace('\r', '').replace('▲ ', '').replace('▲', '')
     text = re.sub(r'^\*\*Open questions?\b.*\n?', '', text, flags=re.M)      # designer notes inside chapters
+    text = re.sub(r'^\*Image: [^*\n]+\*\n?', '', text, flags=re.M)
+    text = re.sub(r'\[([^\]]+)\]\(https://claude\.ai/[^)]*\)', r'\1', text)   # private doc links stay off the site          # placeholders the doc export leaves for pictures
     text = re.sub(r' ?Everything here is a first draft for your review\.', '', text)
     parts = re.split(r'^## (.+)$', text, flags=re.M)
     intro = []
@@ -180,6 +183,7 @@ def main():
         h['art'] = digest(out / 'art.webp')
     doc_text = (out / 'doc.md').read_text(encoding='utf-8')
     heads = {m.group(1).strip() for m in re.finditer(r'^##+ (.+)$', doc_text, re.M)}
+    heads |= {STAT.match(l).group(1).strip() for l in doc_text.split('\n') if STAT.match(l)}
     for spec in a.chapter_art:
         f, _, at = spec.partition('=')
         at = at.strip()

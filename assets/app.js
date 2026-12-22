@@ -152,7 +152,8 @@ function render(md, h) {
         if (!ICON[a.trim().toLowerCase()]) return m;
         act = glyph(a.trim().toLowerCase()); return '';
       }).replace(/; *(?=\n|$)/, '');
-      out.push(`<article class="stat" id="s-${key(stat.name)}"><header><h4>${esc(stat.name)} ${act}</h4><span>${esc(stat.label)}</span></header>
+      const pic = (h.images || []).find(x => x.at === stat.name);
+      out.push(`${pic ? plate(h, pic) : ''}<article class="stat" id="s-${key(stat.name)}"><header><h4>${esc(stat.name)} ${act}</h4><span>${esc(stat.label)}</span></header>
         <ul class="traits">${stat.traits.split(',').map(t => `<li>${esc(t.trim())}</li>`).join('')}</ul>${html(body.split('\n'))}</article>`);
       stat = null;
     }

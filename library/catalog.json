@@ -1,6 +1,414 @@
 {
  "homebrews": [
   {
+   "id": "conduit-bestiary",
+   "system": "Pathfinder 2e",
+   "type": "Bestiary",
+   "files": [
+    {
+     "kind": "startome",
+     "label": "StarTome import",
+     "name": "conduit-bestiary-startome.json",
+     "version": "4",
+     "size": 229533,
+     "hash": "f2dbb3d451"
+    }
+   ],
+   "history": [
+    {
+     "version": "4",
+     "date": "2026-12-22",
+     "text": "First release on this site."
+    }
+   ],
+   "sections": [
+    [
+     "introduction",
+     "Introduction"
+    ],
+    [
+     "building-notes",
+     "Building notes"
+    ],
+    [
+     "common-domains",
+     "Common domains"
+    ],
+    [
+     "rare-domains",
+     "Rare domains"
+    ]
+   ],
+   "title": "Conduit Bestiary",
+   "version": "4",
+   "tagline": "Sixteen domains, three ranks each.",
+   "summary": "Forty-eight Conduit foes and allies, from first-year initiates to old masters. Each domain shows up at levels 3, 9 and 15, ready for an academy full of mages.",
+   "ground": "#4b1f6e",
+   "accent": "#e9c4ff",
+   "updated": "2026-12-22",
+   "facts": {
+    "Creatures": "48",
+    "Levels": "3, 9 and 15",
+    "Domains": "16"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\"><circle cx=\"200\" cy=\"200\" r=\"186\" class=\"f\"/><circle cx=\"200\" cy=\"200\" r=\"150\"/><path d=\"M110 280 L200 220 L290 280\" class=\"w\"/><path d=\"M110 225 L200 165 L290 225\" class=\"w\"/><path d=\"M110 170 L200 110 L290 170\" class=\"w\"/><path d=\"M200 50 L214 72 L200 94 L186 72Z\" class=\"g\"/><path d=\"M200 94 L200 110\" class=\"f\"/><path d=\"M200 220 L200 335\" class=\"f\"/><circle cx=\"200\" cy=\"322\" r=\"10\" class=\"s\"/><path d=\"M80 200 L58 200\" class=\"f\"/><path d=\"M320 200 L342 200\" class=\"f\"/></svg>",
+   "doc": "7d495dd50e",
+   "artKind": "scene",
+   "art": "664bfaaf22",
+   "images": [
+    {
+     "at": "Common domains",
+     "name": "img-common-domains.webp",
+     "w": 1200,
+     "h": 620,
+     "hash": "9f809cae6c"
+    },
+    {
+     "at": "Rare domains",
+     "name": "img-rare-domains.webp",
+     "w": 1200,
+     "h": 621,
+     "hash": "d168332a3c"
+    },
+    {
+     "at": "Water Initiate",
+     "name": "img-water-initiate.webp",
+     "w": 623,
+     "h": 1075,
+     "hash": "765d03a139"
+    },
+    {
+     "at": "Water Adept",
+     "name": "img-water-adept.webp",
+     "w": 759,
+     "h": 1125,
+     "hash": "4b817d966f"
+    },
+    {
+     "at": "Water Master",
+     "name": "img-water-master.webp",
+     "w": 848,
+     "h": 1184,
+     "hash": "ee8a97e3f7"
+    },
+    {
+     "at": "Fire Initiate",
+     "name": "img-fire-initiate.webp",
+     "w": 757,
+     "h": 1129,
+     "hash": "c62332ae09"
+    },
+    {
+     "at": "Fire Adept",
+     "name": "img-fire-adept.webp",
+     "w": 779,
+     "h": 1147,
+     "hash": "0a1059496b"
+    },
+    {
+     "at": "Fire Master",
+     "name": "img-fire-master.webp",
+     "w": 787,
+     "h": 1200,
+     "hash": "35719c8ceb"
+    },
+    {
+     "at": "Sand Initiate",
+     "name": "img-sand-initiate.webp",
+     "w": 746,
+     "h": 1185,
+     "hash": "2fc54df8a6"
+    },
+    {
+     "at": "Sand Adept",
+     "name": "img-sand-adept.webp",
+     "w": 778,
+     "h": 1125,
+     "hash": "b4e87409f9"
+    },
+    {
+     "at": "Sand Master",
+     "name": "img-sand-master.webp",
+     "w": 781,
+     "h": 1197,
+     "hash": "67663b4ca9"
+    },
+    {
+     "at": "Ice Initiate",
+     "name": "img-ice-initiate.webp",
+     "w": 753,
+     "h": 1177,
+     "hash": "286358e4c5"
+    },
+    {
+     "at": "Ice Adept",
+     "name": "img-ice-adept.webp",
+     "w": 734,
+     "h": 1200,
+     "hash": "2aafabe524"
+    },
+    {
+     "at": "Ice Master",
+     "name": "img-ice-master.webp",
+     "w": 796,
+     "h": 1188,
+     "hash": "53e1b1bd0e"
+    },
+    {
+     "at": "Gravity Initiate",
+     "name": "img-gravity-initiate.webp",
+     "w": 600,
+     "h": 1142,
+     "hash": "33aeff9e01"
+    },
+    {
+     "at": "Gravity Adept",
+     "name": "img-gravity-adept.webp",
+     "w": 783,
+     "h": 1162,
+     "hash": "90e034dcb0"
+    },
+    {
+     "at": "Gravity Master",
+     "name": "img-gravity-master.webp",
+     "w": 746,
+     "h": 1154,
+     "hash": "6d60b9bf30"
+    },
+    {
+     "at": "Wood Initiate",
+     "name": "img-wood-initiate.webp",
+     "w": 634,
+     "h": 1164,
+     "hash": "f88b76fdac"
+    },
+    {
+     "at": "Wood Adept",
+     "name": "img-wood-adept.webp",
+     "w": 765,
+     "h": 1143,
+     "hash": "37e1f171cf"
+    },
+    {
+     "at": "Wood Master",
+     "name": "img-wood-master.webp",
+     "w": 786,
+     "h": 1200,
+     "hash": "bf9f948b53"
+    },
+    {
+     "at": "Lightning Initiate",
+     "name": "img-lightning-initiate.webp",
+     "w": 660,
+     "h": 1126,
+     "hash": "a5105ef861"
+    },
+    {
+     "at": "Lightning Adept",
+     "name": "img-lightning-adept.webp",
+     "w": 738,
+     "h": 1154,
+     "hash": "2448015a6b"
+    },
+    {
+     "at": "Lightning Master",
+     "name": "img-lightning-master.webp",
+     "w": 779,
+     "h": 1166,
+     "hash": "fe8a64559e"
+    },
+    {
+     "at": "Time Initiate",
+     "name": "img-time-initiate.webp",
+     "w": 764,
+     "h": 1179,
+     "hash": "ea58890a0a"
+    },
+    {
+     "at": "Time Adept",
+     "name": "img-time-adept.webp",
+     "w": 764,
+     "h": 1100,
+     "hash": "7d9e794a03"
+    },
+    {
+     "at": "Time Master",
+     "name": "img-time-master.webp",
+     "w": 704,
+     "h": 1180,
+     "hash": "0cfcb3d18f"
+    },
+    {
+     "at": "Fate Initiate",
+     "name": "img-fate-initiate.webp",
+     "w": 779,
+     "h": 1170,
+     "hash": "75423d8893"
+    },
+    {
+     "at": "Fate Adept",
+     "name": "img-fate-adept.webp",
+     "w": 767,
+     "h": 1131,
+     "hash": "e043a228d8"
+    },
+    {
+     "at": "Fate Master",
+     "name": "img-fate-master.webp",
+     "w": 836,
+     "h": 1200,
+     "hash": "1544683736"
+    },
+    {
+     "at": "Mimic Initiate",
+     "name": "img-mimic-initiate.webp",
+     "w": 739,
+     "h": 1113,
+     "hash": "36da1fa333"
+    },
+    {
+     "at": "Mimic Adept",
+     "name": "img-mimic-adept.webp",
+     "w": 751,
+     "h": 1136,
+     "hash": "ad41b1ffbb"
+    },
+    {
+     "at": "Mimic Master",
+     "name": "img-mimic-master.webp",
+     "w": 820,
+     "h": 1200,
+     "hash": "17a981fe8c"
+    },
+    {
+     "at": "Slime Initiate",
+     "name": "img-slime-initiate.webp",
+     "w": 658,
+     "h": 1155,
+     "hash": "dd3ef6e10a"
+    },
+    {
+     "at": "Slime Adept",
+     "name": "img-slime-adept.webp",
+     "w": 770,
+     "h": 1150,
+     "hash": "20691e4c0b"
+    },
+    {
+     "at": "Slime Master",
+     "name": "img-slime-master.webp",
+     "w": 774,
+     "h": 1155,
+     "hash": "380644449f"
+    },
+    {
+     "at": "Strings Initiate",
+     "name": "img-strings-initiate.webp",
+     "w": 741,
+     "h": 1175,
+     "hash": "54cbc1c140"
+    },
+    {
+     "at": "Strings Adept",
+     "name": "img-strings-adept.webp",
+     "w": 775,
+     "h": 1131,
+     "hash": "ed88fe16f9"
+    },
+    {
+     "at": "Strings Master",
+     "name": "img-strings-master.webp",
+     "w": 840,
+     "h": 1200,
+     "hash": "1aaf48bb83"
+    },
+    {
+     "at": "Ghost Initiate",
+     "name": "img-ghost-initiate.webp",
+     "w": 719,
+     "h": 1096,
+     "hash": "7bc78ba6ca"
+    },
+    {
+     "at": "Ghost Adept",
+     "name": "img-ghost-adept.webp",
+     "w": 743,
+     "h": 1138,
+     "hash": "44b1753031"
+    },
+    {
+     "at": "Ghost Master",
+     "name": "img-ghost-master.webp",
+     "w": 768,
+     "h": 1179,
+     "hash": "eaae3d3df8"
+    },
+    {
+     "at": "Virus Initiate",
+     "name": "img-virus-initiate.webp",
+     "w": 611,
+     "h": 1140,
+     "hash": "b51fc550a6"
+    },
+    {
+     "at": "Virus Adept",
+     "name": "img-virus-adept.webp",
+     "w": 794,
+     "h": 1200,
+     "hash": "d4491c211f"
+    },
+    {
+     "at": "Virus Master",
+     "name": "img-virus-master.webp",
+     "w": 775,
+     "h": 1172,
+     "hash": "6b181db96b"
+    },
+    {
+     "at": "Stars Initiate",
+     "name": "img-stars-initiate.webp",
+     "w": 626,
+     "h": 1072,
+     "hash": "616741dd7c"
+    },
+    {
+     "at": "Stars Adept",
+     "name": "img-stars-adept.webp",
+     "w": 755,
+     "h": 1137,
+     "hash": "574e3517d2"
+    },
+    {
+     "at": "Stars Master",
+     "name": "img-stars-master.webp",
+     "w": 816,
+     "h": 1200,
+     "hash": "8151b68c16"
+    },
+    {
+     "at": "Seals Initiate",
+     "name": "img-seals-initiate.webp",
+     "w": 747,
+     "h": 1066,
+     "hash": "bf9604e9d7"
+    },
+    {
+     "at": "Seals Adept",
+     "name": "img-seals-adept.webp",
+     "w": 725,
+     "h": 1190,
+     "hash": "bc46ee2608"
+    },
+    {
+     "at": "Seals Master",
+     "name": "img-seals-master.webp",
+     "w": 744,
+     "h": 1189,
+     "hash": "cdb1fbd5f5"
+    }
+   ]
+  },
+  {
    "id": "conduit",
    "system": "Pathfinder 2e",
    "type": "Class",
@@ -1147,5 +1555,5 @@
    "doc": "245c1e3673"
   }
  ],
- "index": "0c000bf78e"
+ "index": "e2619c1b1b"
 }
