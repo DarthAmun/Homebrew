@@ -181,6 +181,9 @@ tbody tr:nth-child(odd) { background: var(--band); }
 .stat h4 { margin: 0; font-size: 1.6rem; }
 .stat header > span { font-weight: 700; white-space: nowrap; }
 .stat p { margin-bottom: .55em; }
+.stat .token { float: right; width: 7rem; height: auto; margin: .25rem 0 .5rem 1rem; filter: drop-shadow(0 .3rem .6rem rgb(0 0 0 / .35)); }
+.stat.with-token::after { content: ''; display: block; clear: both; }
+.stat .plate { margin: .5rem auto .75rem; }
 .stat.found { background: var(--band); box-shadow: 0 0 0 .75rem var(--band); }
 .traits { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem; margin: .45rem 0 .6rem; }
 .traits li { margin: 0 !important; background: var(--ground); color: white; font-weight: 700; font-size: .92rem; line-height: 1; padding: .32rem .5rem; }

@@ -153,8 +153,11 @@ function render(md, h) {
         act = glyph(a.trim().toLowerCase()); return '';
       }).replace(/; *(?=\n|$)/, '');
       const pic = (h.images || []).find(x => x.at === stat.name);
-      out.push(`${pic ? plate(h, pic) : ''}<article class="stat" id="s-${key(stat.name)}"><header><h4>${esc(stat.name)} ${act}</h4><span>${esc(stat.label)}</span></header>
-        <ul class="traits">${stat.traits.split(',').map(t => `<li>${esc(t.trim())}</li>`).join('')}</ul>${html(body.split('\n'))}</article>`);
+      const own = (h.images || []).find(x => x.at === `${stat.name} · ${stat.label}`);
+      const tok = own && own.w <= 1.3 * own.h;
+      const art = !own ? '' : tok ? `<img class="token" src="${imgUrl(h, own)}" width="${own.w}" height="${own.h}" alt="" loading="lazy">` : plate(h, own);
+      out.push(`${pic ? plate(h, pic) : ''}<article class="stat${tok ? ' with-token' : ''}" id="s-${key(stat.name)}"><header><h4>${esc(stat.name)} ${act}</h4><span>${esc(stat.label)}</span></header>
+        <ul class="traits">${stat.traits.split(',').map(t => `<li>${esc(t.trim())}</li>`).join('')}</ul>${art}${html(body.split('\n'))}</article>`);
       stat = null;
     }
     if (plain.length) { out.push(html(plain)); plain = []; }

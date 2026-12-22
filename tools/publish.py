@@ -13,7 +13,8 @@ Existing entries keep every field you don't pass. A --file replaces the earlier 
 kind (pdf, startome, pathbuilder, other+name) and remembers the version it belongs to.
 --art is the big picture: an opaque cover fills the screen, a cutout PNG stands on the colour.
 --chapter-art puts a picture at a chapter (## title, shown above it), at a ### heading inside one,
-or above a stat block (its bold name, e.g. "Water Initiate").
+or above a stat block (its bold name, e.g. "Water Initiate"), or inside one ("Name · Label": a token
+beside the text, or a wide picture under the header).
 """
 import argparse, datetime, hashlib, json, re, shutil, sys
 from pathlib import Path
@@ -83,6 +84,12 @@ def picture(src, dst, box):
     im.thumbnail(box)
     im.save(dst, quality=82)
     return cut, im.size
+
+
+def wide(src):
+    from PIL import Image
+    w, h = Image.open(src).size
+    return w > 1.3 * h
 
 
 def load():
@@ -184,6 +191,10 @@ def main():
     doc_text = (out / 'doc.md').read_text(encoding='utf-8')
     heads = {m.group(1).strip() for m in re.finditer(r'^##+ (.+)$', doc_text, re.M)}
     heads |= {STAT.match(l).group(1).strip() for l in doc_text.split('\n') if STAT.match(l)}
+    # "Name · Label" ("Stoneskin Totem · Totem 1") puts the picture inside that one stat block:
+    # a tall or square picture (a token) stands beside its text, a wide one under its header
+    blocks = {f'{m.group(1)} · {m.group(2).strip()}' for m in map(STAT.match, doc_text.split('\n')) if m}
+    heads |= blocks
     for spec in a.chapter_art:
         f, _, at = spec.partition('=')
         at = at.strip()
@@ -192,7 +203,7 @@ def main():
         if at not in heads:
             sys.exit(f'no heading "{at}" in the published text')
         name = 'img-' + slug(at) + '.webp'
-        _, (w, hh) = picture(f, out / name, (1200, 1200))
+        _, (w, hh) = picture(f, out / name, (480, 480) if at in blocks and not wide(f) else (1200, 1200))
         h['images'] = [x for x in h.get('images', []) if x['at'] != at]
         h['images'].append({'at': at, 'name': name, 'w': w, 'h': hh, 'hash': digest(out / name)})
         print('art:', name, '->', at)
