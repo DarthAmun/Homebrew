@@ -50,7 +50,7 @@ function groups() {
 
 function showcase(h) {
   paint(h);
-  document.title = `${h.title} – Amon's Homebrew`;
+  document.title = `${h.title} – DarthAmun's Homebrew`;
   document.body.className = 'show';
   const g = groups();
   const list = catalog.homebrews.filter(x => !g || filter === 'All' || x[g.key] === filter || x === h);
@@ -109,7 +109,7 @@ function showcase(h) {
 
 function footer(h) {
   const paizo = /pathfinder|starfinder/i.test(h.system);
-  return `<footer><p>Homebrew by Amon. Unofficial, free, and made for the table.</p>${paizo ? `<p>This site uses trademarks and/or copyrights owned by Paizo Inc., used under Paizo's Community Use Policy (<a href="https://paizo.com/licenses/communityuse">paizo.com/licenses/communityuse</a>). We are expressly prohibited from charging you to use or access this content. This site is not published, endorsed, or specifically approved by Paizo. For more information about Paizo Inc. and Paizo products, visit <a href="https://paizo.com">paizo.com</a>.</p>` : ''}</footer>`;
+  return `<footer><p>Homebrew by DarthAmun. Unofficial, free, and made for the table.</p>${paizo ? `<p>This site uses trademarks and/or copyrights owned by Paizo Inc., used under Paizo's Community Use Policy (<a href="https://paizo.com/licenses/communityuse">paizo.com/licenses/communityuse</a>). We are expressly prohibited from charging you to use or access this content. This site is not published, endorsed, or specifically approved by Paizo. For more information about Paizo Inc. and Paizo products, visit <a href="https://paizo.com">paizo.com</a>.</p>` : ''}</footer>`;
 }
 
 async function keepButton(h) {

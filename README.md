@@ -1,6 +1,6 @@
 # Homebrew
 
-Amon's tabletop homebrew as an offline-first website: https://darthamun.github.io/Homebrew/
+DarthAmun's tabletop homebrew as an offline-first website: https://darthamun.github.io/Homebrew/
 
 - `library/` holds the published content. `catalog.json` lists every homebrew; each has its own folder with the text (`doc.md`), art and downloads.
 - `tools/publish.py` adds or updates a homebrew. Don't edit `library/` or the build lines in `sw.js` by hand.

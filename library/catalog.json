@@ -71,8 +71,8 @@
      "label": "PDF",
      "name": "shaman.pdf",
      "version": "10",
-     "size": 5789779,
-     "hash": "7e78af0093"
+     "size": 6061603,
+     "hash": "b94df06dbe"
     },
     {
      "kind": "pathbuilder",
@@ -335,8 +335,8 @@
      "label": "PDF",
      "name": "monstrumologist.pdf",
      "version": "20",
-     "size": 12970198,
-     "hash": "bec66dc692"
+     "size": 12983257,
+     "hash": "04cf692c5b"
     },
     {
      "kind": "startome",
@@ -692,8 +692,8 @@
      "label": "PDF",
      "name": "transplants.pdf",
      "version": "7",
-     "size": 11005618,
-     "hash": "a287940f55"
+     "size": 11018517,
+     "hash": "8338dff8c2"
     }
    ],
    "history": [
@@ -1211,8 +1211,8 @@
      "label": "PDF",
      "name": "conduit.pdf",
      "version": "22",
-     "size": 45484530,
-     "hash": "780a9defef"
+     "size": 45514935,
+     "hash": "f6217ff8d9"
     },
     {
      "kind": "startome",

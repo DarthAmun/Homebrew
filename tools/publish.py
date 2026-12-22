@@ -42,6 +42,7 @@ def clean_doc(text, drop):
     text = re.sub(r'^\*Image: [^*\n]+\*\n?', '', text, flags=re.M)
     text = re.sub(r'\[([^\]]+)\]\(https://claude\.ai/[^)]*\)', r'\1', text)   # private doc links stay off the site          # placeholders the doc export leaves for pictures
     text = re.sub(r' ?Everything here is a first draft for your review\.', '', text)
+    text = re.sub(r'\bAmon\b', 'DarthAmun', text)   # public name
     parts = re.split(r'^## (.+)$', text, flags=re.M)
     intro = []
     for para in re.split(r'\n\s*\n', parts[0]):
