@@ -29,7 +29,16 @@ function paint(h) {
 }
 
 /* ---------- showcase ---------- */
-const figure = h => h.art ? `<img class="art" src="${artUrl(h)}" alt="">` : h.emblem.replace('<svg', '<svg class="emblem"');
+// the emblem always draws itself first; art fades in once the drawing is done and the picture has loaded
+const figure = h => h.emblem.replace('<svg', '<svg class="emblem"') + (h.art ? `<img class="art" src="${artUrl(h)}" alt="">` : '');
+async function reveal() {
+  const img = $('.figure .art');
+  if (!img) return;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  try { await Promise.all([img.decode(), new Promise(r => setTimeout(r, still ? 0 : 1150))]); }
+  catch { return; } // the picture is missing: the emblem stays
+  img.closest('.figure').classList.add('ready');
+}
 
 function groups() {
   const systems = [...new Set(catalog.homebrews.map(h => h.system))];
@@ -95,6 +104,7 @@ function showcase(h) {
   const ul = $('.roster ul');
   ul.scrollLeft = cur.offsetLeft - ul.clientWidth / 2 + cur.offsetWidth / 2;
   keepButton(h);
+  reveal();
 }
 
 function footer(h) {

@@ -1,5 +1,5 @@
 // BUILD and SHELL are written by tools/publish.py
-const BUILD = '9fedff9476';
+const BUILD = '527cd5370a';
 const SHELL = ["./", "index.html", "manifest.webmanifest", "assets/app.js", "assets/fonts/alegreya-sans-400-italic.woff2", "assets/fonts/alegreya-sans-400-normal.woff2", "assets/fonts/alegreya-sans-700-normal.woff2", "assets/fonts/grenze-gotisch.woff2", "assets/icon-192.png", "assets/icon-512.png", "assets/icon.svg", "assets/marked.js", "assets/style.css"];
 const SHELL_CACHE = 'homebrew-shell-' + BUILD;
 const LIBRARY = 'homebrew-library'; // docs, art and saved downloads; the page adds and removes entries
