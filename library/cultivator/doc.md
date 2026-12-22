@@ -473,7 +473,7 @@ The Paper path folds sheets into weapons, ribbons, wings and beasts. It has the 
 
 **Sheets Without End** (13th, Soul). You regain one sheet at the start of each of your turns in an encounter, up to your daily maximum, so your supply stops running out mid-fight. You can fold martial weapons (5 sheets) and medium armor (10 sheets) that work like the mundane items.
 
-**Skin of Paper** (17th, Ascension). Sheets are woven into your qi and your tether is gone. Folded Arts no longer consume sheets, and your working sheet is always in your sleeve and can't be disarmed. Sheets are now needed only for Papercraft items.&#32;
+**Skin of Paper** (17th, Ascension). Sheets are woven into your qi and your tether is gone. Folded Arts no longer consume sheets, and your working sheet is always in your sleeve and can't be disarmed. Sheets are now needed only for Papercraft items.
 
 **Paper Storm** (17th, Ascension). As a single action with the manipulate trait, you can start or end a storm of sheets that orbits you in a 5-foot emanation. While it is active you have standard cover (+2 circumstance bonus to AC and Reflex saves) against attacks and effects from more than 5 feet away, and an enemy that starts its turn adjacent to you takes 3d4 slashing damage with a basic Reflex save against your technique DC. The storm is only a barrier and a hazard: it never acts on its own.
 
