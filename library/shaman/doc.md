@@ -359,7 +359,7 @@ The great totem leans into the blow. It takes the Strike's damage first, applyin
 
 **Rite features at higher levels**
 
-**Deep Roots** · Rite feature 7 · Shaman, Totem
+**Bedrock Roots** · Rite feature 7 · Shaman, Totem
 
 Your great totem drives its roots into the bedrock. It gains Hit Points equal to your level and can't be moved against your will, by forced movement or by any other effect. You can still move it with Project Totem.
 
@@ -442,7 +442,7 @@ A feat that costs a carved totem uses up an unspent one from your bundle, so the
 | Level | Feat | Effect | Rite |
 | --- | --- | --- | --- |
 | 1 | Elemental Imbuement | Your weapon deals extra damage of a planted element |  |
-| 1 | Spirit Speaker | Recall Knowledge on elementals and spirits with Nature; talk to elementals |  |
+| 1 | Elemental Kinspeech | Recall Knowledge on elementals and spirits with Nature; talk to elementals |  |
 | 1 | Storm Ward | Lightning wards that shock melee attackers |  |
 | 1 | Tremor Totem | Earth totem against fear and mind control |  |
 | 2 | Quick Carving | Restore one spent totem in a 10-minute rest |  |
@@ -489,7 +489,7 @@ A feat that costs a carved totem uses up an unspent one from your bundle, so the
 
 You draw the element of one of your planted totems into a weapon you wield, or into your fists. Until the end of the encounter, or until you use this action again, Strikes with it deal extra damage equal to *T*. The type depends on the element: bludgeoning for earth, fire for fire, cold for water, electricity for air.
 
-**Spirit Speaker** · Feat 1 · Shaman
+**Elemental Kinspeech** · Feat 1 · Shaman
 
 You can use Nature to Recall Knowledge about elementals and creatures with the spirit trait. You can speak with any elemental whose element matches one of your planted totems as if you shared a language, and you gain a +1 circumstance bonus to Diplomacy checks against such elementals.
 
