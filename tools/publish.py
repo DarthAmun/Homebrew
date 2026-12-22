@@ -1,0 +1,188 @@
+#!/usr/bin/env python3
+"""Publish or update one homebrew on the site.
+
+  python3 tools/publish.py ID --version 24 --doc export.md [--changes "..."] \
+      [--file path.pdf] [--file pack.json] [--art cover.jpg] [--emblem emblem.svg] \
+      [--title ..] [--system "Pathfinder 2e"] [--type Class] [--tagline ..] [--summary ..] \
+      [--fact "Key attribute=Wisdom"]... [--ground "#123456"] [--accent "#abcdef"]
+  python3 tools/publish.py --rebuild          refresh search index and service worker only
+  python3 tools/publish.py ID --unpublish     take a homebrew off the site
+
+Existing entries keep every field you don't pass. A --file replaces the earlier file of the same
+kind (pdf, startome, pathbuilder, other+name) and remembers the version it belongs to.
+"""
+import argparse, datetime, hashlib, json, re, shutil, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LIB = ROOT / 'library'
+CAT = LIB / 'catalog.json'
+STAT = re.compile(r'^\*\*(.+?)\*\* · ([^·]+?) · (.+)$')
+# working notes that stay in the Claude Doc and off the site
+DROP = r'^(version and change|balance notes|not drafted|benchmarks|numbers and benchmarks|design notes|chassis comparison)'
+CUT = re.compile(r'\s*(\*\*Reading this doc|Change marks|Each iteration marks|Text marked|From Version \d|Version \d+(\.\d+)*[: ])')
+
+
+def slug(t):
+    return re.sub(r'[^a-z0-9]+', '-', t.lower().replace("'", '')).strip('-')
+
+
+def digest(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()[:10]
+
+
+def clean_doc(text, drop):
+    text = text.replace('\r', '').replace('▲ ', '').replace('▲', '')
+    parts = re.split(r'^## (.+)$', text, flags=re.M)
+    intro = []
+    for para in re.split(r'\n\s*\n', parts[0]):
+        p = para.strip()
+        if not p or p.startswith('# ') or re.match(r'^\w{3,9} \d{1,2}, \d{4}', p):
+            continue
+        m = CUT.search(p)
+        if m:
+            p = p[:m.start()].strip()
+        if p:
+            intro.append(p)
+    secs = [('Overview', '\n\n'.join(intro))] if intro else []
+    dropped = []
+    for title, body in zip(parts[1::2], parts[2::2]):
+        title = title.strip()
+        if drop and re.match(drop, title, re.I):
+            dropped.append(title)
+        else:
+            secs.append((title, body.strip()))
+    return secs, dropped
+
+
+def file_kind(p):
+    if p.suffix.lower() == '.pdf':
+        return 'pdf', 'PDF'
+    if p.suffix.lower() == '.json':
+        d = json.loads(p.read_text(encoding='utf-8'))
+        if isinstance(d, dict) and d.get('app') == 'startome':
+            return 'startome', 'StarTome import'
+        if isinstance(d, dict) and 'customPackID' in d:
+            return 'pathbuilder', 'Pathbuilder 2e pack'
+    return 'other', p.stem.replace('_', ' ')
+
+
+def load():
+    return json.loads(CAT.read_text(encoding='utf-8')) if CAT.exists() else {'homebrews': []}
+
+
+def rebuild(cat):
+    index = []
+    for h in cat['homebrews']:
+        doc = LIB / h['id'] / 'doc.md'
+        if not doc.exists():
+            continue
+        sec = -1
+        for line in doc.read_text(encoding='utf-8').split('\n'):
+            if line.startswith('## '):
+                sec += 1
+            m = STAT.match(line)
+            if m:
+                index.append([h['id'], sec, m.group(1), m.group(2).strip()])
+    ij = LIB / 'index.json'
+    ij.write_text(json.dumps(index, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    cat['index'] = digest(ij)
+    cat['homebrews'].sort(key=lambda h: h['updated'], reverse=True)
+    CAT.write_text(json.dumps(cat, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    # the service worker precaches the app shell; a new hash makes browsers pick up a new site build
+    shell = ['index.html', 'manifest.webmanifest'] + sorted(
+        str(p.relative_to(ROOT)) for p in (ROOT / 'assets').rglob('*') if p.is_file())
+    h = hashlib.sha256(b''.join((ROOT / s).read_bytes() for s in shell)).hexdigest()[:10]
+    sw = ROOT / 'sw.js'
+    s = sw.read_text(encoding='utf-8')
+    s = re.sub(r"const BUILD = '.*?';", f"const BUILD = '{h}';", s)
+    s = re.sub(r'const SHELL = \[.*?\];', 'const SHELL = ' + json.dumps(['./'] + shell) + ';', s, flags=re.S)
+    sw.write_text(s, encoding='utf-8')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('id', nargs='?')
+    ap.add_argument('--rebuild', action='store_true')
+    ap.add_argument('--unpublish', action='store_true')
+    for f in ('title', 'system', 'type', 'version', 'tagline', 'summary', 'changes', 'doc', 'art', 'emblem', 'ground', 'accent'):
+        ap.add_argument('--' + f)
+    ap.add_argument('--fact', action='append', default=[])
+    ap.add_argument('--file', action='append', default=[])
+    ap.add_argument('--drop', default=DROP, help='regex of ## sections to leave out ("" keeps all)')
+    a = ap.parse_args()
+    cat = load()
+    if a.rebuild:
+        rebuild(cat); print('rebuilt'); return
+    if not a.id or a.id != slug(a.id):
+        sys.exit('ID must be a lower-case slug, e.g. "conduit"')
+    if a.unpublish:
+        cat['homebrews'] = [h for h in cat['homebrews'] if h['id'] != a.id]
+        shutil.rmtree(LIB / a.id, ignore_errors=True)
+        rebuild(cat); print('unpublished', a.id); return
+
+    h = next((x for x in cat['homebrews'] if x['id'] == a.id), None)
+    new = h is None
+    if new:
+        h = {'id': a.id, 'system': 'Pathfinder 2e', 'type': 'Class', 'files': [], 'history': [], 'sections': []}
+        missing = [f for f in ('title', 'version', 'tagline', 'summary', 'ground', 'accent', 'emblem', 'doc') if not getattr(a, f)]
+        if missing:
+            sys.exit('a new homebrew also needs: ' + ', '.join('--' + m for m in missing))
+    if not a.version:
+        sys.exit('--version is required')
+    for p in [a.doc, a.art, a.emblem] + a.file:
+        if p and not Path(p).is_file():
+            sys.exit(f'file not found: {p}')
+        if p and Path(p).stat().st_size > 95 * 2**20:
+            sys.exit(f'{p} is over GitHub\'s 100 MB file limit; make it smaller first')
+    out = LIB / a.id
+    out.mkdir(parents=True, exist_ok=True)
+    today = datetime.date.today().isoformat()
+    for f in ('title', 'system', 'type', 'version', 'tagline', 'summary', 'ground', 'accent'):
+        if getattr(a, f):
+            h[f] = getattr(a, f)
+    h['updated'] = today
+    if a.fact:
+        h['facts'] = dict(x.split('=', 1) for x in a.fact)
+    if a.emblem:
+        h['emblem'] = re.sub(r'\s+', ' ', Path(a.emblem).read_text(encoding='utf-8')).strip()
+    if a.doc:
+        secs, dropped = clean_doc(Path(a.doc).read_text(encoding='utf-8'), a.drop)
+        if not secs:
+            sys.exit('the doc has no readable sections')
+        (out / 'doc.md').write_text('\n\n'.join(f'## {t}\n\n{b}' for t, b in secs) + '\n', encoding='utf-8')
+        h['doc'] = digest(out / 'doc.md')
+        seen = {}
+        h['sections'] = []
+        for t, _ in secs:
+            s = slug(t); seen[s] = seen.get(s, 0) + 1
+            h['sections'].append([s if seen[s] == 1 else f'{s}-{seen[s]}', t])
+        print(len(secs), 'sections; left out:', ', '.join(dropped) or 'none')
+    if a.art:
+        from PIL import Image
+        im = Image.open(a.art); im = im.convert('RGBA' if 'A' in im.getbands() else 'RGB')
+        im.thumbnail((1400, 1800))
+        im.save(out / 'art.webp', quality=84)
+        h['art'] = digest(out / 'art.webp')
+    for f in a.file:
+        src = Path(f)
+        kind, label = file_kind(src)
+        name = {'pdf': f'{a.id}.pdf', 'startome': f'{a.id}-startome.json', 'pathbuilder': f'{a.id}-pathbuilder.json'}.get(
+            kind, slug(src.stem) + src.suffix.lower())
+        if src.resolve() != (out / name).resolve():
+            shutil.copyfile(src, out / name)
+        h['files'] = [x for x in h['files'] if x['name'] != name]
+        h['files'].append({'kind': kind, 'label': label, 'name': name, 'version': h['version'],
+                           'size': (out / name).stat().st_size, 'hash': digest(out / name)})
+        print('file:', label, name)
+    order = ['pdf', 'pathbuilder', 'startome', 'other']
+    h['files'].sort(key=lambda x: order.index(x['kind']))
+    if a.changes or new:
+        h['history'] = [x for x in h['history'] if x['version'] != h['version']]
+        h['history'].insert(0, {'version': h['version'], 'date': today, 'text': a.changes or 'First release on this site.'})
+    cat['homebrews'] = [h] + [x for x in cat['homebrews'] if x is not h]  # newest release first
+    rebuild(cat)
+    print(f"{'added' if new else 'updated'} {h['title']} v{h['version']}")
+
+
+main()

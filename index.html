@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amon's Homebrew</title>
+<meta name="description" content="Classes, items and rules for tabletop RPGs. Read them here, online or offline, or download the files.">
+<meta name="theme-color" content="#1b2f73">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preload" href="assets/fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="home" href="#/">Amon's Homebrew</a>
+  <button class="tool" id="install" hidden>Install</button>
+  <button class="tool" id="find" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Search</span>
+  </button>
+</header>
+<main id="main" tabindex="-1"><p class="loading">Loading the library…</p></main>
+<dialog id="search" aria-label="Search">
+  <form method="dialog">
+    <input id="q" type="search" placeholder="Feat, spell, action or chapter" autocomplete="off" aria-label="Search all homebrew">
+    <button class="tool">Close</button>
+  </form>
+  <div id="hits" role="list"></div>
+</dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>

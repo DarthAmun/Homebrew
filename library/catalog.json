@@ -1,0 +1,690 @@
+{
+ "homebrews": [
+  {
+   "id": "conduit",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [],
+   "history": [
+    {
+     "version": "23",
+     "date": "2026-12-22",
+     "text": "The Ghost's shade can stay out as long as you like outside encounters, for scouting and spying. Cold Passage now hits each enemy once per turn."
+    }
+   ],
+   "sections": [
+    [
+     "overview",
+     "Overview"
+    ],
+    [
+     "concept-and-design-pillars",
+     "Concept and design pillars"
+    ],
+    [
+     "the-conduit-skeleton",
+     "The Conduit skeleton"
+    ],
+    [
+     "water-domain",
+     "Water domain"
+    ],
+    [
+     "water-spell-list",
+     "Water spell list"
+    ],
+    [
+     "water-domain-tree",
+     "Water domain tree"
+    ],
+    [
+     "fire-domain",
+     "Fire domain"
+    ],
+    [
+     "fire-spell-list",
+     "Fire spell list"
+    ],
+    [
+     "fire-domain-tree",
+     "Fire domain tree"
+    ],
+    [
+     "sand-domain",
+     "Sand domain"
+    ],
+    [
+     "sand-spell-list",
+     "Sand spell list"
+    ],
+    [
+     "sand-domain-tree",
+     "Sand domain tree"
+    ],
+    [
+     "ice-domain",
+     "Ice domain"
+    ],
+    [
+     "ice-spell-list",
+     "Ice spell list"
+    ],
+    [
+     "ice-domain-tree",
+     "Ice domain tree"
+    ],
+    [
+     "gravity-domain",
+     "Gravity domain"
+    ],
+    [
+     "gravity-spell-list",
+     "Gravity spell list"
+    ],
+    [
+     "gravity-domain-tree",
+     "Gravity domain tree"
+    ],
+    [
+     "wood-domain",
+     "Wood domain"
+    ],
+    [
+     "wood-spell-list",
+     "Wood spell list"
+    ],
+    [
+     "wood-domain-tree",
+     "Wood domain tree"
+    ],
+    [
+     "lightning-domain",
+     "Lightning domain"
+    ],
+    [
+     "lightning-spell-list",
+     "Lightning spell list"
+    ],
+    [
+     "lightning-domain-tree",
+     "Lightning domain tree"
+    ],
+    [
+     "time-domain",
+     "Time domain"
+    ],
+    [
+     "time-spell-list",
+     "Time spell list"
+    ],
+    [
+     "time-domain-tree",
+     "Time domain tree"
+    ],
+    [
+     "fate-domain",
+     "Fate domain"
+    ],
+    [
+     "fate-spell-list",
+     "Fate spell list"
+    ],
+    [
+     "fate-domain-tree",
+     "Fate domain tree"
+    ],
+    [
+     "mimic-domain",
+     "Mimic domain"
+    ],
+    [
+     "mimic-spell-list",
+     "Mimic spell list"
+    ],
+    [
+     "mimic-domain-tree",
+     "Mimic domain tree"
+    ],
+    [
+     "slime-domain",
+     "Slime domain"
+    ],
+    [
+     "slime-spell-list",
+     "Slime spell list"
+    ],
+    [
+     "slime-domain-tree",
+     "Slime domain tree"
+    ],
+    [
+     "strings-domain",
+     "Strings domain"
+    ],
+    [
+     "strings-spell-list",
+     "Strings spell list"
+    ],
+    [
+     "strings-domain-tree",
+     "Strings domain tree"
+    ],
+    [
+     "ghost-domain",
+     "Ghost domain"
+    ],
+    [
+     "ghost-spell-list",
+     "Ghost spell list"
+    ],
+    [
+     "ghost-domain-tree",
+     "Ghost domain tree"
+    ],
+    [
+     "virus-domain",
+     "Virus domain"
+    ],
+    [
+     "virus-spell-list",
+     "Virus spell list"
+    ],
+    [
+     "virus-domain-tree",
+     "Virus domain tree"
+    ],
+    [
+     "stars-domain",
+     "Stars domain"
+    ],
+    [
+     "stars-spell-list",
+     "Stars spell list"
+    ],
+    [
+     "stars-domain-tree",
+     "Stars domain tree"
+    ],
+    [
+     "seals-domain",
+     "Seals domain"
+    ],
+    [
+     "seals-spell-list",
+     "Seals spell list"
+    ],
+    [
+     "seals-domain-tree",
+     "Seals domain tree"
+    ],
+    [
+     "appendix-water-stat-blocks",
+     "Appendix: Water stat blocks"
+    ],
+    [
+     "appendix-fire-stat-blocks",
+     "Appendix: Fire stat blocks"
+    ],
+    [
+     "appendix-sand-stat-blocks",
+     "Appendix: Sand stat blocks"
+    ],
+    [
+     "appendix-ice-stat-blocks",
+     "Appendix: Ice stat blocks"
+    ],
+    [
+     "appendix-gravity-stat-blocks",
+     "Appendix: Gravity stat blocks"
+    ],
+    [
+     "appendix-wood-stat-blocks",
+     "Appendix: Wood stat blocks"
+    ],
+    [
+     "appendix-lightning-stat-blocks",
+     "Appendix: Lightning stat blocks"
+    ],
+    [
+     "appendix-time-stat-blocks",
+     "Appendix: Time stat blocks"
+    ],
+    [
+     "appendix-fate-stat-blocks",
+     "Appendix: Fate stat blocks"
+    ],
+    [
+     "appendix-mimic-stat-blocks",
+     "Appendix: Mimic stat blocks"
+    ],
+    [
+     "appendix-slime-stat-blocks",
+     "Appendix: Slime stat blocks"
+    ],
+    [
+     "appendix-strings-stat-blocks",
+     "Appendix: Strings stat blocks"
+    ],
+    [
+     "appendix-ghost-stat-blocks",
+     "Appendix: Ghost stat blocks"
+    ],
+    [
+     "appendix-virus-stat-blocks",
+     "Appendix: Virus stat blocks"
+    ],
+    [
+     "appendix-stars-stat-blocks",
+     "Appendix: Stars stat blocks"
+    ],
+    [
+     "appendix-seals-stat-blocks",
+     "Appendix: Seals stat blocks"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Conduit",
+   "version": "23",
+   "tagline": "One domain of reality, all the way down.",
+   "summary": "A spellcaster bound to a single domain, from Water and Fire to Fate, Ghost and Stars. Each of the sixteen domains plays like its own class.",
+   "ground": "#1b2f73",
+   "accent": "#ffd27a",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Int, Wis or Cha",
+    "Hit Points": "6 per level",
+    "Domains": "16"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><circle cx=\"200.0\" cy=\"200.0\" r=\"186\" class=\"f\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"150\" /><circle cx=\"200.0\" cy=\"200.0\" r=\"58\" /><circle cx=\"200.0\" cy=\"200.0\" r=\"46\" class=\"f\"/><path d=\"M200.0 142.0 L200.0 65.0\" /><path d=\"M200.0 35.0 L210.5 50.0 L200.0 65.0 L189.5 50.0Z\" class=\"g\"/><path d=\"M200.0 50.0 L338.6 257.4\" class=\"f\"/><path d=\"M222.2 146.4 L251.7 75.3\" class=\"f\"/><path d=\"M257.4 46.4 L267.9 61.4 L257.4 76.4 L246.9 61.4Z\" class=\"h\"/><path d=\"M257.4 61.4 L306.1 306.1\" class=\"f\"/><path d=\"M241.0 159.0 L295.5 104.5\" /><path d=\"M306.1 78.9 L316.6 93.9 L306.1 108.9 L295.6 93.9Z\" class=\"g\"/><path d=\"M306.1 93.9 L257.4 338.6\" class=\"f\"/><path d=\"M253.6 177.8 L324.7 148.3\" class=\"f\"/><path d=\"M338.6 127.6 L349.1 142.6 L338.6 157.6 L328.1 142.6Z\" class=\"h\"/><path d=\"M338.6 142.6 L200.0 350.0\" class=\"f\"/><path d=\"M258.0 200.0 L335.0 200.0\" /><path d=\"M350.0 185.0 L360.5 200.0 L350.0 215.0 L339.5 200.0Z\" class=\"g\"/><path d=\"M350.0 200.0 L142.6 338.6\" class=\"f\"/><path d=\"M253.6 222.2 L324.7 251.7\" class=\"f\"/><path d=\"M338.6 242.4 L349.1 257.4 L338.6 272.4 L328.1 257.4Z\" class=\"h\"/><path d=\"M338.6 257.4 L93.9 306.1\" class=\"f\"/><path d=\"M241.0 241.0 L295.5 295.5\" /><path d=\"M306.1 291.1 L316.6 306.1 L306.1 321.1 L295.6 306.1Z\" class=\"g\"/><path d=\"M306.1 306.1 L61.4 257.4\" class=\"f\"/><path d=\"M222.2 253.6 L251.7 324.7\" class=\"f\"/><path d=\"M257.4 323.6 L267.9 338.6 L257.4 353.6 L246.9 338.6Z\" class=\"h\"/><path d=\"M257.4 338.6 L50.0 200.0\" class=\"f\"/><path d=\"M200.0 258.0 L200.0 335.0\" /><path d=\"M200.0 335.0 L210.5 350.0 L200.0 365.0 L189.5 350.0Z\" class=\"g\"/><path d=\"M200.0 350.0 L61.4 142.6\" class=\"f\"/><path d=\"M177.8 253.6 L148.3 324.7\" class=\"f\"/><path d=\"M142.6 323.6 L153.1 338.6 L142.6 353.6 L132.1 338.6Z\" class=\"h\"/><path d=\"M142.6 338.6 L93.9 93.9\" class=\"f\"/><path d=\"M159.0 241.0 L104.5 295.5\" /><path d=\"M93.9 291.1 L104.4 306.1 L93.9 321.1 L83.4 306.1Z\" class=\"g\"/><path d=\"M93.9 306.1 L142.6 61.4\" class=\"f\"/><path d=\"M146.4 222.2 L75.3 251.7\" class=\"f\"/><path d=\"M61.4 242.4 L71.9 257.4 L61.4 272.4 L50.9 257.4Z\" class=\"h\"/><path d=\"M61.4 257.4 L200.0 50.0\" class=\"f\"/><path d=\"M142.0 200.0 L65.0 200.0\" /><path d=\"M50.0 185.0 L60.5 200.0 L50.0 215.0 L39.5 200.0Z\" class=\"g\"/><path d=\"M50.0 200.0 L257.4 61.4\" class=\"f\"/><path d=\"M146.4 177.8 L75.3 148.3\" class=\"f\"/><path d=\"M61.4 127.6 L71.9 142.6 L61.4 157.6 L50.9 142.6Z\" class=\"h\"/><path d=\"M61.4 142.6 L306.1 93.9\" class=\"f\"/><path d=\"M159.0 159.0 L104.5 104.5\" /><path d=\"M93.9 78.9 L104.4 93.9 L93.9 108.9 L83.4 93.9Z\" class=\"g\"/><path d=\"M93.9 93.9 L338.6 142.6\" class=\"f\"/><path d=\"M177.8 146.4 L148.3 75.3\" class=\"f\"/><path d=\"M142.6 46.4 L153.1 61.4 L142.6 76.4 L132.1 61.4Z\" class=\"h\"/><path d=\"M142.6 61.4 L350.0 200.0\" class=\"f\"/><path d=\"M200 164 Q208 192 236 200 Q208 208 200 236 Q192 208 164 200 Q192 192 200 164Z\" class=\"s\"/></svg>",
+   "doc": "1f3809b1dd"
+  },
+  {
+   "id": "monstrumologist",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [],
+   "history": [
+    {
+     "version": "20",
+     "date": "2026-12-22",
+     "text": "Share the Page now shares one filled line per action, or two once the page is complete. Each failed Field Research raises your bonus by 1, up to +3."
+    }
+   ],
+   "sections": [
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "what-it-is-not",
+     "What it is not"
+    ],
+    [
+     "the-engine-monster-pages",
+     "The engine: monster pages"
+    ],
+    [
+     "preparation-prepared-pages-and-kin-matches",
+     "Preparation: prepared pages and kin matches"
+    ],
+    [
+     "studies",
+     "Studies"
+    ],
+    [
+     "class-features-by-level",
+     "Class features by level"
+    ],
+    [
+     "class-feats",
+     "Class feats"
+    ],
+    [
+     "appendix-class-feat-stat-blocks",
+     "Appendix: class feat stat blocks"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Monstrumologist",
+   "version": "20",
+   "tagline": "Know the monster. Then use it.",
+   "summary": "A field researcher who fills in a page on every monster and turns finished pages into bonuses for the party, borrowed attacks or grafted body parts.",
+   "ground": "#4d5312",
+   "accent": "#f4e58a",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Intelligence",
+    "Hit Points": "6 per level",
+    "Studies": "3"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M60 172 Q200 40 340 172 Q200 292 60 172Z\" /><path d=\"M86 172 Q200 66 314 172 Q200 266 86 172Z\" class=\"f\"/><circle cx=\"200.0\" cy=\"170.0\" r=\"54\" /><path d=\"M200 118 Q222 170 200 222 Q178 170 200 118Z\" class=\"s\"/><path d=\"M88.0 129.4 L58.6 112.4\" /><path d=\"M116.0 118.6 L92.0 94.5\" /><path d=\"M144.0 109.7 L127.0 80.3\" /><path d=\"M172.0 103.2 L163.2 70.4\" /><path d=\"M200.0 100.0 L200.0 66.0\" /><path d=\"M228.0 103.2 L236.8 70.4\" /><path d=\"M256.0 109.7 L273.0 80.3\" /><path d=\"M284.0 118.6 L308.0 94.5\" /><path d=\"M312.0 129.4 L341.4 112.4\" /><path d=\"M200 300 Q130 262 46 286 L46 372 Q130 346 200 380 Q270 346 354 372 L354 286 Q270 262 200 300 L200 380\" /><path d=\"M72 302 Q130 290 178 312\" class=\"f\"/><path d=\"M328 302 Q270 290 222 312\" class=\"f\"/><path d=\"M72 320 Q130 308 178 330\" class=\"f\"/><path d=\"M328 320 Q270 308 222 330\" class=\"f\"/><path d=\"M72 338 Q130 326 178 348\" class=\"f\"/><path d=\"M328 338 Q270 326 222 348\" class=\"f\"/></svg>",
+   "doc": "431d7aa320"
+  },
+  {
+   "id": "cultivator",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [],
+   "history": [
+    {
+     "version": "27",
+     "date": "2026-12-22",
+     "text": "Six Strike Arts whose save only happens on a hit now name that save in their text instead of a Defense line."
+    }
+   ],
+   "sections": [
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "class-chassis",
+     "Class chassis"
+    ],
+    [
+     "qi-flow",
+     "Qi Flow"
+    ],
+    [
+     "techniques-and-realms",
+     "Techniques and realms"
+    ],
+    [
+     "cultivator-feats",
+     "Cultivator feats"
+    ],
+    [
+     "path-sword",
+     "Path: Sword"
+    ],
+    [
+     "path-poison",
+     "Path: Poison"
+    ],
+    [
+     "path-paper",
+     "Path: Paper"
+    ],
+    [
+     "path-ink",
+     "Path: Ink"
+    ],
+    [
+     "path-shadow",
+     "Path: Shadow"
+    ],
+    [
+     "path-meridian",
+     "Path: Meridian"
+    ],
+    [
+     "path-golden-bell",
+     "Path: Golden Bell"
+    ],
+    [
+     "path-drunken-fist",
+     "Path: Drunken Fist"
+    ],
+    [
+     "path-tribulation",
+     "Path: Tribulation"
+    ],
+    [
+     "cultivator-items",
+     "Cultivator items"
+    ],
+    [
+     "counter-techniques",
+     "Counter-techniques"
+    ],
+    [
+     "appendix-art-stat-blocks",
+     "Appendix: Art stat blocks"
+    ]
+   ],
+   "title": "Cultivator",
+   "version": "27",
+   "tagline": "A class of qi, blade and heaven.",
+   "summary": "A martial class that fights with qi techniques instead of spells. Build flow with your Forms, spend it on Arts, and break through realm after realm.",
+   "ground": "#0c5b4c",
+   "accent": "#f6e7b4",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Wisdom",
+    "Hit Points": "8 per level",
+    "Paths": "9"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M262 48 A166 166 0 1 0 352 134\" class=\"w\"/><path d=\"M268 66 A146 146 0 1 0 336 146\" class=\"f\"/><circle cx=\"270.7\" cy=\"115.7\" r=\"7\" class=\"s\"/><path d=\"M279.1 123.6 A110 110 0 0 1 302.7 160.6\" class=\"f\"/><circle cx=\"306.3\" cy=\"171.5\" r=\"7\" class=\"s\"/><path d=\"M308.6 182.8 A110 110 0 0 1 306.7 226.6\" class=\"f\"/><circle cx=\"303.4\" cy=\"237.6\" r=\"7\" class=\"s\"/><path d=\"M298.9 248.2 A110 110 0 0 1 272.2 283.0\" class=\"f\"/><circle cx=\"263.1\" cy=\"290.1\" r=\"7\" class=\"s\"/><path d=\"M253.3 296.2 A110 110 0 0 1 211.5 309.4\" class=\"f\"/><circle cx=\"200.0\" cy=\"310.0\" r=\"7\" class=\"s\"/><path d=\"M188.5 309.4 A110 110 0 0 1 146.7 296.2\" class=\"f\"/><circle cx=\"136.9\" cy=\"290.1\" r=\"7\" class=\"s\"/><path d=\"M127.8 283.0 A110 110 0 0 1 101.1 248.2\" class=\"f\"/><circle cx=\"96.6\" cy=\"237.6\" r=\"7\" class=\"s\"/><path d=\"M93.3 226.6 A110 110 0 0 1 91.4 182.8\" class=\"f\"/><circle cx=\"93.7\" cy=\"171.5\" r=\"7\" class=\"s\"/><path d=\"M97.3 160.6 A110 110 0 0 1 120.9 123.6\" class=\"f\"/><circle cx=\"129.3\" cy=\"115.7\" r=\"7\" class=\"s\"/><path d=\"M200 56 L213 82 L209 262 L191 262 L187 82Z\" /><path d=\"M200 84 L200 250\" class=\"f\"/><path d=\"M160 262 Q200 282 240 262 Q200 296 160 262Z\" class=\"s\"/><path d=\"M194 284 L194 336 L206 336 L206 284\" /><circle cx=\"200.0\" cy=\"347.0\" r=\"10\" /><path d=\"M200 357 Q188 376 200 392 M200 357 Q212 372 206 388\" class=\"f\"/></svg>",
+   "doc": "e999a3d23c"
+  },
+  {
+   "id": "shaman",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [],
+   "history": [
+    {
+     "version": "9",
+     "date": "2026-12-22",
+     "text": "Stoneskin is weaker, Windfury only triggers on a critical hit, and totem immunities and the Shock attack roll are spelled out."
+    }
+   ],
+   "sections": [
+    [
+     "overview",
+     "Overview"
+    ],
+    [
+     "concept-and-design-pillars",
+     "Concept and design pillars"
+    ],
+    [
+     "class-chassis",
+     "Class chassis"
+    ],
+    [
+     "the-totem-engine",
+     "The totem engine"
+    ],
+    [
+     "shock",
+     "Shock"
+    ],
+    [
+     "base-totems",
+     "Base totems"
+    ],
+    [
+     "rites",
+     "Rites"
+    ],
+    [
+     "shaman-feats",
+     "Shaman feats"
+    ],
+    [
+     "appendix-shaman-feat-stat-blocks",
+     "Appendix: Shaman feat stat blocks"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Shaman",
+   "version": "9",
+   "tagline": "Ask the earth, and the earth answers.",
+   "summary": "Plant elemental totems that shield, slow, burn and heal on their own each turn. Your power comes from the mix you keep standing, not from spell slots.",
+   "ground": "#8a3a12",
+   "accent": "#ffd9a0",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Wisdom",
+    "Hit Points": "8 per level",
+    "Rites": "2"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M20 352 Q200 326 380 352\" /><path d=\"M50 368 Q200 346 350 368\" class=\"f\"/><path d=\"M44 166 L70 140 L96 166 L92 340 L48 340Z\" /><path d=\"M44 216 L96 216 M45 262 L95 262\" /><path d=\"M56 234 L66 240 M84 234 L74 240 M60 251 L80 251\" /><path d=\"M22 198 L44 184 L44 206Z M118 198 L96 184 L96 206Z\" class=\"s\"/><g transform=\"translate(70 192)\"><path d=\"M-14 12 L0 -12 L14 12Z M-7 0 L7 0\" /></g><path d=\"M50 280 L70 290 L90 280\" class=\"f\"/><path d=\"M50 300 L70 310 L90 300\" class=\"f\"/><path d=\"M50 320 L70 330 L90 320\" class=\"f\"/><path d=\"M131 86 L157 60 L183 86 L179 340 L135 340Z\" /><path d=\"M131 136 L183 136 M132 182 L182 182\" /><path d=\"M143 154 L153 160 M171 154 L161 160 M147 171 L167 171\" /><path d=\"M109 118 L131 104 L131 126Z M205 118 L183 104 L183 126Z\" class=\"s\"/><g transform=\"translate(157 112)\"><path d=\"M0 -16 Q16 2 8 12 Q0 20 -8 12 Q-14 4 -4 -2 Q0 -6 0 -16Z\" /></g><path d=\"M137 200 L157 210 L177 200\" class=\"f\"/><path d=\"M137 220 L157 230 L177 220\" class=\"f\"/><path d=\"M137 240 L157 250 L177 240\" class=\"f\"/><path d=\"M137 260 L157 270 L177 260\" class=\"f\"/><path d=\"M137 280 L157 290 L177 280\" class=\"f\"/><path d=\"M137 300 L157 310 L177 300\" class=\"f\"/><path d=\"M137 320 L157 330 L177 320\" class=\"f\"/><path d=\"M217 112 L243 86 L269 112 L265 340 L221 340Z\" /><path d=\"M217 162 L269 162 M218 208 L268 208\" /><path d=\"M229 180 L239 186 M257 180 L247 186 M233 197 L253 197\" /><path d=\"M195 144 L217 130 L217 152Z M291 144 L269 130 L269 152Z\" class=\"s\"/><g transform=\"translate(243 138)\"><path d=\"M0 -16 Q14 4 0 14 Q-14 4 0 -16Z\" /></g><path d=\"M223 226 L243 236 L263 226\" class=\"f\"/><path d=\"M223 246 L243 256 L263 246\" class=\"f\"/><path d=\"M223 266 L243 276 L263 266\" class=\"f\"/><path d=\"M223 286 L243 296 L263 286\" class=\"f\"/><path d=\"M223 306 L243 316 L263 306\" class=\"f\"/><path d=\"M223 326 L243 336 L263 326\" class=\"f\"/><path d=\"M304 186 L330 160 L356 186 L352 340 L308 340Z\" /><path d=\"M304 236 L356 236 M305 282 L355 282\" /><path d=\"M316 254 L326 260 M344 254 L334 260 M320 271 L340 271\" /><path d=\"M282 218 L304 204 L304 226Z M378 218 L356 204 L356 226Z\" class=\"s\"/><g transform=\"translate(330 212)\"><path d=\"M-14 -4 Q0 -14 12 -4 M-14 6 Q2 -4 14 8\" /></g><path d=\"M310 300 L330 310 L350 300\" class=\"f\"/><path d=\"M310 320 L330 330 L350 320\" class=\"f\"/></svg>",
+   "doc": "ea4d80d987"
+  },
+  {
+   "id": "soulbow",
+   "system": "Pathfinder 2e",
+   "type": "Class",
+   "files": [],
+   "history": [
+    {
+     "version": "9.2",
+     "date": "2026-12-22",
+     "text": "Storm gains lightning rods, so lone targets still get arced. Bloom gains a healing blossom from Pollen Burst and Sap Arrow."
+    }
+   ],
+   "sections": [
+    [
+     "overview",
+     "Overview"
+    ],
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "class-chassis",
+     "Class chassis"
+    ],
+    [
+     "class-features",
+     "Class features"
+    ],
+    [
+     "shared-engine",
+     "Shared engine"
+    ],
+    [
+     "paths-at-a-glance",
+     "Paths at a glance"
+    ],
+    [
+     "building-a-soulbow",
+     "Building a Soulbow"
+    ],
+    [
+     "sun-path",
+     "Sun path"
+    ],
+    [
+     "storm-path",
+     "Storm path"
+    ],
+    [
+     "frost-path",
+     "Frost path"
+    ],
+    [
+     "iron-path",
+     "Iron path"
+    ],
+    [
+     "bloom-path",
+     "Bloom path"
+    ],
+    [
+     "soulbow-feat-tree",
+     "Soulbow feat tree"
+    ],
+    [
+     "soulbow-items",
+     "Soulbow items"
+    ],
+    [
+     "soulbow-archetype",
+     "Soulbow archetype"
+    ],
+    [
+     "appendix-soulbow-feat-stat-blocks",
+     "Appendix: Soulbow feat stat blocks"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Soulbow",
+   "version": "9.2",
+   "tagline": "The magic is in the draw.",
+   "summary": "A magical archer who builds tension with every draw and lets it loose in flights of arrows. No spells loaded onto arrows: the bow itself does the work.",
+   "ground": "#0f5f86",
+   "accent": "#ffe27d",
+   "updated": "2026-12-22",
+   "facts": {
+    "Key attribute": "Dexterity",
+    "Hit Points": "8 per level",
+    "Paths": "5"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M150 20 Q172 40 178 62 Q300 130 300 200 Q300 270 178 338 Q172 360 150 380\" class=\"w\"/><path d=\"M164 62 Q274 134 274 200 Q274 266 164 338\" class=\"f\"/><path d=\"M152 24 L62 200 L152 376\" /><path d=\"M62 200 L372 200\" /><path d=\"M390 200 L356 184 L366 200 L356 216Z\" class=\"s\"/><path d=\"M62 200 L40 184 M76 200 L54 184 M90 200 L68 184 M62 200 L40 216 M76 200 L54 216 M90 200 L68 216\" /><path d=\"M298.0 96.0 L307.0 108.0 L298.0 120.0 L289.0 108.0Z\" class=\"g\"/><path d=\"M314.0 142.0 L323.0 154.0 L314.0 166.0 L305.0 154.0Z\" class=\"g\"/><path d=\"M314.0 234.0 L323.0 246.0 L314.0 258.0 L305.0 246.0Z\" class=\"g\"/><path d=\"M298.0 280.0 L307.0 292.0 L298.0 304.0 L289.0 292.0Z\" class=\"g\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"92\" class=\"f\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"20\" /></svg>",
+   "doc": "d60433a97e"
+  },
+  {
+   "id": "transplants",
+   "system": "Pathfinder 2e",
+   "type": "Items",
+   "files": [],
+   "history": [
+    {
+     "version": "7",
+     "date": "2026-12-22",
+     "text": "The catalog is ordered by level, every entry had a balance pass, and there are 9 new transplants."
+    }
+   ],
+   "sections": [
+    [
+     "concept-and-design-pillars",
+     "Concept and design pillars"
+    ],
+    [
+     "core-rules",
+     "Core rules"
+    ],
+    [
+     "surgery-and-the-trade",
+     "Surgery and the trade"
+    ],
+    [
+     "living-unhallowed-fiendish-and-hallowed-hosts",
+     "Living, Unhallowed, Fiendish and Hallowed hosts"
+    ],
+    [
+     "sample-transplants",
+     "Sample transplants"
+    ],
+    [
+     "catalog-of-iconic-transplants",
+     "Catalog of iconic transplants"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Transplants",
+   "version": "7",
+   "tagline": "Your body can only take so much monster.",
+   "summary": "Monster organs you can have implanted, from a goblin's gut to a phoenix heart. They are strong, priced like permanent items, and each one strains your body and mind.",
+   "ground": "#7d1535",
+   "accent": "#ffc2a6",
+   "updated": "2026-12-22",
+   "facts": {
+    "Works with": "Any class",
+    "Limit": "Strain"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M200 352 Q70 262 74 172 Q78 104 140 104 Q184 106 200 150 Q216 106 260 104 Q322 104 326 172 Q330 262 200 352Z\" class=\"w\"/><path d=\"M140 104 Q126 58 150 22 Q160 62 182 84 M260 104 Q274 58 250 22 Q240 62 218 84\" /><path d=\"M200 150 L200 60 M188 66 Q200 40 212 66\" class=\"f\"/><path d=\"M118 236 Q170 170 214 214 T300 168\" /><g transform=\"translate(128 222) rotate(-45)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(150 203) rotate(-32)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(174 196) rotate(0)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(198 203) rotate(38)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(222 219) rotate(20)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(246 216) rotate(-28)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(270 198) rotate(-42)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(290 178) rotate(-46)\"><path d=\"M0 -15 L0 15\" /></g><path d=\"M122 160 Q128 132 156 132\" class=\"f\"/><path d=\"M200 326 Q112 260 104 214\" class=\"f\"/><path d=\"M160 262 Q200 286 240 258 M200 276 L200 312\" class=\"f\"/></svg>",
+   "doc": "245c1e3673"
+  }
+ ],
+ "index": "0e10f0418f"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Amon's Homebrew",
+  "short_name": "Homebrew",
+  "description": "Classes, items and rules for tabletop RPGs, readable offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b2f73",
+  "theme_color": "#1b2f73",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
