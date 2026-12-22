@@ -30,7 +30,11 @@ function paint(h) {
 
 /* ---------- showcase ---------- */
 // the emblem always draws itself first; art fades in once the drawing is done and the picture has loaded
-const figure = h => h.emblem.replace('<svg', '<svg class="emblem"') + (h.art ? `<img class="art" src="${artUrl(h)}" alt="">` : '');
+const figure = h => {
+  const emblem = h.emblem.replace('<svg', '<svg class="emblem"');
+  const art = h.art ? `<img class="art" src="${artUrl(h)}" alt="">` : '';
+  return h.artKind === 'cutout' ? `<div class="gem"><div class="gem-in">${emblem}</div></div>${art}` : `<div class="gem"><div class="gem-in">${emblem}${art}</div></div>`;
+};
 async function reveal() {
   const img = $('.figure .art');
   if (!img) return;

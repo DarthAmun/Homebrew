@@ -11,6 +11,9 @@
   --lit: color-mix(in oklab, var(--ground) 72%, white);
   --text: color-mix(in oklab, var(--ground) 7%, white);
   --soft: color-mix(in oklab, var(--ground) 26%, white);
+  --gold: linear-gradient(155deg, #fff3c4, #e3b04b 22%, #9a6a1f 46%, #f7dc8b 62%, #c08a2e 80%, #ffe9a6);
+  --gold-line: linear-gradient(90deg, transparent, #c9973a 12%, #ffe9a6 50%, #c9973a 88%, transparent);
+  --gem: polygon(50% 0, 100% 20%, 100% 80%, 50% 100%, 0 80%, 0 20%);
   --display: "Grenze Gotisch", "Palatino Linotype", serif;
   --body: "Alegreya Sans", "Gill Sans", "Trebuchet MS", sans-serif;
   --pad: max(1.25rem, env(safe-area-inset-left));
@@ -49,10 +52,17 @@ svg.emblem, .tile svg, .mini svg, .back svg { fill: none; stroke: currentColor; 
 /* showcase */
 .stage { position: relative; min-height: 100dvh; display: grid; grid-template: minmax(0, 1fr) auto auto / minmax(0, 1fr); overflow: hidden;
   background: radial-gradient(90% 55% at 50% 30%, var(--lit), var(--ground) 58%, var(--deep)); }
-.figure { display: grid; place-items: center; color: var(--accent); position: relative; margin: 4.25rem 1rem 0; min-height: 13rem; }
-.figure > * { position: absolute; inset: 0; width: 100%; height: 100%; }
-.figure .emblem { filter: drop-shadow(0 .5rem 1.75rem color-mix(in oklab, var(--deep) 75%, transparent)); }
-.figure .art { object-fit: contain; }
+.figure { display: grid; place-items: center; color: var(--accent); position: relative; margin: 3.75rem 1rem 0; min-height: 16.75rem; filter: drop-shadow(0 .75rem 1.5rem color-mix(in oklab, var(--deep) 80%, transparent)); }
+/* the picture sits in a tall cut gem: gold rim, dark gap, thin gold line, picture */
+.gem { position: absolute; top: 0; height: 100%; aspect-ratio: .68; max-width: 100%; clip-path: var(--gem); background: var(--gold); }
+.gem::before, .gem::after, .gem-in { content: ""; position: absolute; clip-path: var(--gem); }
+.gem::before { inset: 5px; background: var(--deep); }
+.gem::after { inset: 9px; background: var(--gold); }
+.gem-in { inset: 11px; z-index: 1; background: radial-gradient(circle at 50% 42%, var(--lit), var(--ground) 70%); }
+.gem-in > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gem-in .emblem { inset: 12% 9%; width: 82%; height: 76%; }
+.gem-in .art { object-fit: cover; }
+.figure > .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .emblem path, .emblem circle { animation: ink .9s ease-out both; }
 /* with art: a cutout stands in front of its emblem, a full cover takes its place */
 .figure .emblem { transition: opacity .7s; }
@@ -61,33 +71,36 @@ svg.emblem, .tile svg, .mini svg, .back svg { fill: none; stroke: currentColor; 
 .figure.ready .emblem { opacity: .3; }
 .scene .figure.ready .emblem { opacity: 0; }
 @keyframes ink { from { stroke-dasharray: 1300; stroke-dashoffset: 1300; fill-opacity: 0; } 70% { fill-opacity: 0; } to { stroke-dasharray: 1300; stroke-dashoffset: 0; } }
-.pitch { padding: .75rem var(--pad) 0; max-width: 40rem; }
-.pitch h1 { font-size: min(clamp(3.1rem, 15.5vw, 7.5rem), calc(var(--w, (100vw - 2.5rem)) / var(--len) / .5)); font-weight: 700; line-height: .86; margin-left: -.03em; overflow-wrap: anywhere; }
+.pitch { position: relative; margin-top: -2.6rem; padding: 0 var(--pad); max-width: 40rem; }
+.pitch h1 { font-size: min(clamp(3.1rem, 15.5vw, 7.5rem), calc(var(--w, (100vw - 2.5rem)) / var(--len) / .5)); font-weight: 700; line-height: .86; margin-left: -.03em; overflow-wrap: anywhere; text-shadow: 0 2px 0 var(--deep), 0 0 .5rem var(--deep), 0 0 1.25rem var(--deep); }
 .tagline { font: 500 1.4rem/1.15 var(--display); color: var(--accent); margin: .55rem 0 .5rem; }
 .summary { margin-bottom: .9rem; max-width: 34rem; line-height: 1.4; }
 .facts { display: flex; flex-wrap: wrap; gap: .4rem 1.75rem; margin: 0 0 1.1rem; }
 .facts dt { font-size: .95rem; line-height: 1.2; color: var(--soft); }
 .facts dd { margin: 0; font-weight: 700; line-height: 1.25; }
 .acts { display: flex; gap: .75rem; flex-wrap: wrap; }
-.btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.5rem; font-weight: 700; font-size: 1.15rem; text-decoration: none; background: var(--accent); color: var(--deep);
-  clip-path: polygon(.7rem 0, calc(100% - .7rem) 0, 100% 50%, calc(100% - .7rem) 100%, .7rem 100%, 0 50%); }
-.btn:hover { background: white; }
-.btn:focus-visible { outline: none; background: white; text-decoration: underline; }
-.btn.quiet { background: color-mix(in oklab, var(--deep) 70%, transparent); color: var(--text); }
-.btn.quiet:hover:not(:disabled) { background: var(--deep); }
+.btn { --cut: polygon(.8rem 0, calc(100% - .8rem) 0, 100% 50%, calc(100% - .8rem) 100%, .8rem 100%, 0 50%); --fill: var(--accent);
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; min-height: 3.1rem; padding: 0 1.6rem; font-weight: 700; font-size: 1.15rem; text-decoration: none; color: var(--deep); background: var(--gold); clip-path: var(--cut); }
+.btn::before { content: ""; position: absolute; z-index: -1; inset: 2px 3px; background: var(--fill); box-shadow: none; clip-path: var(--cut); }
+.btn:not(.quiet)::before { inset: 3px 4px; }
+.btn:hover, .btn:focus-visible { --fill: white; }
+.btn:focus-visible { outline: none; text-decoration: underline; }
+.btn.quiet { --fill: var(--deep); color: var(--text); }
+.btn.quiet:hover:not(:disabled), .btn.quiet:focus-visible { --fill: var(--ground); }
 .btn:disabled { cursor: default; opacity: .8; }
 
-.roster { padding: 1.1rem 0 max(.75rem, env(safe-area-inset-bottom)); min-width: 0; }
+.roster { padding: .8rem 0 max(.75rem, env(safe-area-inset-bottom)); min-width: 0; }
 .roster ul { display: flex; gap: .4rem; list-style: none; overflow-x: auto; padding: .25rem var(--pad); scrollbar-width: none; }
-.roster li { flex: 0 0 5.4rem; }
+.roster li { flex: 0 0 5rem; }
 .roster a { display: block; text-align: center; text-decoration: none; }
-.tile { display: grid; place-items: start center; height: 5.6rem; padding-top: .7rem; background: var(--g); color: var(--a); opacity: .82;
-  clip-path: polygon(0 0, 100% 0, 100% 78%, 50% 100%, 0 78%); }
-.tile svg { width: 3.5rem; height: 3.5rem; stroke-width: 7; }
+.tile { position: relative; isolation: isolate; display: grid; place-items: center; width: 3.6rem; height: 5.15rem; margin: 0 auto; background: var(--gold); color: var(--a); clip-path: var(--gem); }
+.tile::before { content: ""; position: absolute; z-index: -1; inset: 2px; background: var(--g); clip-path: var(--gem); }
+.tile svg { width: 2.8rem; height: 2.8rem; stroke-width: 8; }
 .tile .f { display: none; }
 .tile .h { fill: var(--g); }
-.roster a:hover .tile { opacity: 1; }
-.roster [aria-current] .tile { background: var(--a); color: var(--g); opacity: 1; }
+.roster a:hover .tile::before { background: color-mix(in oklab, var(--g) 80%, white); }
+.roster [aria-current] .tile { color: var(--g); }
+.roster [aria-current] .tile::before { inset: 4px; background: var(--a); }
 .roster [aria-current] .h { fill: var(--a); }
 .roster .name { display: block; margin-top: .3rem; font-size: .95rem; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; }
 .roster [aria-current] .name { font-weight: 700; color: var(--accent); }
@@ -114,30 +127,16 @@ summary { cursor: pointer; font-weight: 700; min-height: 2.75rem; align-content:
 .chapters a:hover { color: var(--accent); }
 footer { font-size: .95rem; line-height: 1.4; color: var(--soft); max-width: 60rem; border-top: 1px solid var(--ground); padding-top: 1.5rem; }
 
-/* an opaque cover fills the stage behind the text */
-.scene .figure .art { inset: 0 0 auto; }
-.scene .figure { position: static; }
-.scene .figure .emblem { inset: 4.25rem 0 auto; height: 31%; }
-.scene .figure .art { object-fit: cover; object-position: 50% 0; height: 72%; -webkit-mask: linear-gradient(black 45%, transparent); mask: linear-gradient(black 45%, transparent); }
-.scene::before { content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 7rem; background: linear-gradient(var(--deep), transparent); opacity: .85; pointer-events: none; }
-.scene .pitch, .scene .roster { position: relative; }
-.scene .roster { background: var(--deep); }
-.scene .pitch { max-width: none; background: linear-gradient(transparent, color-mix(in oklab, var(--deep) 62%, transparent) 38%, var(--deep)); text-shadow: 0 1px 1rem var(--deep), 0 0 .3rem var(--deep); }
-.scene .btn { text-shadow: none; }
 .plate { display: block; width: auto; height: auto; max-width: 100%; max-height: 30rem; margin: 0 auto 1.5rem; }
 
 @media (min-width: 60rem) {
-  .scene .pitch { max-width: 46rem; background: none; }
-  .scene .roster { background: none; }
-  .scene .figure .emblem { inset: 5rem var(--pad) auto auto; width: 40%; height: 65%; }
-  .scene .figure .art { left: 38%; width: 62%; height: 100%; object-position: 50% 25%; -webkit-mask: linear-gradient(to right, transparent, black 45%); mask: linear-gradient(to right, transparent, black 45%); }
   :root { --pad: clamp(2rem, 5vw, 6rem); }
   .stage { grid-template: minmax(0, 1fr) auto / minmax(0, 1fr) minmax(0, 1fr); background: radial-gradient(48% 70% at 74% 44%, var(--lit), var(--ground) 62%, var(--deep)); }
-  .pitch { grid-area: 1 / 1; align-self: center; padding: 5rem 0 0 var(--pad); max-width: 46rem; }
-  .figure { grid-area: 1 / 2; margin: 5rem var(--pad) 0 0; }
+  .pitch { grid-area: 1 / 1; align-self: center; margin: 0; padding: 5rem 0 0 var(--pad); max-width: 46rem; }
+  .figure { grid-area: 1 / 2; margin: 4.75rem var(--pad) 0 0; }
   .pitch h1 { --w: min(40vw, 46rem - var(--pad)); } /* never wider than the .pitch column */
   .roster { grid-area: 2 / 1 / 3 / 3; }
-  .roster li { flex-basis: 7rem; }
+  .roster li { flex-basis: 6.6rem; }
   .roster .name { font-size: 1.05rem; }
   .more { grid-template-columns: 1fr 1fr; gap: 4rem; padding-block: 5rem 3rem; }
   .chapters, footer { grid-column: 1 / -1; }
@@ -233,8 +232,21 @@ dialog form { display: flex; padding: max(.75rem, env(safe-area-inset-top)) .5re
   .home { font-size: 1.4rem; }
   #find span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
-/* wide screens: shade the picker where it runs over a bright cover */
-@media (min-width: 60rem) {
-  .scene::after { content: ""; position: absolute; inset: auto 0 0; height: 15rem; background: linear-gradient(transparent, var(--deep) 75%); pointer-events: none; }
-  .scene .roster { z-index: 1; }
-}
+
+/* gold trimmings */
+.more { border-top: 3px solid; border-image: var(--gold) 1; }
+.more h2, .sheet h1 { padding-bottom: .55rem; background: var(--gold-rule) left bottom / 100% 9px no-repeat; }
+:root { --gold-rule: url("trim.svg"); }
+.more h2 { margin-bottom: 1rem; }
+.files li + li { border-image: linear-gradient(90deg, #c9973a, transparent) 1; }
+footer { border-top: 1px solid; border-image: var(--gold-line) 1; }
+.read .bar, .toc { border-image: var(--gold) 1; }
+.read .bar { border-bottom: 2px solid; border-image: var(--gold) 1; }
+.back svg { color: #f3cf73; }
+.stat { border-image: linear-gradient(90deg, #c08a2e, #f0cd74 45%, #c08a2e) 1; }
+.traits li { box-shadow: inset 0 2px #c9973a, inset 0 -2px #c9973a; padding-block: .42rem; }
+thead th { box-shadow: inset 0 -2px #c9973a; }
+.steps { border-image: var(--gold-line) 1; }
+dialog form { border-bottom: 2px solid; border-image: var(--gold) 1; }
+@media (max-width: 59.99rem) { .toc { border-bottom: 2px solid; } .read .bar { border-bottom: 0; } }
+@media (min-width: 60rem) { .toc { border-right: 2px solid; } }
