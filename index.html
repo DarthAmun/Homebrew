@@ -10,6 +10,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="preload" href="assets/fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
 <link rel="stylesheet" href="assets/style.css">
 <script type="module" src="assets/app.js"></script>
 </head>
@@ -18,6 +19,7 @@
 <header class="bar">
   <a class="home" href="#/">DarthAmun's Homebrew</a>
   <button class="tool" id="install" hidden>Install</button>
+  <button class="tool" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"></svg></button>
   <button class="tool" id="find" aria-haspopup="dialog">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Search</span>
   </button>

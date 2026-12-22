@@ -7,6 +7,7 @@
       [--title ..] [--system "Pathfinder 2e"] [--type Class] [--tagline ..] [--summary ..] \
       [--fact "Key attribute=Wisdom"]... [--ground "#123456"] [--accent "#abcdef"]
   python3 tools/publish.py --rebuild          refresh search index and service worker only
+  python3 tools/publish.py ID --status final     change only the status (or tagline, facts, ...)
   python3 tools/publish.py ID --unpublish     take a homebrew off the site
 
 Existing entries keep every field you don't pass. A --file replaces the earlier file of the same
@@ -133,6 +134,7 @@ def main():
     ap.add_argument('--unpublish', action='store_true')
     for f in ('title', 'system', 'type', 'version', 'tagline', 'summary', 'changes', 'doc', 'art', 'emblem', 'ground', 'accent'):
         ap.add_argument('--' + f)
+    ap.add_argument('--status', choices=['draft', 'playtest', 'final', 'retired'])
     ap.add_argument('--fact', action='append', default=[])
     ap.add_argument('--file', action='append', default=[])
     ap.add_argument('--chapter-art', action='append', default=[], metavar='FILE=HEADING')
@@ -155,7 +157,8 @@ def main():
         missing = [f for f in ('title', 'version', 'tagline', 'summary', 'ground', 'accent', 'emblem', 'doc') if not getattr(a, f)]
         if missing:
             sys.exit('a new homebrew also needs: ' + ', '.join('--' + m for m in missing))
-    if not a.version:
+    release = new or a.doc or a.file or a.art or a.chapter_art or a.changes or a.version
+    if release and not a.version:
         sys.exit('--version is required')
     for p in [a.doc, a.art, a.emblem] + a.file:
         if p and not Path(p).is_file():
@@ -168,7 +171,9 @@ def main():
     for f in ('title', 'system', 'type', 'version', 'tagline', 'summary', 'ground', 'accent'):
         if getattr(a, f):
             h[f] = getattr(a, f)
-    h['updated'] = today
+    if release:
+        h['updated'] = today
+    h['status'] = a.status or h.get('status', 'playtest')
     if a.fact:
         h['facts'] = dict(x.split('=', 1) for x in a.fact)
     if a.emblem:
@@ -227,7 +232,8 @@ def main():
     if a.changes or new:
         h['history'] = [x for x in h['history'] if x['version'] != h['version']]
         h['history'].insert(0, {'version': h['version'], 'date': today, 'text': a.changes or 'First release on this site.'})
-    cat['homebrews'] = [h] + [x for x in cat['homebrews'] if x is not h]  # newest release first
+    if release:  # newest release first
+        cat['homebrews'] = [h] + [x for x in cat['homebrews'] if x is not h]
     rebuild(cat)
     print(f"{'added' if new else 'updated'} {h['title']} v{h['version']}")
 

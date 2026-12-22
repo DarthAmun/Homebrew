@@ -98,7 +98,8 @@
      "h": 1093,
      "hash": "f2d3369f87"
     }
-   ]
+   ],
+   "status": "playtest"
   },
   {
    "id": "shaman",
@@ -362,7 +363,8 @@
      "h": 480,
      "hash": "95b5595ccc"
     }
-   ]
+   ],
+   "status": "playtest"
   },
   {
    "id": "monstrumologist",
@@ -511,7 +513,8 @@
      "h": 706,
      "hash": "1d259efc31"
     }
-   ]
+   ],
+   "status": "playtest"
   },
   {
    "id": "soulbow",
@@ -719,7 +722,8 @@
      "h": 638,
      "hash": "4f4965d655"
     }
-   ]
+   ],
+   "status": "playtest"
   },
   {
    "id": "transplants",
@@ -830,7 +834,8 @@
      "h": 694,
      "hash": "37801841c8"
     }
-   ]
+   ],
+   "status": "playtest"
   },
   {
    "id": "conduit-bestiary",
@@ -1238,7 +1243,8 @@
      "h": 1189,
      "hash": "cdb1fbd5f5"
     }
-   ]
+   ],
+   "status": "playtest"
   },
   {
    "id": "conduit",
@@ -1896,7 +1902,8 @@
      "h": 1200,
      "hash": "c928738dcd"
     }
-   ]
+   ],
+   "status": "playtest"
   },
   {
    "id": "cultivator",
@@ -2097,7 +2104,8 @@
      "h": 624,
      "hash": "f9fa352d9c"
     }
-   ]
+   ],
+   "status": "playtest"
   }
  ],
  "index": "20dfa26a26"

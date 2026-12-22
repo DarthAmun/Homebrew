@@ -25,7 +25,85 @@ function toast(t) {
 function paint(h) {
   const r = document.documentElement.style;
   r.setProperty('--ground', h.ground); r.setProperty('--accent', h.accent);
-  $('meta[name=theme-color]').content = h.ground;
+  tint();
+}
+
+/* ---------- light and dark ---------- */
+const root = document.documentElement;
+const system = matchMedia('(prefers-color-scheme: dark)');
+const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : system.matches;
+function tint() { // browser bar colour, and the button that offers the other theme
+  const g = getComputedStyle(root).getPropertyValue('--ground');
+  $('meta[name=theme-color]').content = isDark() || document.body.className === 'read' ? root.style.getPropertyValue('--ground') || g : '#f1f1f6';
+  $('#theme').setAttribute('aria-label', isDark() ? 'Switch to light mode' : 'Switch to dark mode');
+  $('#theme svg').innerHTML = isDark() ? '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>' : '<path d="M19.5 14.2A8 8 0 0 1 9.8 4.5a8 8 0 1 0 9.7 9.7z"/>';
+}
+$('#theme').onclick = () => {
+  const t = isDark() ? 'light' : 'dark';
+  if ((t === 'dark') === system.matches) { delete root.dataset.theme; } else root.dataset.theme = t; // back to following the device
+  try { root.dataset.theme ? localStorage.setItem('theme', t) : localStorage.removeItem('theme'); } catch {}
+  tint();
+};
+system.addEventListener('change', tint);
+
+/* ---------- status ---------- */
+const STATUS = {
+  draft: ['Draft', 'Still being written. Rules can be missing or change completely.', ''],
+  playtest: ['Playtest', 'Complete enough to play. Numbers and wording can still change.', '<path class="full" d="M1 9h10v3.4L6 17l-5-4.6z"/>'],
+  final: ['Final', 'Finished. Only errors get fixed.', '<path class="full" d="M6 1l5 4.6v6.8L6 17l-5-4.6V5.6z"/>'],
+  retired: ['Retired', 'Kept for reading, no longer updated.', '<path d="M1 15 11 3"/>'],
+};
+const status = h => {
+  const [name, , fill] = STATUS[h.status] || STATUS.playtest;
+  return `<span class="status"><svg viewBox="0 0 12 18" aria-hidden="true"><path d="M6 1l5 4.6v6.8L6 17l-5-4.6V5.6z"/>${fill}</svg>${name}</span>`;
+};
+
+/* ---------- line and dot art ---------- */
+const mirror = g => g + `<g transform="matrix(-1 0 0 1 680 0)">${g}</g>`;
+const dots = l => l.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('');
+const line = d => `<path pathLength="1" d="${d}"/>`;
+const ORNAMENT = `<svg class="orn" viewBox="0 0 680 1000" aria-hidden="true">${line('M340 -58 732 172V828L340 1058 -52 828V172Z')}${dots([[340, -58, 11], [340, 1058, 11]])}${mirror(
+  line('M732 500H790') + line('M850 500H960') + line('M820 455 850 500 820 545 790 500Z') + line('M732 172 800 132H905') + line('M732 828 800 868H905') + line('M770 230V400') + line('M770 600V770') +
+  dots([[732, 172, 10], [732, 828, 10], [732, 500, 7], [820, 500, 8], [985, 500, 8], [1015, 500, 6], [1040, 500, 4], [925, 132, 7], [950, 132, 5], [925, 868, 7], [950, 868, 5], [770, 210, 6], [770, 420, 6], [770, 580, 6], [770, 790, 6], [536, 57, 6], [536, 943, 6]]))}</svg>`;
+const RULE = `<svg class="rule" viewBox="0 0 400 30" aria-hidden="true"><path class="gemlet" d="M200 3l9 7v10l-9 7-9-7V10z"/><path d="M200 -4l16 11v16l-16 11-16-11V7zM232 15H345M168 15H55"/>${dots([[224, 15, 2.6], [176, 15, 2.6], [288, 15, 2.6], [112, 15, 2.6], [355, 15, 2.8], [45, 15, 2.8], [366, 15, 2], [34, 15, 2], [375, 15, 1.4], [25, 15, 1.4]])}</svg>`;
+
+/* ---------- landing ---------- */
+const KINDS = [['Classes', ['Class', 'Subclass', 'Archetype']], ['Items and rules', ['Items', 'Rules', 'Spells', 'Ancestry']], ['For the game master', ['Bestiary', 'Adventure', 'Setting']]];
+const wide = matchMedia('(min-width: 60rem)');
+wide.addEventListener('change', () => { if (document.body.className === 'home-page') landing(); });
+
+function comb(list) {
+  const per = wide.matches ? Math.max(3, Math.min(5, Math.ceil((list.length + 1) / 2))) : 3;
+  const rows = [];
+  for (let i = 0; i < list.length;) { const n = rows.length % 2 ? per - 1 : per; rows.push(list.slice(i, i + n)); i += n; }
+  const odd = rows[0].length % 2;
+  // every second row sits half a cell to the side; a short last row may need a nudge to land on the lattice
+  return `<div class="comb"${odd ? '' : ' style="--at:calc(50% + var(--c) / 2)"'}>${rows.map((r, i) => `<div class="row${(r.length + i) % 2 === odd ? '' : ' half'}">${r.map(h => `
+    <a class="cell${h.title.includes(' ') && !wide.matches ? ' two' : ''}" href="#/${h.id}" style="--g:${h.ground};--a:${h.accent};--len:${Math.max(...h.title.split(' ').map(w => w.length))}"><span>${h.emblem.replace('<svg', '<svg class="emblem"')}<b>${esc(h.title)}</b>${status(h)}</span></a>`).join('')}</div>`).join('')}</div>`;
+}
+
+function landing() {
+  document.title = "DarthAmun's Homebrew";
+  document.body.className = 'home-page';
+  paint({ ground: '#2b2f63', accent: '#f6dc92' });
+  const all = catalog.homebrews;
+  const systems = [...new Set(all.map(h => h.system))].sort();
+  const known = KINDS.flatMap(k => k[1]);
+  const kinds = sys => [...KINDS, ['More', null]].map(([name, types]) => {
+    const l = all.filter(h => h.system === sys && (types ? types.includes(h.type) : !known.includes(h.type))).sort((a, b) => a.title.localeCompare(b.title));
+    return l.length ? `<section class="kind"><h2>${name}</h2>${comb(l)}</section>` : '';
+  }).join('');
+  const used = Object.keys(STATUS).filter(k => k !== 'retired' || all.some(h => h.status === k));
+  main.innerHTML = `
+  <div class="land">
+    <div class="hello"><h1>DarthAmun's Homebrew</h1><p>Classes, creatures and rules for ${systems.length === 1 ? esc(systems[0]) : 'your table'}. Read them here, even offline, or take the files with you.</p>${RULE}</div>
+    <div class="kinds">${systems.map(s => (systems.length > 1 ? `<h2 class="sys">${esc(s)}</h2>` : '') + kinds(s)).join('')}</div>
+    <div class="more">
+      <section class="recent"><h2>Latest changes</h2><ul>${all.slice(0, 4).map(h => `<li><a href="#/${h.id}" style="--g:${h.ground};--a:${h.accent}"><span class="tile">${h.emblem}</span><strong>${esc(h.title)} ${esc(h.version)}</strong><span>${esc(h.history[0].text)}</span></a></li>`).join('')}</ul></section>
+      <section class="legend"><h2>What the status means</h2><dl>${used.map(k => `<dt>${status({ status: k })}</dt><dd>${STATUS[k][1]}</dd>`).join('')}</dl></section>
+      ${footer({ system: systems.join(' ') })}
+    </div>
+  </div>`;
 }
 
 /* ---------- showcase ---------- */
@@ -56,6 +134,7 @@ function showcase(h) {
   paint(h);
   document.title = `${h.title} – DarthAmun's Homebrew`;
   document.body.className = 'show';
+  tint();
   const g = groups();
   const list = catalog.homebrews.filter(x => !g || filter === 'All' || x[g.key] === filter || x === h);
   const facts = Object.entries(h.facts || {});
@@ -65,10 +144,11 @@ function showcase(h) {
   const now = h.history[0];
   main.innerHTML = `
   <section class="stage${h.artKind === 'scene' ? ' scene' : ''}" aria-label="${esc(h.title)}">
-    <div class="figure">${figure(h)}</div>
+    <div class="figure">${ORNAMENT}${figure(h)}</div>
     <div class="pitch">
       <h1 style="--len:${Math.max(...h.title.split(' ').map(w => w.length))}">${esc(h.title)}</h1>
       <p class="tagline">${esc(h.tagline)}</p>
+      ${status(h)}
       <p class="summary">${esc(h.summary)}</p>
       ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
       <div class="acts">
@@ -78,7 +158,7 @@ function showcase(h) {
     </div>
     <nav class="roster" aria-label="Choose a homebrew">
       ${g ? `<div class="filters">${g.names.map(n => `<button data-filter="${esc(n)}" aria-pressed="${n === filter}">${esc(n)}</button>`).join('')}</div>` : ''}
-      <ul>${list.map(x => `<li><a href="#/${x.id}" style="--g:${x.ground};--a:${x.accent}" ${x === h ? 'aria-current="page"' : ''}>
+      <ul><li class="all"><a href="#/"><span class="tile"><svg viewBox="0 0 400 400" aria-hidden="true"><path d="M200 60 270 100V180L200 220 130 180V100ZM130 180 200 220V300L130 340 60 300V220ZM270 180 340 220V300L270 340 200 300V220Z"/></svg></span><span class="name">All</span></a></li>${list.map(x => `<li><a data-h href="#/${x.id}" style="--g:${x.ground};--a:${x.accent}" ${x === h ? 'aria-current="page"' : ''}>
         <span class="tile">${x.emblem}</span><span class="name">${esc(x.title)}</span></a></li>`).join('')}</ul>
     </nav>
   </section>
@@ -87,6 +167,7 @@ function showcase(h) {
       <h2>Version ${esc(h.version)}</h2>
       <p class="when">${esc(h.system)} ${esc(h.type.toLowerCase())}, updated ${day(h.updated)}</p>
       <p>${esc(now.text)}</p>
+      <p>${status(h)} ${(STATUS[h.status] || STATUS.playtest)[1]}</p>
       ${h.history.length > 1 ? `<details><summary>Earlier versions</summary>${h.history.slice(1).map(v => `<h3>Version ${esc(v.version)}, ${day(v.date)}</h3><p>${esc(v.text)}</p>`).join('')}</details>` : ''}
     </section>
     <section class="files" id="downloads">
@@ -265,7 +346,8 @@ addEventListener('keydown', e => { if (e.key === '/' && !dlg.open && !/input|tex
 function route() {
   if (!catalog.homebrews.length) { main.innerHTML = '<p class="loading">Nothing is published yet.</p>'; return; }
   const [, id, mode, sec, find] = location.hash.split('/');
-  const h = byId(id) || catalog.homebrews[0];
+  const h = byId(id);
+  if (!h) { landing(); scrollTo(0, 0); return; }
   if (mode === 'read') return reader(h, sec, find);
   const wasShow = document.body.className === 'show';
   showcase(h);
@@ -285,7 +367,7 @@ main.addEventListener('click', e => {
 // arrow keys and swipes move through the roster
 function move(d) {
   if (document.body.className !== 'show') return;
-  const links = [...document.querySelectorAll('.roster li a')];
+  const links = [...document.querySelectorAll('.roster a[data-h]')];
   const i = links.findIndex(a => a.hasAttribute('aria-current'));
   const next = links[(i + d + links.length) % links.length];
   if (next) location.hash = next.getAttribute('href');
