@@ -1,6 +1,117 @@
 {
  "homebrews": [
   {
+   "id": "transplants",
+   "system": "Pathfinder 2e",
+   "type": "Items",
+   "files": [
+    {
+     "kind": "pdf",
+     "label": "PDF",
+     "name": "transplants.pdf",
+     "version": "7",
+     "size": 11005618,
+     "hash": "a287940f55"
+    }
+   ],
+   "history": [
+    {
+     "version": "7",
+     "date": "2026-12-22",
+     "text": "The catalog is ordered by level, every entry had a balance pass, and there are 9 new transplants. Art and the PDF are now included."
+    }
+   ],
+   "sections": [
+    [
+     "concept-and-design-pillars",
+     "Concept and design pillars"
+    ],
+    [
+     "core-rules",
+     "Core rules"
+    ],
+    [
+     "surgery-and-the-trade",
+     "Surgery and the trade"
+    ],
+    [
+     "living-unhallowed-fiendish-and-hallowed-hosts",
+     "Living, Unhallowed, Fiendish and Hallowed hosts"
+    ],
+    [
+     "sample-transplants",
+     "Sample transplants"
+    ],
+    [
+     "catalog-of-iconic-transplants",
+     "Catalog of iconic transplants"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Transplants",
+   "version": "7",
+   "tagline": "Your body can only take so much monster.",
+   "summary": "Monster organs you can have implanted, from a goblin's gut to a phoenix heart. They are strong, priced like permanent items, and each one strains your body and mind.",
+   "ground": "#7d1535",
+   "accent": "#ffc2a6",
+   "updated": "2026-12-22",
+   "facts": {
+    "Works with": "Any class",
+    "Limit": "Strain"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M200 352 Q70 262 74 172 Q78 104 140 104 Q184 106 200 150 Q216 106 260 104 Q322 104 326 172 Q330 262 200 352Z\" class=\"w\"/><path d=\"M140 104 Q126 58 150 22 Q160 62 182 84 M260 104 Q274 58 250 22 Q240 62 218 84\" /><path d=\"M200 150 L200 60 M188 66 Q200 40 212 66\" class=\"f\"/><path d=\"M118 236 Q170 170 214 214 T300 168\" /><g transform=\"translate(128 222) rotate(-45)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(150 203) rotate(-32)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(174 196) rotate(0)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(198 203) rotate(38)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(222 219) rotate(20)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(246 216) rotate(-28)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(270 198) rotate(-42)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(290 178) rotate(-46)\"><path d=\"M0 -15 L0 15\" /></g><path d=\"M122 160 Q128 132 156 132\" class=\"f\"/><path d=\"M200 326 Q112 260 104 214\" class=\"f\"/><path d=\"M160 262 Q200 286 240 258 M200 276 L200 312\" class=\"f\"/></svg>",
+   "doc": "245c1e3673",
+   "artKind": "scene",
+   "art": "642f48f3c8",
+   "images": [
+    {
+     "at": "Concept and design pillars",
+     "name": "img-concept-and-design-pillars.webp",
+     "w": 701,
+     "h": 1179,
+     "hash": "f101ea1eff"
+    },
+    {
+     "at": "Core rules",
+     "name": "img-core-rules.webp",
+     "w": 759,
+     "h": 1200,
+     "hash": "437eb64d8a"
+    },
+    {
+     "at": "Surgery and the trade",
+     "name": "img-surgery-and-the-trade.webp",
+     "w": 900,
+     "h": 976,
+     "hash": "1f8f295f76"
+    },
+    {
+     "at": "Living, Unhallowed, Fiendish and Hallowed hosts",
+     "name": "img-living-unhallowed-fiendish-and-hallowed-hosts.webp",
+     "w": 742,
+     "h": 1200,
+     "hash": "14f995dcbc"
+    },
+    {
+     "at": "Sample transplants",
+     "name": "img-sample-transplants.webp",
+     "w": 1200,
+     "h": 834,
+     "hash": "52e9985dc9"
+    },
+    {
+     "at": "Catalog of iconic transplants",
+     "name": "img-catalog-of-iconic-transplants.webp",
+     "w": 1200,
+     "h": 694,
+     "hash": "37801841c8"
+    }
+   ]
+  },
+  {
    "id": "conduit-bestiary",
    "system": "Pathfinder 2e",
    "type": "Bestiary",
@@ -1497,63 +1608,7 @@
    },
    "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M150 20 Q172 40 178 62 Q300 130 300 200 Q300 270 178 338 Q172 360 150 380\" class=\"w\"/><path d=\"M164 62 Q274 134 274 200 Q274 266 164 338\" class=\"f\"/><path d=\"M152 24 L62 200 L152 376\" /><path d=\"M62 200 L372 200\" /><path d=\"M390 200 L356 184 L366 200 L356 216Z\" class=\"s\"/><path d=\"M62 200 L40 184 M76 200 L54 184 M90 200 L68 184 M62 200 L40 216 M76 200 L54 216 M90 200 L68 216\" /><path d=\"M298.0 96.0 L307.0 108.0 L298.0 120.0 L289.0 108.0Z\" class=\"g\"/><path d=\"M314.0 142.0 L323.0 154.0 L314.0 166.0 L305.0 154.0Z\" class=\"g\"/><path d=\"M314.0 234.0 L323.0 246.0 L314.0 258.0 L305.0 246.0Z\" class=\"g\"/><path d=\"M298.0 280.0 L307.0 292.0 L298.0 304.0 L289.0 292.0Z\" class=\"g\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"92\" class=\"f\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"20\" /></svg>",
    "doc": "d60433a97e"
-  },
-  {
-   "id": "transplants",
-   "system": "Pathfinder 2e",
-   "type": "Items",
-   "files": [],
-   "history": [
-    {
-     "version": "7",
-     "date": "2026-12-22",
-     "text": "The catalog is ordered by level, every entry had a balance pass, and there are 9 new transplants."
-    }
-   ],
-   "sections": [
-    [
-     "concept-and-design-pillars",
-     "Concept and design pillars"
-    ],
-    [
-     "core-rules",
-     "Core rules"
-    ],
-    [
-     "surgery-and-the-trade",
-     "Surgery and the trade"
-    ],
-    [
-     "living-unhallowed-fiendish-and-hallowed-hosts",
-     "Living, Unhallowed, Fiendish and Hallowed hosts"
-    ],
-    [
-     "sample-transplants",
-     "Sample transplants"
-    ],
-    [
-     "catalog-of-iconic-transplants",
-     "Catalog of iconic transplants"
-    ],
-    [
-     "sources",
-     "Sources"
-    ]
-   ],
-   "title": "Transplants",
-   "version": "7",
-   "tagline": "Your body can only take so much monster.",
-   "summary": "Monster organs you can have implanted, from a goblin's gut to a phoenix heart. They are strong, priced like permanent items, and each one strains your body and mind.",
-   "ground": "#7d1535",
-   "accent": "#ffc2a6",
-   "updated": "2026-12-22",
-   "facts": {
-    "Works with": "Any class",
-    "Limit": "Strain"
-   },
-   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M200 352 Q70 262 74 172 Q78 104 140 104 Q184 106 200 150 Q216 106 260 104 Q322 104 326 172 Q330 262 200 352Z\" class=\"w\"/><path d=\"M140 104 Q126 58 150 22 Q160 62 182 84 M260 104 Q274 58 250 22 Q240 62 218 84\" /><path d=\"M200 150 L200 60 M188 66 Q200 40 212 66\" class=\"f\"/><path d=\"M118 236 Q170 170 214 214 T300 168\" /><g transform=\"translate(128 222) rotate(-45)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(150 203) rotate(-32)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(174 196) rotate(0)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(198 203) rotate(38)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(222 219) rotate(20)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(246 216) rotate(-28)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(270 198) rotate(-42)\"><path d=\"M0 -15 L0 15\" /></g><g transform=\"translate(290 178) rotate(-46)\"><path d=\"M0 -15 L0 15\" /></g><path d=\"M122 160 Q128 132 156 132\" class=\"f\"/><path d=\"M200 326 Q112 260 104 214\" class=\"f\"/><path d=\"M160 262 Q200 286 240 258 M200 276 L200 312\" class=\"f\"/></svg>",
-   "doc": "245c1e3673"
   }
  ],
- "index": "e2619c1b1b"
+ "index": "7f85a4e774"
 }
