@@ -135,7 +135,7 @@ footer { font-size: .95rem; line-height: 1.4; color: var(--soft); max-width: 60r
   .stage { grid-template: minmax(0, 1fr) auto / minmax(0, 1fr) minmax(0, 1fr); background: radial-gradient(48% 70% at 74% 44%, var(--lit), var(--ground) 62%, var(--deep)); }
   .pitch { grid-area: 1 / 1; align-self: center; padding: 5rem 0 0 var(--pad); max-width: 46rem; }
   .figure { grid-area: 1 / 2; margin: 5rem var(--pad) 0 0; }
-  .pitch h1 { --w: 40vw; }
+  .pitch h1 { --w: min(40vw, 46rem - var(--pad)); } /* never wider than the .pitch column */
   .roster { grid-area: 2 / 1 / 3 / 3; }
   .roster li { flex-basis: 7rem; }
   .roster .name { font-size: 1.05rem; }
