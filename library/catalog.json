@@ -1,6 +1,67 @@
 {
  "homebrews": [
   {
+   "id": "environments",
+   "system": "Pathfinder 2e",
+   "type": "Rules",
+   "files": [],
+   "history": [
+    {
+     "version": "4",
+     "date": "2026-12-22",
+     "text": "First release: the full rules for building environments, plus five ready to run, adapted from Daggerheart."
+    }
+   ],
+   "sections": [
+    [
+     "overview",
+     "Overview"
+    ],
+    [
+     "design-pillars",
+     "Design pillars"
+    ],
+    [
+     "stat-block-format",
+     "Stat block format"
+    ],
+    [
+     "types-and-the-environments-turn",
+     "Types and the environment's turn"
+    ],
+    [
+     "building-an-environment",
+     "Building an environment"
+    ],
+    [
+     "feature-design-rules",
+     "Feature design rules"
+    ],
+    [
+     "worked-examples-ported-from-daggerheart",
+     "Worked examples ported from Daggerheart"
+    ],
+    [
+     "sources",
+     "Sources"
+    ]
+   ],
+   "title": "Environments",
+   "version": "4",
+   "tagline": "The room takes a turn too.",
+   "summary": "Stat blocks for the scene itself: rivers, rituals and burning woods that act every round, give fair warning, and can be turned against whoever stands in them. Includes rules for building your own.",
+   "ground": "#1d5428",
+   "accent": "#d4f29b",
+   "updated": "2026-12-22",
+   "facts": {
+    "Built on": "Complex hazards",
+    "Examples": "5",
+    "Example levels": "2 to 17"
+   },
+   "emblem": "<svg viewBox=\"0 0 400 400\" aria-hidden=\"true\"><circle cx=\"200\" cy=\"200\" r=\"180\" class=\"w\"/><circle cx=\"200\" cy=\"200\" r=\"164\" class=\"f\"/><path d=\"M48 262 L132 122 L172 188 L222 88 L352 262\"/><path d=\"M132 122 L124 176 L146 204 L136 262\" class=\"f\"/><path d=\"M222 88 L212 158 L240 198 L226 262\" class=\"f\"/><path d=\"M130 236 Q200 172 270 236 Q200 300 130 236Z\" class=\"h\"/><circle cx=\"200\" cy=\"236\" r=\"25\"/><path d=\"M200 214 Q211 236 200 258 Q189 236 200 214Z\" class=\"s\"/><path d=\"M58 292 Q93 274 128 292 T200 292 T272 292 T342 292\"/><path d=\"M84 318 Q113 302 142 318 T200 318 T258 318 T316 318\" class=\"f\"/><path d=\"M152 330 L164 344 L152 358 L140 344Z\" class=\"g\"/><path d=\"M200 334 L212 348 L200 362 L188 348Z\" class=\"g\"/><path d=\"M248 330 L260 344 L248 358 L236 344Z\" class=\"g\"/></svg>",
+   "doc": "99b8e70d53"
+  },
+  {
    "id": "shaman",
    "system": "Pathfinder 2e",
    "type": "Class",
@@ -2000,5 +2061,5 @@
    ]
   }
  ],
- "index": "2343c2904a"
+ "index": "20dfa26a26"
 }
