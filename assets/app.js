@@ -11,6 +11,7 @@ const docs = new Map();
 const fileUrl = (h, f) => `library/${h.id}/${f.name}?v=${f.hash}`;
 const docUrl = h => `library/${h.id}/doc.md?v=${h.doc}`;
 const artUrl = h => `library/${h.id}/art.webp?v=${h.art}`;
+const imgUrl = (h, x) => `library/${h.id}/${x.name}?v=${x.hash}`;
 const size = n => n > 1e6 ? (n / 1e6).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1e3)) + ' KB';
 const day = d => new Date(d + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const byId = id => catalog.homebrews.find(h => h.id === id);
@@ -50,7 +51,7 @@ function showcase(h) {
   const link = s => `<li><a href="#/${h.id}/read/${s[0]}">${esc(s[1].replace(/^Appendix: /, ''))}</a></li>`;
   const now = h.history[0];
   main.innerHTML = `
-  <section class="stage" aria-label="${esc(h.title)}">
+  <section class="stage${h.artKind === 'scene' ? ' scene' : ''}" aria-label="${esc(h.title)}">
     <div class="figure">${figure(h)}</div>
     <div class="pitch">
       <h1 style="--len:${Math.max(...h.title.split(' ').map(w => w.length))}">${esc(h.title)}</h1>
@@ -131,7 +132,7 @@ function glyph(kind) {
 }
 const key = s => s.toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-function render(md) {
+function render(md, h) {
   const out = []; let plain = [], stat = null;
   const html = lines => marked.parse(lines.join('\n')).replace(/<table>/g, '<div class="scroll" tabindex="0"><table>').replace(/<\/table>/g, '</table></div>');
   const flush = () => {
@@ -154,8 +155,14 @@ function render(md) {
     else (stat ? stat.body : plain).push(l);
   }
   flush();
-  return out.join('');
+  return out.join('').replace(/<h3>(.*?)<\/h3>/g, (m, t) => {
+    const plain = new DOMParser().parseFromString(t, 'text/html').body.textContent;
+    const x = (h.images || []).find(x => x.at === plain);
+    return x ? m + plate(h, x) : m;
+  });
 }
+
+const plate = (h, x) => `<img class="plate" src="${imgUrl(h, x)}" width="${x.w}" height="${x.h}" alt="">`;
 
 async function getDoc(h) {
   if (!docs.has(h.id)) {
@@ -172,6 +179,7 @@ async function reader(h, slug, find) {
   if (i < 0) i = 0;
   const title = h.sections[i][1];
   document.title = `${title} – ${h.title}`;
+  const hero = (h.images || []).find(x => x.at === title);
   let parts;
   try { parts = await getDoc(h); }
   catch {
@@ -187,7 +195,7 @@ async function reader(h, slug, find) {
       <a class="back" href="#/${h.id}">${h.emblem}<span>${esc(h.title)}</span></a>
       <details ${matchMedia('(min-width:60rem)').matches ? 'open' : ''}><summary>Chapters</summary><ol>${toc}</ol></details>
     </aside>
-    <div class="sheet"><h1>${esc(title)}</h1>${render(parts[i])}
+    <div class="sheet">${hero ? plate(h, hero) : ''}<h1>${esc(title)}</h1>${render(parts[i], h)}
       <nav class="steps" aria-label="Chapters">${step(h.sections[i - 1], 'prev')}${step(h.sections[i + 1], 'next')}</nav>
     </div>
   </div>`;
@@ -281,7 +289,7 @@ async function sync() {
   if (!hasCache) return;
   const c = await caches.open(LIBRARY);
   const abs = u => new URL(u, document.baseURI).href;
-  const text = [`library/index.json?v=${catalog.index}`, ...catalog.homebrews.flatMap(h => [docUrl(h), ...(h.art ? [artUrl(h)] : [])])].map(abs);
+  const text = [`library/index.json?v=${catalog.index}`, ...catalog.homebrews.flatMap(h => [docUrl(h), ...(h.art ? [artUrl(h)] : []), ...(h.images || []).map(x => imgUrl(h, x))])].map(abs);
   const files = new Map(catalog.homebrews.flatMap(h => h.files.map(f => [abs(fileUrl(h, f)).split('?')[0], abs(fileUrl(h, f))])));
   const want = new Set([...text, ...files.values(), abs('library/catalog.json')]);
   // the first visit loads the catalog before the service worker is in charge, so store it here

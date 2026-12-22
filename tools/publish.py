@@ -3,6 +3,7 @@
 
   python3 tools/publish.py ID --version 24 --doc export.md [--changes "..."] \
       [--file path.pdf] [--file pack.json] [--art cover.jpg] [--emblem emblem.svg] \
+      [--chapter-art "path-sword.png=Path: Sword"]... \
       [--title ..] [--system "Pathfinder 2e"] [--type Class] [--tagline ..] [--summary ..] \
       [--fact "Key attribute=Wisdom"]... [--ground "#123456"] [--accent "#abcdef"]
   python3 tools/publish.py --rebuild          refresh search index and service worker only
@@ -10,6 +11,8 @@
 
 Existing entries keep every field you don't pass. A --file replaces the earlier file of the same
 kind (pdf, startome, pathbuilder, other+name) and remembers the version it belongs to.
+--art is the big picture: an opaque cover fills the screen, a cutout PNG stands on the colour.
+--chapter-art puts a picture at a chapter (## title, shown above it) or at a ### heading inside one.
 """
 import argparse, datetime, hashlib, json, re, shutil, sys
 from pathlib import Path
@@ -69,6 +72,16 @@ def file_kind(p):
     return 'other', p.stem.replace('_', ' ')
 
 
+def picture(src, dst, box):
+    from PIL import Image
+    im = Image.open(src)
+    cut = 'A' in im.getbands() and im.convert('RGBA').getchannel('A').getextrema()[0] < 250
+    im = im.convert('RGBA' if cut else 'RGB')
+    im.thumbnail(box)
+    im.save(dst, quality=82)
+    return cut, im.size
+
+
 def load():
     return json.loads(CAT.read_text(encoding='utf-8')) if CAT.exists() else {'homebrews': []}
 
@@ -111,6 +124,7 @@ def main():
         ap.add_argument('--' + f)
     ap.add_argument('--fact', action='append', default=[])
     ap.add_argument('--file', action='append', default=[])
+    ap.add_argument('--chapter-art', action='append', default=[], metavar='FILE=HEADING')
     ap.add_argument('--drop', default=DROP, help='regex of ## sections to leave out ("" keeps all)')
     a = ap.parse_args()
     cat = load()
@@ -161,11 +175,26 @@ def main():
             h['sections'].append([s if seen[s] == 1 else f'{s}-{seen[s]}', t])
         print(len(secs), 'sections; left out:', ', '.join(dropped) or 'none')
     if a.art:
-        from PIL import Image
-        im = Image.open(a.art); im = im.convert('RGBA' if 'A' in im.getbands() else 'RGB')
-        im.thumbnail((1400, 1800))
-        im.save(out / 'art.webp', quality=84)
+        cut, _ = picture(a.art, out / 'art.webp', (1400, 2000))
+        h['artKind'] = 'cutout' if cut else 'scene'
         h['art'] = digest(out / 'art.webp')
+    doc_text = (out / 'doc.md').read_text(encoding='utf-8')
+    heads = {m.group(1).strip() for m in re.finditer(r'^##+ (.+)$', doc_text, re.M)}
+    for spec in a.chapter_art:
+        f, _, at = spec.partition('=')
+        at = at.strip()
+        if not Path(f).is_file():
+            sys.exit(f'file not found: {f}')
+        if at not in heads:
+            sys.exit(f'no heading "{at}" in the published text')
+        name = 'img-' + slug(at) + '.webp'
+        _, (w, hh) = picture(f, out / name, (1200, 1200))
+        h['images'] = [x for x in h.get('images', []) if x['at'] != at]
+        h['images'].append({'at': at, 'name': name, 'w': w, 'h': hh, 'hash': digest(out / name)})
+        print('art:', name, '->', at)
+    lost = [x['at'] for x in h.get('images', []) if x['at'] not in heads]
+    if lost:
+        print('WARNING: these pictures no longer match a heading and are hidden:', ', '.join(lost))
     for f in a.file:
         src = Path(f)
         kind, label = file_kind(src)
