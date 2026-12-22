@@ -68,38 +68,98 @@
      "name": "img-raging-river.webp",
      "w": 864,
      "h": 1152,
-     "hash": "d42c4c7da5"
+     "hash": "d42c4c7da5",
+     "cut": false
     },
     {
      "at": "Bustling Marketplace",
      "name": "img-bustling-marketplace.webp",
      "w": 864,
      "h": 1152,
-     "hash": "c2210038a2"
+     "hash": "c2210038a2",
+     "cut": false
     },
     {
      "at": "Cult Ritual",
      "name": "img-cult-ritual.webp",
      "w": 864,
      "h": 1152,
-     "hash": "829cb88164"
+     "hash": "829cb88164",
+     "cut": false
     },
     {
      "at": "Burning Heart of the Woods",
      "name": "img-burning-heart-of-the-woods.webp",
      "w": 807,
      "h": 1093,
-     "hash": "e6eaf69b10"
+     "hash": "e6eaf69b10",
+     "cut": false
     },
     {
      "at": "Necromancer's Ossuary",
      "name": "img-necromancers-ossuary.webp",
      "w": 807,
      "h": 1093,
-     "hash": "f2d3369f87"
+     "hash": "f2d3369f87",
+     "cut": false
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "features": [
+    {
+     "at": "Raging River",
+     "label": "Raging River",
+     "section": 6,
+     "anchor": "raging-river"
+    },
+    {
+     "at": "Bustling Marketplace",
+     "label": "Bustling Marketplace",
+     "section": 6,
+     "anchor": "bustling-marketplace"
+    },
+    {
+     "at": "Cult Ritual",
+     "label": "Cult Ritual",
+     "section": 6,
+     "anchor": "cult-ritual"
+    },
+    {
+     "at": "Burning Heart of the Woods",
+     "label": "Burning Woods",
+     "section": 6,
+     "anchor": "burning-heart-of-the-woods"
+    },
+    {
+     "at": "Necromancer's Ossuary",
+     "label": "Ossuary",
+     "section": 6,
+     "anchor": "necromancers-ossuary"
+    }
+   ],
+   "featureSpec": [
+    [
+     "Raging River",
+     "Raging River"
+    ],
+    [
+     "Bustling Marketplace",
+     "Bustling Marketplace"
+    ],
+    [
+     "Cult Ritual",
+     "Cult Ritual"
+    ],
+    [
+     "Burning Heart of the Woods",
+     "Burning Woods"
+    ],
+    [
+     "Necromancer's Ossuary",
+     "Ossuary"
+    ]
+   ],
+   "featureTitle": "Ready to run"
   },
   {
    "id": "shaman",
@@ -207,164 +267,218 @@
      "name": "img-shock.webp",
      "w": 1200,
      "h": 638,
-     "hash": "4a8ade475f"
+     "hash": "4a8ade475f",
+     "cut": true
     },
     {
      "at": "Base totems",
      "name": "img-base-totems.webp",
      "w": 1200,
      "h": 625,
-     "hash": "d774633cd9"
+     "hash": "d774633cd9",
+     "cut": true
     },
     {
      "at": "Rite of the Great Totem",
      "name": "img-rite-of-the-great-totem.webp",
      "w": 947,
      "h": 768,
-     "hash": "75a8c4a408"
+     "hash": "75a8c4a408",
+     "cut": true
     },
     {
      "at": "Shelter of the Pillar · Class action",
      "name": "img-shelter-of-the-pillar-class-action.webp",
      "w": 1200,
      "h": 671,
-     "hash": "cd7147c95c"
+     "hash": "cd7147c95c",
+     "cut": true
     },
     {
      "at": "Rite of Confluence",
      "name": "img-rite-of-confluence.webp",
      "w": 1200,
      "h": 709,
-     "hash": "db489763fb"
+     "hash": "db489763fb",
+     "cut": true
     },
     {
      "at": "Fuse Totems · Class action",
      "name": "img-fuse-totems-class-action.webp",
      "w": 1035,
      "h": 755,
-     "hash": "47e7fcc636"
+     "hash": "47e7fcc636",
+     "cut": true
     },
     {
      "at": "Stoneskin Totem · Totem 1",
      "name": "img-stoneskin-totem-totem-1.webp",
      "w": 267,
      "h": 480,
-     "hash": "1769bbde64"
+     "hash": "1769bbde64",
+     "cut": true
     },
     {
      "at": "Earthbind Totem · Totem 1",
      "name": "img-earthbind-totem-totem-1.webp",
      "w": 395,
      "h": 480,
-     "hash": "178e2b7ee4"
+     "hash": "178e2b7ee4",
+     "cut": true
     },
     {
      "at": "Stoneclaw Totem · Totem 1",
      "name": "img-stoneclaw-totem-totem-1.webp",
      "w": 411,
      "h": 480,
-     "hash": "7c71a0c8e1"
+     "hash": "7c71a0c8e1",
+     "cut": true
     },
     {
      "at": "Flametongue Totem · Totem 1",
      "name": "img-flametongue-totem-totem-1.webp",
      "w": 422,
      "h": 480,
-     "hash": "fb99d6633d"
+     "hash": "fb99d6633d",
+     "cut": true
     },
     {
      "at": "Magma Totem · Totem 1",
      "name": "img-magma-totem-totem-1.webp",
      "w": 321,
      "h": 480,
-     "hash": "1bb63c5341"
+     "hash": "1bb63c5341",
+     "cut": true
     },
     {
      "at": "Searing Totem · Totem 1",
      "name": "img-searing-totem-totem-1.webp",
      "w": 284,
      "h": 480,
-     "hash": "0d85106e21"
+     "hash": "0d85106e21",
+     "cut": true
     },
     {
      "at": "Healing Stream Totem · Totem 1",
      "name": "img-healing-stream-totem-totem-1.webp",
      "w": 231,
      "h": 480,
-     "hash": "a3d6ede26e"
+     "hash": "a3d6ede26e",
+     "cut": true
     },
     {
      "at": "Undertow Totem · Totem 1",
      "name": "img-undertow-totem-totem-1.webp",
      "w": 343,
      "h": 480,
-     "hash": "9d280811ac"
+     "hash": "9d280811ac",
+     "cut": true
     },
     {
      "at": "Cleansing Totem · Totem 1",
      "name": "img-cleansing-totem-totem-1.webp",
      "w": 293,
      "h": 480,
-     "hash": "25d0f2c028"
+     "hash": "25d0f2c028",
+     "cut": true
     },
     {
      "at": "Swiftwind Totem · Totem 1",
      "name": "img-swiftwind-totem-totem-1.webp",
      "w": 417,
      "h": 480,
-     "hash": "162eed6614"
+     "hash": "162eed6614",
+     "cut": true
     },
     {
      "at": "Capacitor Totem · Totem 1",
      "name": "img-capacitor-totem-totem-1.webp",
      "w": 177,
      "h": 480,
-     "hash": "8380ec8adf"
+     "hash": "8380ec8adf",
+     "cut": true
     },
     {
      "at": "Grounding Totem · Totem 1",
      "name": "img-grounding-totem-totem-1.webp",
      "w": 216,
      "h": 480,
-     "hash": "4caceaf533"
+     "hash": "4caceaf533",
+     "cut": true
     },
     {
      "at": "Tremor Totem · Totem 1",
      "name": "img-tremor-totem-totem-1.webp",
      "w": 200,
      "h": 480,
-     "hash": "ba0565de0f"
+     "hash": "ba0565de0f",
+     "cut": true
     },
     {
      "at": "Windwall Totem · Totem 2",
      "name": "img-windwall-totem-totem-2.webp",
      "w": 420,
      "h": 480,
-     "hash": "d490ec12d4"
+     "hash": "d490ec12d4",
+     "cut": true
     },
     {
      "at": "Spirit Link Totem · Totem 4",
      "name": "img-spirit-link-totem-totem-4.webp",
      "w": 390,
      "h": 480,
-     "hash": "7d1ff6ab43"
+     "hash": "7d1ff6ab43",
+     "cut": true
     },
     {
      "at": "Spirit Tide Totem · Totem 12",
      "name": "img-spirit-tide-totem-totem-12.webp",
      "w": 291,
      "h": 480,
-     "hash": "debd210407"
+     "hash": "debd210407",
+     "cut": true
     },
     {
      "at": "Ancestral Protection Totem · Totem 14",
      "name": "img-ancestral-protection-totem-totem-14.webp",
      "w": 154,
      "h": 480,
-     "hash": "95b5595ccc"
+     "hash": "95b5595ccc",
+     "cut": true
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "features": [
+    {
+     "at": "Rite of the Great Totem",
+     "label": "Great Totem",
+     "section": 6,
+     "anchor": "rite-of-the-great-totem",
+     "focus": [
+      45
+     ]
+    },
+    {
+     "at": "Rite of Confluence",
+     "label": "Confluence",
+     "section": 6,
+     "anchor": "rite-of-confluence",
+     "focus": [
+      36
+     ]
+    }
+   ],
+   "featureSpec": [
+    [
+     "Rite of the Great Totem",
+     "Great Totem@45"
+    ],
+    [
+     "Rite of Confluence",
+     "Confluence@36"
+    ]
+   ],
+   "featureTitle": "Rites"
   },
   {
    "id": "monstrumologist",
@@ -455,66 +569,110 @@
      "name": "img-the-engine-monster-pages.webp",
      "w": 891,
      "h": 934,
-     "hash": "ecea3f8a1f"
+     "hash": "ecea3f8a1f",
+     "cut": true
     },
     {
      "at": "The page",
      "name": "img-the-page.webp",
      "w": 1200,
      "h": 749,
-     "hash": "aee49dc9bc"
+     "hash": "aee49dc9bc",
+     "cut": true
     },
     {
      "at": "Study the Evidence · Class Feature 1",
      "name": "img-study-the-evidence-class-feature-1.webp",
      "w": 1200,
      "h": 805,
-     "hash": "59e60146ac"
+     "hash": "59e60146ac",
+     "cut": false
     },
     {
      "at": "Post-Mortem · Class Feature 3",
      "name": "img-post-mortem-class-feature-3.webp",
      "w": 1200,
      "h": 805,
-     "hash": "c6383e78d5"
+     "hash": "c6383e78d5",
+     "cut": false
     },
     {
      "at": "Professor",
      "name": "img-professor.webp",
      "w": 726,
      "h": 1108,
-     "hash": "a4e1d717bf"
+     "hash": "a4e1d717bf",
+     "cut": true
     },
     {
      "at": "Chimerist",
      "name": "img-chimerist.webp",
      "w": 783,
      "h": 1178,
-     "hash": "ec2106b0c3"
+     "hash": "ec2106b0c3",
+     "cut": true
     },
     {
      "at": "Grafter (experimental)",
      "name": "img-grafter-experimental.webp",
      "w": 782,
      "h": 1104,
-     "hash": "c925708364"
+     "hash": "c925708364",
+     "cut": true
     },
     {
      "at": "Burn the Page",
      "name": "img-burn-the-page.webp",
      "w": 1024,
      "h": 985,
-     "hash": "5336f58310"
+     "hash": "5336f58310",
+     "cut": true
     },
     {
      "at": "Grafted Hide · Class Feature 1",
      "name": "img-grafted-hide-class-feature-1.webp",
      "w": 1152,
      "h": 706,
-     "hash": "1d259efc31"
+     "hash": "1d259efc31",
+     "cut": true
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "features": [
+    {
+     "at": "Professor",
+     "label": "Professor",
+     "section": 4,
+     "anchor": "professor"
+    },
+    {
+     "at": "Chimerist",
+     "label": "Chimerist",
+     "section": 4,
+     "anchor": "chimerist"
+    },
+    {
+     "at": "Grafter (experimental)",
+     "label": "Grafter",
+     "section": 4,
+     "anchor": "grafter-experimental"
+    }
+   ],
+   "featureSpec": [
+    [
+     "Professor",
+     "Professor"
+    ],
+    [
+     "Chimerist",
+     "Chimerist"
+    ],
+    [
+     "Grafter (experimental)",
+     "Grafter"
+    ]
+   ],
+   "featureTitle": "Studies"
   },
   {
    "id": "soulbow",
@@ -629,101 +787,180 @@
      "name": "img-shared-engine.webp",
      "w": 1200,
      "h": 676,
-     "hash": "bca1e06592"
+     "hash": "bca1e06592",
+     "cut": true
     },
     {
      "at": "Sun path",
      "name": "img-sun-path.webp",
      "w": 1200,
      "h": 726,
-     "hash": "cca12db96b"
+     "hash": "cca12db96b",
+     "cut": true
     },
     {
      "at": "Solar Lance",
      "name": "img-solar-lance.webp",
      "w": 1200,
      "h": 624,
-     "hash": "16cc300988"
+     "hash": "16cc300988",
+     "cut": true
     },
     {
      "at": "Storm path",
      "name": "img-storm-path.webp",
      "w": 1200,
      "h": 657,
-     "hash": "b02fb45864"
+     "hash": "b02fb45864",
+     "cut": true
     },
     {
      "at": "Chain Shot",
      "name": "img-chain-shot.webp",
      "w": 1200,
      "h": 613,
-     "hash": "4770a22292"
+     "hash": "4770a22292",
+     "cut": true
     },
     {
      "at": "Frost path",
      "name": "img-frost-path.webp",
      "w": 1087,
      "h": 729,
-     "hash": "d62f096f78"
+     "hash": "d62f096f78",
+     "cut": true
     },
     {
      "at": "Glacier Prison",
      "name": "img-glacier-prison.webp",
      "w": 848,
      "h": 666,
-     "hash": "625908d487"
+     "hash": "625908d487",
+     "cut": true
     },
     {
      "at": "Iron path",
      "name": "img-iron-path.webp",
      "w": 1200,
      "h": 594,
-     "hash": "bbcadf6ae6"
+     "hash": "bbcadf6ae6",
+     "cut": true
     },
     {
      "at": "Bloom path",
      "name": "img-bloom-path.webp",
      "w": 1200,
      "h": 677,
-     "hash": "491f234a7f"
+     "hash": "491f234a7f",
+     "cut": true
     },
     {
      "at": "Spore Arrow",
      "name": "img-spore-arrow.webp",
      "w": 1200,
      "h": 631,
-     "hash": "58d7ba7868"
+     "hash": "58d7ba7868",
+     "cut": true
     },
     {
      "at": "Soulbow feat tree",
      "name": "img-soulbow-feat-tree.webp",
      "w": 942,
      "h": 1200,
-     "hash": "546be18375"
+     "hash": "546be18375",
+     "cut": false
     },
     {
      "at": "Soulbow items",
      "name": "img-soulbow-items.webp",
      "w": 1200,
      "h": 612,
-     "hash": "d8110213f5"
+     "hash": "d8110213f5",
+     "cut": true
     },
     {
      "at": "Soulbow archetype",
      "name": "img-soulbow-archetype.webp",
      "w": 706,
      "h": 753,
-     "hash": "944d16673b"
+     "hash": "944d16673b",
+     "cut": true
     },
     {
      "at": "Plummet Shot",
      "name": "img-plummet-shot.webp",
      "w": 1200,
      "h": 638,
-     "hash": "4f4965d655"
+     "hash": "4f4965d655",
+     "cut": true
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "featureTitle": "Paths",
+   "features": [
+    {
+     "at": "Sun path",
+     "label": "Sun",
+     "section": 7,
+     "focus": [
+      26
+     ]
+    },
+    {
+     "at": "Storm path",
+     "label": "Storm",
+     "section": 8,
+     "focus": [
+      38
+     ]
+    },
+    {
+     "at": "Frost path",
+     "label": "Frost",
+     "section": 9,
+     "focus": [
+      36
+     ]
+    },
+    {
+     "at": "Iron path",
+     "label": "Iron",
+     "section": 10,
+     "focus": [
+      42
+     ]
+    },
+    {
+     "at": "Bloom path",
+     "label": "Bloom",
+     "section": 11,
+     "focus": [
+      46
+     ]
+    }
+   ],
+   "featureSpec": [
+    [
+     "Sun path",
+     "Sun@26"
+    ],
+    [
+     "Storm path",
+     "Storm@38"
+    ],
+    [
+     "Frost path",
+     "Frost@36"
+    ],
+    [
+     "Iron path",
+     "Iron@42"
+    ],
+    [
+     "Bloom path",
+     "Bloom@46"
+    ]
+   ]
   },
   {
    "id": "transplants",
@@ -797,45 +1034,107 @@
      "name": "img-concept-and-design-pillars.webp",
      "w": 701,
      "h": 1179,
-     "hash": "f101ea1eff"
+     "hash": "f101ea1eff",
+     "cut": true
     },
     {
      "at": "Core rules",
      "name": "img-core-rules.webp",
      "w": 759,
      "h": 1200,
-     "hash": "437eb64d8a"
+     "hash": "437eb64d8a",
+     "cut": true
     },
     {
      "at": "Surgery and the trade",
      "name": "img-surgery-and-the-trade.webp",
      "w": 900,
      "h": 976,
-     "hash": "1f8f295f76"
+     "hash": "1f8f295f76",
+     "cut": true
     },
     {
      "at": "Living, Unhallowed, Fiendish and Hallowed hosts",
      "name": "img-living-unhallowed-fiendish-and-hallowed-hosts.webp",
      "w": 742,
      "h": 1200,
-     "hash": "14f995dcbc"
+     "hash": "14f995dcbc",
+     "cut": true
     },
     {
      "at": "Sample transplants",
      "name": "img-sample-transplants.webp",
      "w": 1200,
      "h": 834,
-     "hash": "52e9985dc9"
+     "hash": "52e9985dc9",
+     "cut": true
     },
     {
      "at": "Catalog of iconic transplants",
      "name": "img-catalog-of-iconic-transplants.webp",
      "w": 1200,
      "h": 694,
-     "hash": "37801841c8"
+     "hash": "37801841c8",
+     "cut": true
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "features": [
+    {
+     "at": "Core rules",
+     "label": "Core rules",
+     "section": 1
+    },
+    {
+     "at": "Surgery and the trade",
+     "label": "Surgery",
+     "section": 2
+    },
+    {
+     "at": "Living, Unhallowed, Fiendish and Hallowed hosts",
+     "label": "Hosts",
+     "section": 3
+    },
+    {
+     "at": "Sample transplants",
+     "label": "Samples",
+     "section": 4,
+     "focus": [
+      35
+     ]
+    },
+    {
+     "at": "Catalog of iconic transplants",
+     "label": "Catalog",
+     "section": 5,
+     "focus": [
+      50
+     ]
+    }
+   ],
+   "featureSpec": [
+    [
+     "Core rules",
+     "Core rules"
+    ],
+    [
+     "Surgery and the trade",
+     "Surgery"
+    ],
+    [
+     "Living, Unhallowed, Fiendish and Hallowed hosts",
+     "Hosts"
+    ],
+    [
+     "Sample transplants",
+     "Samples@35"
+    ],
+    [
+     "Catalog of iconic transplants",
+     "Catalog@50"
+    ]
+   ],
+   "featureTitle": "Inside"
   },
   {
    "id": "conduit-bestiary",
@@ -898,353 +1197,632 @@
      "name": "img-common-domains.webp",
      "w": 1200,
      "h": 620,
-     "hash": "9f809cae6c"
+     "hash": "9f809cae6c",
+     "cut": true
     },
     {
      "at": "Rare domains",
      "name": "img-rare-domains.webp",
      "w": 1200,
      "h": 621,
-     "hash": "d168332a3c"
+     "hash": "d168332a3c",
+     "cut": true
     },
     {
      "at": "Water Initiate",
      "name": "img-water-initiate.webp",
      "w": 623,
      "h": 1075,
-     "hash": "765d03a139"
+     "hash": "765d03a139",
+     "cut": true
     },
     {
      "at": "Water Adept",
      "name": "img-water-adept.webp",
      "w": 759,
      "h": 1125,
-     "hash": "4b817d966f"
+     "hash": "4b817d966f",
+     "cut": true
     },
     {
      "at": "Water Master",
      "name": "img-water-master.webp",
      "w": 848,
      "h": 1184,
-     "hash": "ee8a97e3f7"
+     "hash": "ee8a97e3f7",
+     "cut": true
     },
     {
      "at": "Fire Initiate",
      "name": "img-fire-initiate.webp",
      "w": 757,
      "h": 1129,
-     "hash": "c62332ae09"
+     "hash": "c62332ae09",
+     "cut": true
     },
     {
      "at": "Fire Adept",
      "name": "img-fire-adept.webp",
      "w": 779,
      "h": 1147,
-     "hash": "0a1059496b"
+     "hash": "0a1059496b",
+     "cut": true
     },
     {
      "at": "Fire Master",
      "name": "img-fire-master.webp",
      "w": 787,
      "h": 1200,
-     "hash": "35719c8ceb"
+     "hash": "35719c8ceb",
+     "cut": true
     },
     {
      "at": "Sand Initiate",
      "name": "img-sand-initiate.webp",
      "w": 746,
      "h": 1185,
-     "hash": "2fc54df8a6"
+     "hash": "2fc54df8a6",
+     "cut": true
     },
     {
      "at": "Sand Adept",
      "name": "img-sand-adept.webp",
      "w": 778,
      "h": 1125,
-     "hash": "b4e87409f9"
+     "hash": "b4e87409f9",
+     "cut": true
     },
     {
      "at": "Sand Master",
      "name": "img-sand-master.webp",
      "w": 781,
      "h": 1197,
-     "hash": "67663b4ca9"
+     "hash": "67663b4ca9",
+     "cut": true
     },
     {
      "at": "Ice Initiate",
      "name": "img-ice-initiate.webp",
      "w": 753,
      "h": 1177,
-     "hash": "286358e4c5"
+     "hash": "286358e4c5",
+     "cut": true
     },
     {
      "at": "Ice Adept",
      "name": "img-ice-adept.webp",
      "w": 734,
      "h": 1200,
-     "hash": "2aafabe524"
+     "hash": "2aafabe524",
+     "cut": true
     },
     {
      "at": "Ice Master",
      "name": "img-ice-master.webp",
      "w": 796,
      "h": 1188,
-     "hash": "53e1b1bd0e"
+     "hash": "53e1b1bd0e",
+     "cut": true
     },
     {
      "at": "Gravity Initiate",
      "name": "img-gravity-initiate.webp",
      "w": 600,
      "h": 1142,
-     "hash": "33aeff9e01"
+     "hash": "33aeff9e01",
+     "cut": true
     },
     {
      "at": "Gravity Adept",
      "name": "img-gravity-adept.webp",
      "w": 783,
      "h": 1162,
-     "hash": "90e034dcb0"
+     "hash": "90e034dcb0",
+     "cut": true
     },
     {
      "at": "Gravity Master",
      "name": "img-gravity-master.webp",
      "w": 746,
      "h": 1154,
-     "hash": "6d60b9bf30"
+     "hash": "6d60b9bf30",
+     "cut": true
     },
     {
      "at": "Wood Initiate",
      "name": "img-wood-initiate.webp",
      "w": 634,
      "h": 1164,
-     "hash": "f88b76fdac"
+     "hash": "f88b76fdac",
+     "cut": true
     },
     {
      "at": "Wood Adept",
      "name": "img-wood-adept.webp",
      "w": 765,
      "h": 1143,
-     "hash": "37e1f171cf"
+     "hash": "37e1f171cf",
+     "cut": true
     },
     {
      "at": "Wood Master",
      "name": "img-wood-master.webp",
      "w": 786,
      "h": 1200,
-     "hash": "bf9f948b53"
+     "hash": "bf9f948b53",
+     "cut": true
     },
     {
      "at": "Lightning Initiate",
      "name": "img-lightning-initiate.webp",
      "w": 660,
      "h": 1126,
-     "hash": "a5105ef861"
+     "hash": "a5105ef861",
+     "cut": true
     },
     {
      "at": "Lightning Adept",
      "name": "img-lightning-adept.webp",
      "w": 738,
      "h": 1154,
-     "hash": "2448015a6b"
+     "hash": "2448015a6b",
+     "cut": true
     },
     {
      "at": "Lightning Master",
      "name": "img-lightning-master.webp",
      "w": 779,
      "h": 1166,
-     "hash": "fe8a64559e"
+     "hash": "fe8a64559e",
+     "cut": true
     },
     {
      "at": "Time Initiate",
      "name": "img-time-initiate.webp",
      "w": 764,
      "h": 1179,
-     "hash": "ea58890a0a"
+     "hash": "ea58890a0a",
+     "cut": true
     },
     {
      "at": "Time Adept",
      "name": "img-time-adept.webp",
      "w": 764,
      "h": 1100,
-     "hash": "7d9e794a03"
+     "hash": "7d9e794a03",
+     "cut": true
     },
     {
      "at": "Time Master",
      "name": "img-time-master.webp",
      "w": 704,
      "h": 1180,
-     "hash": "0cfcb3d18f"
+     "hash": "0cfcb3d18f",
+     "cut": true
     },
     {
      "at": "Fate Initiate",
      "name": "img-fate-initiate.webp",
      "w": 779,
      "h": 1170,
-     "hash": "75423d8893"
+     "hash": "75423d8893",
+     "cut": true
     },
     {
      "at": "Fate Adept",
      "name": "img-fate-adept.webp",
      "w": 767,
      "h": 1131,
-     "hash": "e043a228d8"
+     "hash": "e043a228d8",
+     "cut": true
     },
     {
      "at": "Fate Master",
      "name": "img-fate-master.webp",
      "w": 836,
      "h": 1200,
-     "hash": "1544683736"
+     "hash": "1544683736",
+     "cut": true
     },
     {
      "at": "Mimic Initiate",
      "name": "img-mimic-initiate.webp",
      "w": 739,
      "h": 1113,
-     "hash": "36da1fa333"
+     "hash": "36da1fa333",
+     "cut": true
     },
     {
      "at": "Mimic Adept",
      "name": "img-mimic-adept.webp",
      "w": 751,
      "h": 1136,
-     "hash": "ad41b1ffbb"
+     "hash": "ad41b1ffbb",
+     "cut": true
     },
     {
      "at": "Mimic Master",
      "name": "img-mimic-master.webp",
      "w": 820,
      "h": 1200,
-     "hash": "17a981fe8c"
+     "hash": "17a981fe8c",
+     "cut": true
     },
     {
      "at": "Slime Initiate",
      "name": "img-slime-initiate.webp",
      "w": 658,
      "h": 1155,
-     "hash": "dd3ef6e10a"
+     "hash": "dd3ef6e10a",
+     "cut": true
     },
     {
      "at": "Slime Adept",
      "name": "img-slime-adept.webp",
      "w": 770,
      "h": 1150,
-     "hash": "20691e4c0b"
+     "hash": "20691e4c0b",
+     "cut": true
     },
     {
      "at": "Slime Master",
      "name": "img-slime-master.webp",
      "w": 774,
      "h": 1155,
-     "hash": "380644449f"
+     "hash": "380644449f",
+     "cut": true
     },
     {
      "at": "Strings Initiate",
      "name": "img-strings-initiate.webp",
      "w": 741,
      "h": 1175,
-     "hash": "54cbc1c140"
+     "hash": "54cbc1c140",
+     "cut": true
     },
     {
      "at": "Strings Adept",
      "name": "img-strings-adept.webp",
      "w": 775,
      "h": 1131,
-     "hash": "ed88fe16f9"
+     "hash": "ed88fe16f9",
+     "cut": true
     },
     {
      "at": "Strings Master",
      "name": "img-strings-master.webp",
      "w": 840,
      "h": 1200,
-     "hash": "1aaf48bb83"
+     "hash": "1aaf48bb83",
+     "cut": true
     },
     {
      "at": "Ghost Initiate",
      "name": "img-ghost-initiate.webp",
      "w": 719,
      "h": 1096,
-     "hash": "7bc78ba6ca"
+     "hash": "7bc78ba6ca",
+     "cut": true
     },
     {
      "at": "Ghost Adept",
      "name": "img-ghost-adept.webp",
      "w": 743,
      "h": 1138,
-     "hash": "44b1753031"
+     "hash": "44b1753031",
+     "cut": true
     },
     {
      "at": "Ghost Master",
      "name": "img-ghost-master.webp",
      "w": 768,
      "h": 1179,
-     "hash": "eaae3d3df8"
+     "hash": "eaae3d3df8",
+     "cut": true
     },
     {
      "at": "Virus Initiate",
      "name": "img-virus-initiate.webp",
      "w": 611,
      "h": 1140,
-     "hash": "b51fc550a6"
+     "hash": "b51fc550a6",
+     "cut": true
     },
     {
      "at": "Virus Adept",
      "name": "img-virus-adept.webp",
      "w": 794,
      "h": 1200,
-     "hash": "d4491c211f"
+     "hash": "d4491c211f",
+     "cut": true
     },
     {
      "at": "Virus Master",
      "name": "img-virus-master.webp",
      "w": 775,
      "h": 1172,
-     "hash": "6b181db96b"
+     "hash": "6b181db96b",
+     "cut": true
     },
     {
      "at": "Stars Initiate",
      "name": "img-stars-initiate.webp",
      "w": 626,
      "h": 1072,
-     "hash": "616741dd7c"
+     "hash": "616741dd7c",
+     "cut": true
     },
     {
      "at": "Stars Adept",
      "name": "img-stars-adept.webp",
      "w": 755,
      "h": 1137,
-     "hash": "574e3517d2"
+     "hash": "574e3517d2",
+     "cut": true
     },
     {
      "at": "Stars Master",
      "name": "img-stars-master.webp",
      "w": 816,
      "h": 1200,
-     "hash": "8151b68c16"
+     "hash": "8151b68c16",
+     "cut": true
     },
     {
      "at": "Seals Initiate",
      "name": "img-seals-initiate.webp",
      "w": 747,
      "h": 1066,
-     "hash": "bf9604e9d7"
+     "hash": "bf9604e9d7",
+     "cut": true
     },
     {
      "at": "Seals Adept",
      "name": "img-seals-adept.webp",
      "w": 725,
      "h": 1190,
-     "hash": "bc46ee2608"
+     "hash": "bc46ee2608",
+     "cut": true
     },
     {
      "at": "Seals Master",
      "name": "img-seals-master.webp",
      "w": 744,
      "h": 1189,
-     "hash": "cdb1fbd5f5"
+     "hash": "cdb1fbd5f5",
+     "cut": true
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "features": [
+    {
+     "at": "Water Master",
+     "label": "Water",
+     "section": 2,
+     "anchor": "water-master",
+     "focus": [
+      50,
+      32
+     ]
+    },
+    {
+     "at": "Fire Master",
+     "label": "Fire",
+     "section": 2,
+     "anchor": "fire-master",
+     "focus": [
+      50,
+      25
+     ]
+    },
+    {
+     "at": "Sand Master",
+     "label": "Sand",
+     "section": 2,
+     "anchor": "sand-master",
+     "focus": [
+      50,
+      32
+     ]
+    },
+    {
+     "at": "Ice Master",
+     "label": "Ice",
+     "section": 2,
+     "anchor": "ice-master",
+     "focus": [
+      50,
+      38
+     ]
+    },
+    {
+     "at": "Gravity Master",
+     "label": "Gravity",
+     "section": 2,
+     "anchor": "gravity-master",
+     "focus": [
+      50,
+      42
+     ]
+    },
+    {
+     "at": "Wood Master",
+     "label": "Wood",
+     "section": 2,
+     "anchor": "wood-master",
+     "focus": [
+      50,
+      38
+     ]
+    },
+    {
+     "at": "Lightning Master",
+     "label": "Lightning",
+     "section": 2,
+     "anchor": "lightning-master",
+     "focus": [
+      50,
+      40
+     ]
+    },
+    {
+     "at": "Time Master",
+     "label": "Time",
+     "section": 2,
+     "anchor": "time-master",
+     "focus": [
+      50,
+      36
+     ]
+    },
+    {
+     "at": "Fate Master",
+     "label": "Fate",
+     "section": 2,
+     "anchor": "fate-master",
+     "focus": [
+      50,
+      40
+     ]
+    },
+    {
+     "at": "Mimic Master",
+     "label": "Mimic",
+     "section": 3,
+     "anchor": "mimic-master",
+     "focus": [
+      50,
+      40
+     ]
+    },
+    {
+     "at": "Slime Master",
+     "label": "Slime",
+     "section": 3,
+     "anchor": "slime-master",
+     "focus": [
+      50,
+      34
+     ]
+    },
+    {
+     "at": "Strings Master",
+     "label": "Strings",
+     "section": 3,
+     "anchor": "strings-master",
+     "focus": [
+      50,
+      40
+     ]
+    },
+    {
+     "at": "Ghost Master",
+     "label": "Ghost",
+     "section": 3,
+     "anchor": "ghost-master",
+     "focus": [
+      50,
+      42
+     ]
+    },
+    {
+     "at": "Virus Master",
+     "label": "Virus",
+     "section": 3,
+     "anchor": "virus-master",
+     "focus": [
+      50,
+      32
+     ]
+    },
+    {
+     "at": "Stars Master",
+     "label": "Stars",
+     "section": 3,
+     "anchor": "stars-master",
+     "focus": [
+      50,
+      30
+     ]
+    },
+    {
+     "at": "Seals Master",
+     "label": "Seals",
+     "section": 3,
+     "anchor": "seals-master",
+     "focus": [
+      50,
+      42
+     ]
+    }
+   ],
+   "featureSpec": [
+    [
+     "Water Master",
+     "Water@50,32"
+    ],
+    [
+     "Fire Master",
+     "Fire@50,25"
+    ],
+    [
+     "Sand Master",
+     "Sand@50,32"
+    ],
+    [
+     "Ice Master",
+     "Ice@50,38"
+    ],
+    [
+     "Gravity Master",
+     "Gravity@50,42"
+    ],
+    [
+     "Wood Master",
+     "Wood@50,38"
+    ],
+    [
+     "Lightning Master",
+     "Lightning@50,40"
+    ],
+    [
+     "Time Master",
+     "Time@50,36"
+    ],
+    [
+     "Fate Master",
+     "Fate@50,40"
+    ],
+    [
+     "Mimic Master",
+     "Mimic@50,40"
+    ],
+    [
+     "Slime Master",
+     "Slime@50,34"
+    ],
+    [
+     "Strings Master",
+     "Strings@50,40"
+    ],
+    [
+     "Ghost Master",
+     "Ghost@50,42"
+    ],
+    [
+     "Virus Master",
+     "Virus@50,32"
+    ],
+    [
+     "Stars Master",
+     "Stars@50,30"
+    ],
+    [
+     "Seals Master",
+     "Seals@50,42"
+    ]
+   ],
+   "featureTitle": "Masters of the domains"
   },
   {
    "id": "conduit",
@@ -1571,339 +2149,584 @@
      "name": "img-water-domain.webp",
      "w": 1200,
      "h": 698,
-     "hash": "88e930f2e3"
+     "hash": "88e930f2e3",
+     "cut": true
     },
     {
      "at": "Pools (1st, signature feature)",
      "name": "img-pools-1st-signature-feature.webp",
      "w": 1200,
      "h": 593,
-     "hash": "31b1bff2eb"
+     "hash": "31b1bff2eb",
+     "cut": true
     },
     {
      "at": "Water domain tree",
      "name": "img-water-domain-tree.webp",
      "w": 932,
      "h": 1200,
-     "hash": "e1f222e9c6"
+     "hash": "e1f222e9c6",
+     "cut": false
     },
     {
      "at": "Fire domain",
      "name": "img-fire-domain.webp",
      "w": 961,
      "h": 702,
-     "hash": "abc681dfc1"
+     "hash": "abc681dfc1",
+     "cut": true
     },
     {
      "at": "Heat (1st, signature feature)",
      "name": "img-heat-1st-signature-feature.webp",
      "w": 1200,
      "h": 665,
-     "hash": "cbb250b13d"
+     "hash": "cbb250b13d",
+     "cut": true
     },
     {
      "at": "Fire domain tree",
      "name": "img-fire-domain-tree.webp",
      "w": 1033,
      "h": 1200,
-     "hash": "5e8d4dba85"
+     "hash": "5e8d4dba85",
+     "cut": false
     },
     {
      "at": "Sand domain",
      "name": "img-sand-domain.webp",
      "w": 634,
      "h": 720,
-     "hash": "100d6bb811"
+     "hash": "100d6bb811",
+     "cut": true
     },
     {
      "at": "Sand (1st, signature feature)",
      "name": "img-sand-1st-signature-feature.webp",
      "w": 1200,
      "h": 588,
-     "hash": "c99e48a76c"
+     "hash": "c99e48a76c",
+     "cut": true
     },
     {
      "at": "Sand domain tree",
      "name": "img-sand-domain-tree.webp",
      "w": 1017,
      "h": 1200,
-     "hash": "f6f0b20dc8"
+     "hash": "f6f0b20dc8",
+     "cut": false
     },
     {
      "at": "Ice domain",
      "name": "img-ice-domain.webp",
      "w": 1200,
      "h": 697,
-     "hash": "a9faa21ade"
+     "hash": "a9faa21ade",
+     "cut": true
     },
     {
      "at": "Formations (1st, signature feature)",
      "name": "img-formations-1st-signature-feature.webp",
      "w": 1192,
      "h": 695,
-     "hash": "6300437b59"
+     "hash": "6300437b59",
+     "cut": true
     },
     {
      "at": "Ice domain tree",
      "name": "img-ice-domain-tree.webp",
      "w": 967,
      "h": 1200,
-     "hash": "51c6292fb5"
+     "hash": "51c6292fb5",
+     "cut": false
     },
     {
      "at": "Gravity domain",
      "name": "img-gravity-domain.webp",
      "w": 931,
      "h": 705,
-     "hash": "bf44c982c6"
+     "hash": "bf44c982c6",
+     "cut": true
     },
     {
      "at": "Gravity (1st, signature feature)",
      "name": "img-gravity-1st-signature-feature.webp",
      "w": 1200,
      "h": 661,
-     "hash": "cc642f88f3"
+     "hash": "cc642f88f3",
+     "cut": true
     },
     {
      "at": "Gravity domain tree",
      "name": "img-gravity-domain-tree.webp",
      "w": 1018,
      "h": 1200,
-     "hash": "c6239638ee"
+     "hash": "c6239638ee",
+     "cut": false
     },
     {
      "at": "Wood domain",
      "name": "img-wood-domain.webp",
      "w": 641,
      "h": 710,
-     "hash": "9c0247ecc6"
+     "hash": "9c0247ecc6",
+     "cut": true
     },
     {
      "at": "Grove (1st, signature feature)",
      "name": "img-grove-1st-signature-feature.webp",
      "w": 1200,
      "h": 627,
-     "hash": "31d60baba3"
+     "hash": "31d60baba3",
+     "cut": true
     },
     {
      "at": "Wood domain tree",
      "name": "img-wood-domain-tree.webp",
      "w": 992,
      "h": 1200,
-     "hash": "7c32c0cef4"
+     "hash": "7c32c0cef4",
+     "cut": false
     },
     {
      "at": "Lightning domain",
      "name": "img-lightning-domain.webp",
      "w": 1200,
      "h": 629,
-     "hash": "08db2e6d15"
+     "hash": "08db2e6d15",
+     "cut": true
     },
     {
      "at": "Charge (1st, signature feature)",
      "name": "img-charge-1st-signature-feature.webp",
      "w": 1200,
      "h": 621,
-     "hash": "31fcf9643f"
+     "hash": "31fcf9643f",
+     "cut": true
     },
     {
      "at": "Lightning domain tree",
      "name": "img-lightning-domain-tree.webp",
      "w": 1004,
      "h": 1200,
-     "hash": "a205d72b02"
+     "hash": "a205d72b02",
+     "cut": false
     },
     {
      "at": "Time domain",
      "name": "img-time-domain.webp",
      "w": 522,
      "h": 674,
-     "hash": "52ea8a380d"
+     "hash": "52ea8a380d",
+     "cut": true
     },
     {
      "at": "Delay (1st, signature feature)",
      "name": "img-delay-1st-signature-feature.webp",
      "w": 1200,
      "h": 673,
-     "hash": "156911f781"
+     "hash": "156911f781",
+     "cut": true
     },
     {
      "at": "Time domain tree",
      "name": "img-time-domain-tree.webp",
      "w": 1018,
      "h": 1200,
-     "hash": "e5feb4fe30"
+     "hash": "e5feb4fe30",
+     "cut": false
     },
     {
      "at": "Fate domain",
      "name": "img-fate-domain.webp",
      "w": 815,
      "h": 745,
-     "hash": "3aec9d5a5d"
+     "hash": "3aec9d5a5d",
+     "cut": true
     },
     {
      "at": "Omens (1st, signature feature)",
      "name": "img-omens-1st-signature-feature.webp",
      "w": 1200,
      "h": 654,
-     "hash": "28e307dd12"
+     "hash": "28e307dd12",
+     "cut": true
     },
     {
      "at": "Fate domain tree",
      "name": "img-fate-domain-tree.webp",
      "w": 978,
      "h": 1200,
-     "hash": "441edf022f"
+     "hash": "441edf022f",
+     "cut": false
     },
     {
      "at": "Mimic domain",
      "name": "img-mimic-domain.webp",
      "w": 721,
      "h": 730,
-     "hash": "c445b8cdd0"
+     "hash": "c445b8cdd0",
+     "cut": true
     },
     {
      "at": "Echoes (1st, signature feature)",
      "name": "img-echoes-1st-signature-feature.webp",
      "w": 1200,
      "h": 449,
-     "hash": "adb693f83d"
+     "hash": "adb693f83d",
+     "cut": true
     },
     {
      "at": "Mimic domain tree",
      "name": "img-mimic-domain-tree.webp",
      "w": 966,
      "h": 1200,
-     "hash": "eb67fea813"
+     "hash": "eb67fea813",
+     "cut": false
     },
     {
      "at": "Slime domain",
      "name": "img-slime-domain.webp",
      "w": 1006,
      "h": 689,
-     "hash": "241e0ba7b1"
+     "hash": "241e0ba7b1",
+     "cut": true
     },
     {
      "at": "Blobs (1st, signature feature)",
      "name": "img-blobs-1st-signature-feature.webp",
      "w": 1200,
      "h": 597,
-     "hash": "43905e126b"
+     "hash": "43905e126b",
+     "cut": true
     },
     {
      "at": "Slime domain tree",
      "name": "img-slime-domain-tree.webp",
      "w": 1006,
      "h": 1200,
-     "hash": "673fc20e6a"
+     "hash": "673fc20e6a",
+     "cut": false
     },
     {
      "at": "Strings domain",
      "name": "img-strings-domain.webp",
      "w": 575,
      "h": 689,
-     "hash": "90bfb6aa65"
+     "hash": "90bfb6aa65",
+     "cut": true
     },
     {
      "at": "Strings (1st, signature feature)",
      "name": "img-strings-1st-signature-feature.webp",
      "w": 423,
      "h": 726,
-     "hash": "5fce1d8de4"
+     "hash": "5fce1d8de4",
+     "cut": true
     },
     {
      "at": "Strings domain tree",
      "name": "img-strings-domain-tree.webp",
      "w": 979,
      "h": 1200,
-     "hash": "e23ea39682"
+     "hash": "e23ea39682",
+     "cut": false
     },
     {
      "at": "Ghost domain",
      "name": "img-ghost-domain.webp",
      "w": 889,
      "h": 754,
-     "hash": "7bd0beb876"
+     "hash": "7bd0beb876",
+     "cut": true
     },
     {
      "at": "Shade (1st, signature feature)",
      "name": "img-shade-1st-signature-feature.webp",
      "w": 997,
      "h": 686,
-     "hash": "2bcfa14021"
+     "hash": "2bcfa14021",
+     "cut": true
     },
     {
      "at": "Ghost domain tree",
      "name": "img-ghost-domain-tree.webp",
      "w": 1019,
      "h": 1200,
-     "hash": "53e8ec3ca4"
+     "hash": "53e8ec3ca4",
+     "cut": false
     },
     {
      "at": "Virus domain",
      "name": "img-virus-domain.webp",
      "w": 947,
      "h": 745,
-     "hash": "03f071500b"
+     "hash": "03f071500b",
+     "cut": true
     },
     {
      "at": "Contagion (1st, signature feature)",
      "name": "img-contagion-1st-signature-feature.webp",
      "w": 1200,
      "h": 600,
-     "hash": "ab82401ea0"
+     "hash": "ab82401ea0",
+     "cut": true
     },
     {
      "at": "Virus domain tree",
      "name": "img-virus-domain-tree.webp",
      "w": 1005,
      "h": 1200,
-     "hash": "1e9567818c"
+     "hash": "1e9567818c",
+     "cut": false
     },
     {
      "at": "Stars domain",
      "name": "img-stars-domain.webp",
      "w": 616,
      "h": 693,
-     "hash": "4800a17326"
+     "hash": "4800a17326",
+     "cut": true
     },
     {
      "at": "Stars (1st, signature feature)",
      "name": "img-stars-1st-signature-feature.webp",
      "w": 1200,
      "h": 606,
-     "hash": "67e5dd6732"
+     "hash": "67e5dd6732",
+     "cut": true
     },
     {
      "at": "Stars domain tree",
      "name": "img-stars-domain-tree.webp",
      "w": 1061,
      "h": 1200,
-     "hash": "d4e2ed3246"
+     "hash": "d4e2ed3246",
+     "cut": false
     },
     {
      "at": "Seals domain",
      "name": "img-seals-domain.webp",
      "w": 994,
      "h": 726,
-     "hash": "6653b5f887"
+     "hash": "6653b5f887",
+     "cut": true
     },
     {
      "at": "Seals (1st, signature feature)",
      "name": "img-seals-1st-signature-feature.webp",
      "w": 750,
      "h": 693,
-     "hash": "5b89117ed8"
+     "hash": "5b89117ed8",
+     "cut": true
     },
     {
      "at": "Seals domain tree",
      "name": "img-seals-domain-tree.webp",
      "w": 1019,
      "h": 1200,
-     "hash": "c928738dcd"
+     "hash": "c928738dcd",
+     "cut": false
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "featureTitle": "Domains",
+   "features": [
+    {
+     "at": "Water domain",
+     "label": "Water",
+     "section": 3,
+     "focus": [
+      29
+     ]
+    },
+    {
+     "at": "Fire domain",
+     "label": "Fire",
+     "section": 6,
+     "focus": [
+      50
+     ]
+    },
+    {
+     "at": "Sand domain",
+     "label": "Sand",
+     "section": 9,
+     "focus": [
+      30
+     ]
+    },
+    {
+     "at": "Ice domain",
+     "label": "Ice",
+     "section": 12,
+     "focus": [
+      25
+     ]
+    },
+    {
+     "at": "Gravity domain",
+     "label": "Gravity",
+     "section": 15,
+     "focus": [
+      49
+     ]
+    },
+    {
+     "at": "Wood domain",
+     "label": "Wood",
+     "section": 18,
+     "focus": [
+      52
+     ]
+    },
+    {
+     "at": "Lightning domain",
+     "label": "Lightning",
+     "section": 21,
+     "focus": [
+      74
+     ]
+    },
+    {
+     "at": "Time domain",
+     "label": "Time",
+     "section": 24,
+     "focus": [
+      57
+     ]
+    },
+    {
+     "at": "Fate domain",
+     "label": "Fate",
+     "section": 27,
+     "focus": [
+      46
+     ]
+    },
+    {
+     "at": "Mimic domain",
+     "label": "Mimic",
+     "section": 30,
+     "focus": [
+      38
+     ]
+    },
+    {
+     "at": "Slime domain",
+     "label": "Slime",
+     "section": 33,
+     "focus": [
+      50
+     ]
+    },
+    {
+     "at": "Strings domain",
+     "label": "Strings",
+     "section": 36,
+     "focus": [
+      56
+     ]
+    },
+    {
+     "at": "Ghost domain",
+     "label": "Ghost",
+     "section": 39,
+     "focus": [
+      49
+     ]
+    },
+    {
+     "at": "Virus domain",
+     "label": "Virus",
+     "section": 42,
+     "focus": [
+      54
+     ]
+    },
+    {
+     "at": "Stars domain",
+     "label": "Stars",
+     "section": 45,
+     "focus": [
+      50
+     ]
+    },
+    {
+     "at": "Seals domain",
+     "label": "Seals",
+     "section": 48,
+     "focus": [
+      56
+     ]
+    }
+   ],
+   "featureSpec": [
+    [
+     "Water domain",
+     "Water@29"
+    ],
+    [
+     "Fire domain",
+     "Fire@50"
+    ],
+    [
+     "Sand domain",
+     "Sand@30"
+    ],
+    [
+     "Ice domain",
+     "Ice@25"
+    ],
+    [
+     "Gravity domain",
+     "Gravity@49"
+    ],
+    [
+     "Wood domain",
+     "Wood@52"
+    ],
+    [
+     "Lightning domain",
+     "Lightning@74"
+    ],
+    [
+     "Time domain",
+     "Time@57"
+    ],
+    [
+     "Fate domain",
+     "Fate@46"
+    ],
+    [
+     "Mimic domain",
+     "Mimic@38"
+    ],
+    [
+     "Slime domain",
+     "Slime@50"
+    ],
+    [
+     "Strings domain",
+     "Strings@56"
+    ],
+    [
+     "Ghost domain",
+     "Ghost@49"
+    ],
+    [
+     "Virus domain",
+     "Virus@54"
+    ],
+    [
+     "Stars domain",
+     "Stars@50"
+    ],
+    [
+     "Seals domain",
+     "Seals@56"
+    ]
+   ]
   },
   {
    "id": "cultivator",
@@ -2018,94 +2841,220 @@
      "name": "img-path-sword.webp",
      "w": 1200,
      "h": 721,
-     "hash": "7b60479f39"
+     "hash": "7b60479f39",
+     "cut": true
     },
     {
      "at": "Path: Poison",
      "name": "img-path-poison.webp",
      "w": 934,
      "h": 722,
-     "hash": "5b4bdc3b8c"
+     "hash": "5b4bdc3b8c",
+     "cut": true
     },
     {
      "at": "Path: Paper",
      "name": "img-path-paper.webp",
      "w": 1038,
      "h": 754,
-     "hash": "a1ef76ec62"
+     "hash": "a1ef76ec62",
+     "cut": true
     },
     {
      "at": "Path: Ink",
      "name": "img-path-ink.webp",
      "w": 1200,
      "h": 707,
-     "hash": "5dac5deab9"
+     "hash": "5dac5deab9",
+     "cut": true
     },
     {
      "at": "Path: Shadow",
      "name": "img-path-shadow.webp",
      "w": 1200,
      "h": 652,
-     "hash": "ef2ae5aaf3"
+     "hash": "ef2ae5aaf3",
+     "cut": true
     },
     {
      "at": "Path: Meridian",
      "name": "img-path-meridian.webp",
      "w": 1011,
      "h": 749,
-     "hash": "aa32da40c5"
+     "hash": "aa32da40c5",
+     "cut": true
     },
     {
      "at": "Path: Golden Bell",
      "name": "img-path-golden-bell.webp",
      "w": 831,
      "h": 752,
-     "hash": "48b277e7b6"
+     "hash": "48b277e7b6",
+     "cut": true
     },
     {
      "at": "Path: Drunken Fist",
      "name": "img-path-drunken-fist.webp",
      "w": 907,
      "h": 747,
-     "hash": "bff0497751"
+     "hash": "bff0497751",
+     "cut": true
     },
     {
      "at": "Path: Tribulation",
      "name": "img-path-tribulation.webp",
      "w": 977,
      "h": 758,
-     "hash": "26d832be5c"
+     "hash": "26d832be5c",
+     "cut": true
     },
     {
      "at": "Techniques and realms",
      "name": "img-techniques-and-realms.webp",
      "w": 1200,
      "h": 670,
-     "hash": "a8a5ec634c"
+     "hash": "a8a5ec634c",
+     "cut": false
     },
     {
      "at": "The venom codex",
      "name": "img-the-venom-codex.webp",
      "w": 1200,
      "h": 654,
-     "hash": "63f15840a6"
+     "hash": "63f15840a6",
+     "cut": true
     },
     {
      "at": "Heaven's Notice, the Tribulation and Tempered",
      "name": "img-heavens-notice-the-tribulation-and-tempered.webp",
      "w": 1200,
      "h": 647,
-     "hash": "889011c963"
+     "hash": "889011c963",
+     "cut": true
     },
     {
      "at": "Poison Arts",
      "name": "img-poison-arts.webp",
      "w": 1200,
      "h": 624,
-     "hash": "f9fa352d9c"
+     "hash": "f9fa352d9c",
+     "cut": true
     }
    ],
-   "status": "playtest"
+   "status": "playtest",
+   "featureTitle": "Paths",
+   "features": [
+    {
+     "at": "Path: Sword",
+     "label": "Sword",
+     "section": 5,
+     "focus": [
+      48
+     ]
+    },
+    {
+     "at": "Path: Poison",
+     "label": "Poison",
+     "section": 6,
+     "focus": [
+      42
+     ]
+    },
+    {
+     "at": "Path: Paper",
+     "label": "Paper",
+     "section": 7,
+     "focus": [
+      50
+     ]
+    },
+    {
+     "at": "Path: Ink",
+     "label": "Ink",
+     "section": 8,
+     "focus": [
+      55
+     ]
+    },
+    {
+     "at": "Path: Shadow",
+     "label": "Shadow",
+     "section": 9,
+     "focus": [
+      44
+     ]
+    },
+    {
+     "at": "Path: Meridian",
+     "label": "Meridian",
+     "section": 10,
+     "focus": [
+      33
+     ]
+    },
+    {
+     "at": "Path: Golden Bell",
+     "label": "Golden Bell",
+     "section": 11,
+     "focus": [
+      50
+     ]
+    },
+    {
+     "at": "Path: Drunken Fist",
+     "label": "Drunken Fist",
+     "section": 12,
+     "focus": [
+      48
+     ]
+    },
+    {
+     "at": "Path: Tribulation",
+     "label": "Tribulation",
+     "section": 13,
+     "focus": [
+      50
+     ]
+    }
+   ],
+   "featureSpec": [
+    [
+     "Path: Sword",
+     "Sword@48"
+    ],
+    [
+     "Path: Poison",
+     "Poison@42"
+    ],
+    [
+     "Path: Paper",
+     "Paper@50"
+    ],
+    [
+     "Path: Ink",
+     "Ink@55"
+    ],
+    [
+     "Path: Shadow",
+     "Shadow@44"
+    ],
+    [
+     "Path: Meridian",
+     "Meridian@33"
+    ],
+    [
+     "Path: Golden Bell",
+     "Golden Bell@50"
+    ],
+    [
+     "Path: Drunken Fist",
+     "Drunken Fist@48"
+    ],
+    [
+     "Path: Tribulation",
+     "Tribulation@50"
+    ]
+   ]
   }
  ],
  "index": "20dfa26a26"

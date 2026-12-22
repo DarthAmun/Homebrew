@@ -70,17 +70,53 @@ const RULE = `<svg class="rule" viewBox="0 0 400 30" aria-hidden="true"><path cl
 /* ---------- landing ---------- */
 const KINDS = [['Classes', ['Class', 'Subclass', 'Archetype']], ['Items and rules', ['Items', 'Rules', 'Spells', 'Ancestry']], ['For the game master', ['Bestiary', 'Adventure', 'Setting']]];
 const wide = matchMedia('(min-width: 60rem)');
-wide.addEventListener('change', () => { if (document.body.className === 'home-page') landing(); });
+wide.addEventListener('change', () => { if (document.body.className !== 'read') route(); });
 
-function comb(list) {
-  const per = wide.matches ? Math.max(3, Math.min(5, Math.ceil((list.length + 1) / 2))) : 3;
+function honeycomb(cells, max = 5) {
+  const per = wide.matches ? Math.max(3, Math.min(max, Math.ceil((cells.length + 1) / 2))) : 3;
   const rows = [];
-  for (let i = 0; i < list.length;) { const n = rows.length % 2 ? per - 1 : per; rows.push(list.slice(i, i + n)); i += n; }
+  for (let i = 0; i < cells.length;) { const n = rows.length % 2 ? per - 1 : per; rows.push(cells.slice(i, i + n)); i += n; }
   const odd = rows[0].length % 2;
   // every second row sits half a cell to the side; a short last row may need a nudge to land on the lattice
-  return `<div class="comb"${odd ? '' : ' style="--at:calc(50% + var(--c) / 2)"'}>${rows.map((r, i) => `<div class="row${(r.length + i) % 2 === odd ? '' : ' half'}">${r.map(h => `
-    <a class="cell${h.title.includes(' ') && !wide.matches ? ' two' : ''}" href="#/${h.id}" style="--g:${h.ground};--a:${h.accent};--len:${Math.max(...h.title.split(' ').map(w => w.length))}"><span>${h.emblem.replace('<svg', '<svg class="emblem"')}<b>${esc(h.title)}</b>${status(h)}</span></a>`).join('')}</div>`).join('')}</div>`;
+  return `<div class="comb"${odd ? '' : ' style="--at:calc(50% + var(--c) / 2)"'}>${rows.map((r, i) => `<div class="row${(r.length + i) % 2 === odd ? '' : ' half'}">${r.join('')}</div>`).join('')}</div>`;
 }
+const longest = t => Math.max(...t.split(' ').map(w => w.length));
+const comb = list => honeycomb(list.map(h => `<a class="cell${h.title.includes(' ') && !wide.matches ? ' two' : ''}" href="#/${h.id}" style="--g:${h.ground};--a:${h.accent};--len:${longest(h.title)}"><span>${h.emblem.replace('<svg', '<svg class="emblem"')}<b>${esc(h.title)}</b>${status(h)}</span></a>`));
+
+/* ---------- featured parts: domains, paths, rites ... with their own art ---------- */
+// where to crop so that the focus point (percent of the picture) lands in the middle of the gem
+function crop(x, f) {
+  const [fx = 50, fy = x.h > x.w ? 14 : 35] = f.focus || [], r = 0.97 * x.w / x.h, clamp = v => Math.round(Math.min(1, Math.max(0, v)) * 100);
+  return r > 1 ? `${clamp((fx / 100 * r - 0.5) / (r - 1))}% 50%` : `50% ${clamp((fy / 100 / r - 0.42) / (1 / r - 1))}%`;
+}
+function facets(h) {
+  if (!h.features?.length) return '';
+  return `<section class="facets"><h2>${esc(h.featureTitle || 'Inside')}</h2>${RULE}${honeycomb(h.features.map(f => {
+    const x = (h.images || []).find(x => x.at === f.at);
+    return `<a class="cell pic${x?.cut === false ? ' full' : ''}" href="#/${h.id}/read/${h.sections[f.section][0]}${f.anchor ? '/' + f.anchor : ''}" style="--g:var(--ground);--a:var(--accent);--len:${longest(f.label)}"><span>${x ? `<img src="${imgUrl(h, x)}" alt="" loading="lazy" style="object-position:${crop(x, f)}">` : ''}<b>${esc(f.label)}</b></span></a>`;
+  }), 6)}</section>`;
+}
+// chapters that belong together ("Water domain", "Water spell list", ...) share one entry
+function chapters(h) {
+  const names = (h.features || []).map(f => f.label), out = [], sets = new Map();
+  h.sections.forEach((s, i) => {
+    const bare = s[1].replace(/^Appendix: /, '');
+    const n = names.find(n => bare.startsWith(n + ' '));
+    const item = { slug: s[0], title: s[1], i };
+    if (!n) return out.push(item);
+    item.part = bare.slice(n.length + 1).replace(/^./, c => c.toUpperCase());
+    if (sets.has(n)) return sets.get(n).items.push(item);
+    const set = { name: n, items: [item] }; sets.set(n, set); out.push(set);
+  });
+  return out.map(x => x.items?.length === 1 ? x.items[0] : x);
+}
+const FILE = { // small line drawings for the download plates
+  pdf: '<path d="M110 50H240L300 110V350H110ZM240 50V110H300M150 170H260M150 215H260M150 260H220"/>',
+  pathbuilder: '<path d="M200 50 330 125V275L200 350 70 275V125ZM200 50V350M70 125 330 275M330 125 70 275"/><circle class="s" cx="200" cy="200" r="22"/>',
+  startome: '<path d="M200 330Q140 295 60 305V105Q140 95 200 130Q260 95 340 105V305Q260 295 200 330V130"/><path class="s" d="M200 160 212 200 252 212 212 224 200 264 188 224 148 212 188 200Z"/>',
+  other: '<path d="M200 60V250M130 190 200 260 270 190M90 330H310"/>',
+};
+const HOW = { pdf: 'To read or print', pathbuilder: 'Import as a custom pack', startome: 'Import as homebrew', other: 'Download' };
 
 function landing() {
   document.title = "DarthAmun's Homebrew";
@@ -138,9 +174,8 @@ function showcase(h) {
   const g = groups();
   const list = catalog.homebrews.filter(x => !g || filter === 'All' || x[g.key] === filter || x === h);
   const facts = Object.entries(h.facts || {});
-  const rules = h.sections.filter(s => !s[1].startsWith('Appendix'));
-  const apx = h.sections.filter(s => s[1].startsWith('Appendix'));
-  const link = s => `<li><a href="#/${h.id}/read/${s[0]}">${esc(s[1].replace(/^Appendix: /, ''))}</a></li>`;
+  const link = s => `<li><a href="#/${h.id}/read/${s.slug}">${esc(s.title)}</a></li>`;
+  const entry = v => `<li><strong>Version ${esc(v.version)}</strong><small>${day(v.date)}</small><p>${esc(v.text)}</p></li>`;
   const now = h.history[0];
   main.innerHTML = `
   <section class="stage${h.artKind === 'scene' ? ' scene' : ''}" aria-label="${esc(h.title)}">
@@ -162,26 +197,26 @@ function showcase(h) {
         <span class="tile">${x.emblem}</span><span class="name">${esc(x.title)}</span></a></li>`).join('')}</ul>
     </nav>
   </section>
+  ${facets(h)}
   <div class="more">
     <section class="news">
-      <h2>Version ${esc(h.version)}</h2>
+      <h2>Versions</h2>
       <p class="when">${esc(h.system)} ${esc(h.type.toLowerCase())}, updated ${day(h.updated)}</p>
-      <p>${esc(now.text)}</p>
-      <p>${status(h)} ${(STATUS[h.status] || STATUS.playtest)[1]}</p>
-      ${h.history.length > 1 ? `<details><summary>Earlier versions</summary>${h.history.slice(1).map(v => `<h3>Version ${esc(v.version)}, ${day(v.date)}</h3><p>${esc(v.text)}</p>`).join('')}</details>` : ''}
+      <ol class="time">${[now].map(entry).join('')}</ol>
+      ${h.history.length > 1 ? `<details><summary>Earlier versions</summary><ol class="time">${h.history.slice(1).map(entry).join('')}</ol></details>` : ''}
+      <p class="state">${status(h)} ${(STATUS[h.status] || STATUS.playtest)[1]}</p>
     </section>
     <section class="files" id="downloads">
       <h2>Downloads</h2>
-      ${h.files.length ? `<ul>${h.files.map(f => `<li>
-          <a href="${fileUrl(h, f)}" download="${esc(f.name)}"><strong>${esc(f.label)}</strong>
-          <span>Version ${esc(f.version)}, ${size(f.size)}${f.version !== h.version ? '. Older than the text on this page' : ''}</span></a></li>`).join('')}</ul>
+      ${h.files.length ? `<ul>${h.files.map(f => `<li><a class="file" href="${fileUrl(h, f)}" download="${esc(f.name)}"><svg viewBox="0 0 400 400" aria-hidden="true">${FILE[f.kind] || FILE.other}</svg>
+          <span><strong>${esc(f.label)}</strong><small>${HOW[f.kind] || HOW.other}. ${size(f.size)}${f.version !== h.version ? `, still version ${esc(f.version)}` : ''}</small></span></a></li>`).join('')}</ul>
         <button class="btn quiet" id="keep" hidden>Keep these files offline</button>`
       : `<p>No files for this one yet. You can read all of it here, and the text already works offline.</p>`}
     </section>
     <section class="chapters">
       <h2>Chapters</h2>
-      <ul>${rules.map(link).join('')}</ul>
-      ${apx.length ? `<h3>Full stat blocks</h3><ul>${apx.map(link).join('')}</ul>` : ''}
+      <ul>${chapters(h).filter(x => !x.items).map(link).join('')}</ul>
+      ${chapters(h).some(x => x.items) ? `<div class="sets">${chapters(h).filter(x => x.items).map(x => `<div><h3>${esc(x.name)}</h3><p>${x.items.map(p => `<a href="#/${h.id}/read/${p.slug}">${esc(p.part)}</a>`).join('')}</p></div>`).join('')}</div>` : ''}
     </section>
     ${footer(h)}
   </div>`;
@@ -259,11 +294,16 @@ function render(md, h) {
   return out.join('').replace(/<h3>(.*?)<\/h3>/g, (m, t) => {
     const plain = new DOMParser().parseFromString(t, 'text/html').body.textContent;
     const x = (h.images || []).find(x => x.at === plain);
-    return x ? m + plate(h, x) : m;
+    const head = `<h3 id="s-${key(plain)}"><span>${t}</span></h3>`;
+    return x ? head + plate(h, x) : head;
   });
 }
 
-const plate = (h, x) => `<img class="plate" src="${imgUrl(h, x)}" width="${x.w}" height="${x.h}" alt="">`;
+// cutouts stand free; full pictures and diagrams get a frame and open in full size
+const plate = (h, x) => {
+  const img = `<img class="plate" src="${imgUrl(h, x)}" width="${x.w}" height="${x.h}" alt="" loading="lazy">`;
+  return x.cut === false ? `<a class="frame" href="${imgUrl(h, x)}" target="_blank" rel="noopener" aria-label="Open the picture in full size">${img}</a>` : img;
+};
 
 async function getDoc(h) {
   if (!docs.has(h.id)) {
@@ -284,23 +324,26 @@ async function reader(h, slug, find) {
   let parts;
   try { parts = await getDoc(h); }
   catch {
-    main.innerHTML = `<div class="sheet"><h1>This chapter isn't saved on your device yet</h1><p>Connect once and open the site. After that, every chapter works offline.</p><p><a href="#/${h.id}">Back to ${esc(h.title)}</a></p></div>`;
+    main.innerHTML = `<div class="sheet"><header class="opening"><h1>Not on this device yet</h1>${RULE}</header><p>This chapter hasn't been saved for offline reading.</p><p>Connect once and open the site. After that, every chapter works offline.</p><p><a href="#/${h.id}">Back to ${esc(h.title)}</a></p></div>`;
     document.body.className = 'read'; return;
   }
   document.body.className = 'read';
   const step = (s, dir) => s ? `<a class="${dir}" href="#/${h.id}/read/${s[0]}"><span>${dir === 'prev' ? 'Previous' : 'Next'}</span>${esc(s[1])}</a>` : '<span></span>';
-  const toc = h.sections.map((s, k) => `<li><a href="#/${h.id}/read/${s[0]}" ${k === i ? 'aria-current="page"' : ''}>${esc(s[1])}</a></li>`).join('');
+  const item = (s, t) => `<li><a href="#/${h.id}/read/${s.slug}" ${s.i === i ? 'aria-current="page"' : ''}>${esc(t)}</a></li>`;
+  const toc = chapters(h).map(x => x.items ? `<li class="set"><details ${x.items.some(p => p.i === i) ? 'open' : ''}><summary>${esc(x.name)}</summary><ol>${x.items.map(p => item(p, p.part)).join('')}</ol></details></li>` : item(x, x.title)).join('');
   main.innerHTML = `
   <div class="reader">
     <aside class="toc">
-      <a class="back" href="#/${h.id}">${h.emblem}<span>${esc(h.title)}</span></a>
-      <details ${matchMedia('(min-width:60rem)').matches ? 'open' : ''}><summary>Chapters</summary><ol>${toc}</ol></details>
+      <a class="back" href="#/${h.id}"><span class="tile">${h.emblem}</span><span>${esc(h.title)}</span></a>
+      <details class="list" ${wide.matches ? 'open' : ''}><summary>Chapters</summary><ol>${toc}</ol></details>
     </aside>
-    <div class="sheet">${hero ? plate(h, hero) : ''}<h1>${esc(title)}</h1>${render(parts[i], h)}
+    <div class="sheet">
+      <header class="opening">${hero && hero.cut !== false ? `<img src="${imgUrl(h, hero)}" width="${hero.w}" height="${hero.h}" alt="">` : ''}<h1>${esc(title)}</h1>${RULE}</header>
+      ${hero && hero.cut === false ? plate(h, hero) : ''}${render(parts[i], h)}
       <nav class="steps" aria-label="Chapters">${step(h.sections[i - 1], 'prev')}${step(h.sections[i + 1], 'next')}</nav>
     </div>
   </div>`;
-  const on = $('.toc [aria-current]'), box = $('.toc ol');
+  const on = $('.toc [aria-current]'), box = $('.toc .list');
   if (on && box) box.scrollTop = on.offsetTop - 120;
   const target = find && document.getElementById('s-' + find);
   if (target) { target.scrollIntoView({ block: 'start' }); target.classList.add('found'); }
@@ -319,7 +362,10 @@ async function openSearch() {
 }
 function hits() {
   const q = $('#q').value.trim().toLowerCase(), el = $('#hits');
-  if (q.length < 2) { el.innerHTML = '<p>Type at least two letters.</p>'; return; }
+  if (q.length < 2) {
+    el.innerHTML = `<p>Type at least two letters, or jump to a homebrew.</p><div class="jump">${[...catalog.homebrews].sort((a, b) => a.title.localeCompare(b.title)).map(h => `<a href="#/${h.id}" style="--g:${h.ground};--a:${h.accent}"><span class="tile">${h.emblem}</span><span class="name">${esc(h.title)}</span></a>`).join('')}</div>`;
+    return;
+  }
   const all = [];
   for (const h of catalog.homebrews) {
     if (h.title.toLowerCase().includes(q)) all.push([0, h, h.title, h.tagline, `#/${h.id}`]);
@@ -332,14 +378,14 @@ function hits() {
     if (h) all.push([at === 0 ? 1 : 2, h, name, label, `#/${id}/read/${h.sections[sec][0]}/${key(name)}`]);
   }
   all.sort((a, b) => a[0] - b[0] || a[2].localeCompare(b[2]));
-  el.innerHTML = all.length ? all.slice(0, 60).map(([, h, n, l, u]) => `<a role="listitem" href="${u}" style="--g:${h.ground};--a:${h.accent}"><span class="mini">${h.emblem}</span><span><strong>${esc(n)}</strong><small>${esc(h.title)}, ${esc(l)}</small></span></a>`).join('')
+  el.innerHTML = all.length ? all.slice(0, 60).map(([, h, n, l, u]) => `<a role="listitem" href="${u}" style="--g:${h.ground};--a:${h.accent}"><span class="tile">${h.emblem}</span><span><strong>${esc(n)}</strong><small>${esc(h.title)}, ${esc(l)}</small></span></a>`).join('')
     : `<p>Nothing is called “${esc(q)}”. Search looks at names, not at the full text.</p>`;
 }
 $('#find').onclick = openSearch;
 $('#q').oninput = hits;
 $('#hits').onclick = e => { if (e.target.closest('a')) dlg.close(); };
 dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
-$('#q').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $('#hits a')?.click(); } };
+$('#q').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); if ($('#q').value.trim().length > 1) $('#hits a')?.click(); } };
 addEventListener('keydown', e => { if (e.key === '/' && !dlg.open && !/input|textarea/i.test(e.target.tagName)) { e.preventDefault(); openSearch(); } });
 
 /* ---------- routing ---------- */

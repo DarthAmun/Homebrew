@@ -13,6 +13,8 @@
 Existing entries keep every field you don't pass. A --file replaces the earlier file of the same
 kind (pdf, startome, pathbuilder, other+name) and remembers the version it belongs to.
 --art is the big picture: an opaque cover fills the screen, a cutout PNG stands on the colour.
+--feature "Water domain=Water@29" shows a part (a ## or ### heading or stat block with chapter art) as a gem on the homebrew's
+page. @X,Y (percent of the picture) is the point to centre, usually the character's face; Y is optional.
 --chapter-art puts a picture at a chapter (## title, shown above it), at a ### heading inside one,
 or above a stat block (its bold name, e.g. "Water Initiate"), or inside one ("Name · Label": a token
 beside the text, or a wide picture under the header).
@@ -88,6 +90,39 @@ def picture(src, dst, box):
     return cut, im.size
 
 
+def is_cutout(p):
+    from PIL import Image
+    im = Image.open(p)
+    return 'A' in im.getbands() and im.getchannel('A').getextrema()[0] < 250
+
+
+def find_features(h, secs):
+    """Work out which chapter each featured part is in. Without --feature, domains and paths with art are used."""
+    text = (LIB / h['id'] / 'doc.md').read_text(encoding='utf-8')
+    bodies = re.split(r'^## .+$', text, flags=re.M)[1:]
+    titles = [s[1] for s in h['sections']]
+    spec = h.get('featureSpec')
+    if not spec:
+        arts = {x['at'] for x in h.get('images', [])}
+        spec = [[t, m.group(1) or m.group(2)] for t in titles if t in arts and (m := re.match(r'^(?:Path: (.+)|(.+) (?:domain|path))$', t))]
+        if spec:
+            h['featureTitle'] = 'Domains' if spec[0][0].endswith('domain') else 'Paths'
+    out = []
+    for at, label in spec:
+        label, _, focus = label.partition('@')
+        extra = {'focus': [int(n) for n in focus.split(',')]} if focus else {}
+        if at in titles:
+            out.append({'at': at, 'label': label, 'section': titles.index(at), **extra})
+            continue
+        for i, b in enumerate(bodies):
+            if re.search(r'^(### ' + re.escape(at) + r'$|\*\*' + re.escape(at) + r'\*\* · )', b, re.M):
+                out.append({'at': at, 'label': label, 'section': i, 'anchor': slug(at), **extra})
+                break
+        else:
+            print('WARNING: featured part not found in the text:', at)
+    h['features'] = out
+
+
 def wide(src):
     from PIL import Image
     w, h = Image.open(src).size
@@ -104,6 +139,10 @@ def rebuild(cat):
         doc = LIB / h['id'] / 'doc.md'
         if not doc.exists():
             continue
+        for x in h.get('images', []):
+            if 'cut' not in x:
+                x['cut'] = is_cutout(LIB / h['id'] / x['name'])
+        find_features(h, h['sections'])
         sec = -1
         for line in doc.read_text(encoding='utf-8').split('\n'):
             if line.startswith('## '):
@@ -138,6 +177,8 @@ def main():
     ap.add_argument('--fact', action='append', default=[])
     ap.add_argument('--file', action='append', default=[])
     ap.add_argument('--chapter-art', action='append', default=[], metavar='FILE=HEADING')
+    ap.add_argument('--feature', action='append', default=[], metavar='HEADING=LABEL@X,Y', help='parts shown as art gems; replaces the list')
+    ap.add_argument('--feature-title', help='heading above the gems, e.g. Rites')
     ap.add_argument('--drop', default=DROP, help='regex of ## sections to leave out ("" keeps all)')
     a = ap.parse_args()
     cat = load()
@@ -176,6 +217,10 @@ def main():
     h['status'] = a.status or h.get('status', 'playtest')
     if a.fact:
         h['facts'] = dict(x.split('=', 1) for x in a.fact)
+    if a.feature:
+        h['featureSpec'] = [[x.strip() for x in f.rsplit('=', 1)] if '=' in f else [f.split('@')[0], f] for f in a.feature]
+    if a.feature_title:
+        h['featureTitle'] = a.feature_title
     if a.emblem:
         h['emblem'] = re.sub(r'\s+', ' ', Path(a.emblem).read_text(encoding='utf-8')).strip()
     if a.doc:
