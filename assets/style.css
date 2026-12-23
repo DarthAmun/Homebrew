@@ -473,7 +473,7 @@ dialog form { border-bottom: 2px solid; border-image: var(--gold) 1; }
 .groups button:focus-visible, .chip:focus-visible { outline: none; text-decoration: underline; }
 
 .lanes, .nodes { display: grid; grid-template-columns: 1.9rem repeat(var(--cols, 4), minmax(0, 1fr)); column-gap: .35rem; }
-.lanes { position: sticky; top: 3.9rem; z-index: 3; margin: 0 calc(var(--pad) * -1); padding: .55rem var(--pad) .5rem; background: linear-gradient(var(--trim), var(--trim)) 0 100% / 100% 1px no-repeat, var(--sheet); text-align: center; }
+.lanes { position: sticky; top: 3.9rem; z-index: 3; margin: 0 calc(.6rem - var(--pad)); padding: .55rem calc(var(--pad) - .6rem) .5rem; background: linear-gradient(var(--trim), var(--trim)) 0 100% / 100% 1px no-repeat, var(--sheet); text-align: center; }
 .lanes div:first-child { grid-column: 2; }
 .lanes strong { display: block; font: 600 clamp(1rem, 4.4vw, 1.5rem)/1 var(--display); color: var(--mark); }
 .lanes small { display: none; }
@@ -570,3 +570,62 @@ dialog form { border-bottom: 2px solid; border-image: var(--gold) 1; }
 /* names cover the wires that pass behind them */
 .node b, .node small, .node em { position: relative; background: var(--sheet); box-shadow: 0 0 0 2px var(--sheet); }
 .field { overflow-x: clip; }
+
+/* ---------- simulator ---------- */
+.simpage .sheet { max-width: none; }
+.simpage .toc { position: relative; height: auto; top: auto; border-right: 0; border-bottom: 2px solid; border-image: var(--gold) 1; padding-block: .3rem; }
+.opening p { margin: -.4rem 0 .8rem; font-size: 1.2rem; }
+.sim { max-width: 62rem !important; }
+.sim h3 { margin-top: 2.5rem; } .sim h4 { margin: 1.6rem 0 .5rem; font-size: 1.4rem; }
+.sim .hush, .sim small { color: color-mix(in oklab, var(--ink) 78%, var(--sheet)); font-size: 1rem; line-height: 1.3; }
+.level { position: sticky; top: 3.9rem; z-index: 3; display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 0 .7rem; margin: 0 calc(var(--pad) * -1); padding: .5rem var(--pad) .6rem; background: linear-gradient(var(--trim), var(--trim)) 0 100% / 100% 1px no-repeat, var(--sheet); }
+.level label { font: 600 1.4rem/1 var(--display); color: var(--mark); }
+.level output { min-width: 1.4em; text-align: center; font: 700 2rem/1 var(--display); color: var(--mark); }
+.level input { appearance: none; width: 100%; height: 2.75rem; margin: 0; background: linear-gradient(var(--trim), var(--trim)) 50% 50% / 100% 1px no-repeat; cursor: pointer; }
+.level input::-webkit-slider-thumb { appearance: none; width: 1.7rem; height: 2.45rem; border: 0; border-radius: 0; background: radial-gradient(circle, var(--accent) 0 22%, transparent 23%), linear-gradient(var(--ground), var(--ground)) 50% / calc(100% - 7px) calc(100% - 9px) no-repeat, var(--gold); clip-path: var(--gem); }
+.level input::-moz-range-thumb { width: 1.7rem; height: 2.45rem; border: 0; border-radius: 0; background: radial-gradient(circle, var(--accent) 0 22%, transparent 23%), var(--gold); clip-path: var(--gem); }
+.level input:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
+.ticks { grid-column: 3; display: flex; justify-content: space-between; padding: 0 .75rem; margin-top: -.55rem; }
+.ticks i { width: 3px; height: 3px; border-radius: 50%; background: var(--trim); } .ticks .big { width: 6px; height: 6px; margin: -1.5px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr)); gap: 1.1rem 1.25rem; margin: 0 0 .75rem; }
+.tiles > div { padding-top: .6rem; background: radial-gradient(circle, var(--trim) 2.4px, transparent 3px) 0 0 / 7px 7px no-repeat, linear-gradient(90deg, transparent 11px, var(--trim) 0) 0 3px / 100% 1px no-repeat; }
+.tiles dt { line-height: 1.2; } .tiles dd { margin: .1rem 0 0; font: 600 1.7rem/1.05 var(--display); color: var(--mark); } .tiles small { display: block; margin-top: .15rem; }
+.tiles.big { margin-top: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); max-width: 36rem; } .tiles.big dd { font-size: 2.6rem; }
+.plain { columns: 13rem auto; column-gap: 1.75rem; } .plain li { break-inside: avoid; }
+.have .time { padding: 0 !important; columns: 14rem auto; }
+.have .time li { margin: 0; padding-bottom: .7rem; break-inside: avoid; } .have .time li::after { top: 1.7rem; bottom: 0; } .have .time small { margin: 0; line-height: 1.1; } .have .time strong { font-size: 1.25rem; }
+.foe { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: .8rem 1.5rem; }
+.foe > div > span, .line > span { display: block; font-weight: 700; margin-bottom: .2rem; }
+.line { margin-bottom: 1rem; }
+.seg { display: flex; flex-wrap: wrap; gap: .3rem; }
+.seg button { --cut: polygon(.45rem 0, calc(100% - .45rem) 0, 100% 50%, calc(100% - .45rem) 100%, .45rem 100%, 0 50%); position: relative; isolation: isolate; min-width: 2.6rem; min-height: 2.5rem; padding: 0 .8rem; background: color-mix(in oklab, var(--trim) 75%, transparent); clip-path: var(--cut); color: var(--ink); }
+.seg button::before { content: ""; position: absolute; z-index: -1; inset: 1.5px 2px; background: var(--band); clip-path: var(--cut); }
+.seg [aria-pressed=true] { color: white; font-weight: 700; background: var(--gold); } .seg [aria-pressed=true]::before { background: var(--ground); }
+.seg button:focus-visible { outline: none; text-decoration: underline; }
+.kit > .seg { margin-bottom: 1rem; }
+.turns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+.turn { padding: 1rem 1rem .8rem; background: linear-gradient(var(--trim), var(--trim)) 0 0 / 100% 1px no-repeat, linear-gradient(var(--trim), var(--trim)) 0 100% / 100% 1px no-repeat, var(--band); }
+.turn.on { background: var(--gold) 0 0 / 100% 3px no-repeat, var(--gold) 0 100% / 100% 3px no-repeat, var(--band); }
+.pick { display: flex; width: 100%; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0 0 .4rem; min-height: 2.4rem; text-align: left; }
+.pick strong { font: 600 1.4rem/1 var(--display); color: var(--mark); } .turn.on .pick strong::before { content: ""; display: inline-block; width: .6rem; height: .9rem; margin-right: .45rem; background: var(--gold); clip-path: var(--gem); }
+.over { font-weight: 700; text-decoration: underline wavy; text-underline-offset: .2em; }
+.sim :is(.turn ul, .moves) { list-style: none; padding: 0 !important; margin: 0; }
+.sim :is(.turn, .moves) li { display: grid; grid-template-columns: 2.1rem 1fr auto 2.5rem; align-items: center; gap: .5rem; margin: 0; padding: .4rem 0; line-height: 1.2; border-top: 1px solid color-mix(in oklab, var(--trim) 40%, transparent); }
+.sim li > em { font: 600 1.25rem/1 var(--display); color: var(--mark); } .sim li small { display: block; line-height: 1.25; }
+.sim li .act { height: .8rem; display: block; margin: auto; } .sim li .none { display: block; width: 6px; height: 6px; margin: auto; border-radius: 50%; background: var(--trim); }
+.sim li > button { width: 2.5rem; height: 2.5rem; font-size: 1.6rem; line-height: 1; color: var(--mark); }
+.sim .turn li.empty { display: block; }
+.turn > p { display: flex; justify-content: space-between; align-items: baseline; margin: .3rem 0 0; padding-top: .5rem; border-top: 1px solid var(--trim); font-weight: 700; } .turn > p strong { font: 600 1.6rem/1 var(--display); color: var(--mark); }
+/* chart: your line carries the colour, the two yardsticks stay grey and differ by dash */
+.graph { --grey: color-mix(in oklab, var(--ink) 62%, var(--sheet)); }
+.legend-row { display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; list-style: none; padding: 0 !important; margin: 0 0 .5rem !important; } .legend-row li { margin: 0 !important; display: flex; align-items: center; gap: .5rem; } .legend-row svg { width: 1.9rem; height: .5rem; }
+.plot { position: relative; touch-action: pan-y; cursor: crosshair; } .plot:focus-visible { outline: 2px solid var(--mark); outline-offset: 4px; }
+.plot svg { display: block; width: 100%; height: auto; } .plot text { font: 400 15px var(--body); fill: var(--ink); }
+.graph path { fill: none; stroke-linejoin: round; stroke-linecap: round; } .graph .grid { stroke: color-mix(in oklab, var(--ink) 16%, var(--sheet)); stroke-width: 1; }
+.graph .mine { stroke: var(--bright); stroke-width: 3; } .graph .yard0 { stroke: var(--grey); stroke-width: 2; stroke-dasharray: 9 6; } .graph .yard1 { stroke: var(--grey); stroke-width: 2.4; stroke-dasharray: .5 6; }
+.graph .here { stroke: var(--trim); stroke-width: 1.2; } .graph .dot { fill: var(--bright); stroke: var(--sheet); stroke-width: 2; }
+.sim { --bright: light-dark(var(--ground), var(--accent)); }
+.tip { position: absolute; top: .5rem; pointer-events: none; padding: .5rem .8rem; background: var(--ground); color: white; line-height: 1.3; font-size: 1rem; white-space: nowrap; border-block: 2px solid #d9a441; } .tip > * { display: block; }
+.fine { margin-top: 3rem; font-size: 1.05rem; }
+@media (min-width: 60rem) { .level { margin: 0 auto; } .sim > .level { padding-inline: 0; } .simpage .toc { padding-inline: var(--pad); } }
+

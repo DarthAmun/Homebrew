@@ -94,6 +94,14 @@ function missing(T, k, have) {
   return add;
 }
 
+// The saved route of a tree as [[level, feat name], ...]
+export function savedRoute(h, i, parts) {
+  const T = readTree(h, i, parts);
+  let keys = []; try { keys = JSON.parse(localStorage.getItem(`route:${h.id}:${h.sections[i][0]}`))?.picks || []; } catch {}
+  const at = T && schedule(T, new Set(keys.map(k => T.nodes.findIndex(n => n.key === k)).filter(k => k >= 0)));
+  return at ? [...at].map(([l, k]) => [l, T.nodes[k].name]) : [];
+}
+
 /* ---------- the board ---------- */
 export function mount(el, T, h, i, tools, link) {
   const { esc, glyph, render, toast, rule } = tools;
@@ -253,7 +261,7 @@ export function mount(el, T, h, i, tools, link) {
       $('.info').innerHTML = `<button class="shutit" data-do="close" aria-label="Close">×</button><h4>${shared ? 'A shared route' : 'Your route'}</h4>
         ${shared ? `<p>You opened someone's link. Your own route is untouched.</p><p class="deeds"><button class="btn" data-do="keep">Use as mine</button><button class="btn quiet" data-do="back">Back to mine</button></p>` : ''}
         ${picks.size ? `<ol class="time">${T.slots.map(s => `<li${p.has(s) ? '' : ' class="none"'}><small>Level ${s}</small>${p.has(s) ? `<button data-go="${p.get(s)}">${esc(T.nodes[p.get(s)].name)}</button>` : '<span>Free</span>'}</li>`).join('')}</ol>
-          <p class="deeds"><button class="btn quiet" data-do="share">Share link</button><button class="btn quiet" data-do="copy">Copy as text</button><button class="btn quiet" data-do="clear">Clear</button></p>`
+          <p class="deeds"><button class="btn quiet" data-do="share">Share link</button><button class="btn quiet" data-do="copy">Copy as text</button><button class="btn quiet" data-do="clear">Clear</button></p>${tools.sim ? `<p><a href="${tools.sim}">See each level in the simulator</a></p>` : ''}`
           : `<p>Tap a feat to read it and see what it needs. Take it, and it lands in your route at the earliest level you can have it.</p><p>If a feat needs others first, you can take the whole path to it at once. Your route is saved on this device.</p>`}`;
     }
   }

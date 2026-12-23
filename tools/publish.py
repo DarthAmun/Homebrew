@@ -301,6 +301,8 @@ def main():
         cat['homebrews'] = [h] + [x for x in cat['homebrews'] if x is not h]
     rebuild(cat)
     print(f"{'added' if new else 'updated'} {h['title']} v{h['version']}")
+    if f"  {a.id}: {{ hp:" in (ROOT / 'assets/sim.js').read_text():
+        print('SIMULATOR: if proficiency levels, Hit Points or damage scaling changed in this version, update CLASSES in assets/sim.js')
 
 
 main()

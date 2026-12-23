@@ -1,5 +1,6 @@
 import { marked } from './marked.js';
-import { readTree, mount } from './planner.js';
+import { readTree, mount, savedRoute } from './planner.js';
+import { canSimulate, mountSim } from './sim.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const main = $('#main');
@@ -196,6 +197,7 @@ function showcase(h) {
       <div class="acts">
         <a class="btn" href="#/${h.id}/read/${h.sections[0][0]}">Read it</a>
         ${h.trees?.length ? `<a class="btn quiet" href="#/${h.id}/read/${lastTree(h)}">Plan feats</a>` : ''}
+        ${canSimulate(h) ? `<a class="btn quiet" href="#/${h.id}/sim">Simulator</a>` : ''}
         ${h.files.length ? `<a class="btn quiet" href="#downloads" data-jump="downloads">Downloads</a>` : ''}
       </div>
     </div>
@@ -358,10 +360,31 @@ async function reader(h, slug, find) {
   </div>`;
   const on = $('.toc [aria-current]'), box = $('.toc .list');
   if (on && box) box.scrollTop = on.offsetTop - 120;
-  if (T) mount($('.planner'), T, h, i, { esc, glyph, render, toast, ICON }, route);
+  if (T) mount($('.planner'), T, h, i, { esc, glyph, render, toast, ICON, sim: canSimulate(h) ? `#/${h.id}/sim${h.trees.length > 1 ? '/' + h.trees.find(t => t[0] === i)[1].toLowerCase() : ''}` : '' }, route);
   const target = find && document.getElementById('s-' + find);
   if (target) { target.scrollIntoView({ block: 'start' }); target.classList.add('found'); }
   else scrollTo(0, 0);
+}
+
+/* ---------- simulator ---------- */
+async function simulator(h, group) {
+  if (!canSimulate(h)) { location.hash = `#/${h.id}`; return; }
+  paint(h); document.title = `Simulator – ${h.title}`;
+  let parts;
+  const open = `<header class="opening"><h1>Simulator</h1><p>${esc(h.title)}, level by level</p>${RULE}</header>`;
+  try { parts = await getDoc(h); }
+  catch { main.innerHTML = `<div class="sheet">${open}<p>The simulator needs the text of this class. Connect once and open the site, after that it works offline.</p></div>`; document.body.className = 'read'; tint(); return; }
+  if (group) { // the planner links to one domain
+    const label = (h.trees || []).find(t => t[1].toLowerCase() === group)?.[1];
+    if (label) try { const k = `sim:${h.id}`, s = JSON.parse(localStorage.getItem(k) || '{}'); if (s.group !== label) { delete s.turns; s.group = label; s.kind = ''; } localStorage.setItem(k, JSON.stringify(s)); } catch {}
+  }
+  document.body.className = 'read'; tint();
+  main.innerHTML = `<div class="simpage"><div class="toc"><a class="back" href="#/${h.id}"><span class="tile">${h.emblem}</span><span>${esc(h.title)}</span></a></div><div class="sheet">${open}<div class="sim"></div></div></div>`;
+  mountSim($('.sim'), h, parts, { esc, glyph: k => glyph(k === '1 actions' ? '1 action' : k), planOf(g) {
+    const t = (h.trees.length > 1 && h.trees.find(t => t[1] === g)) || h.trees[0];
+    return { items: savedRoute(h, t[0], parts), href: `#/${h.id}/read/${h.sections[t[0]][0]}` };
+  } });
+  scrollTo(0, 0);
 }
 
 /* ---------- search ---------- */
@@ -409,6 +432,7 @@ function route() {
   const h = byId(id);
   if (!h) { landing(); scrollTo(0, 0); return; }
   if (mode === 'read') return reader(h, sec, find);
+  if (mode === 'sim') return simulator(h, sec);
   const wasShow = document.body.className === 'show';
   showcase(h);
   if (!wasShow) scrollTo(0, 0);
