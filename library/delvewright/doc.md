@@ -1,6 +1,6 @@
 ## Overview
 
-The Delvewright is an Intelligence-based battlefield shaper who reads the Grain of dungeons and turns their traps, walls and laws into tools. It is built for campaigns with LitRPG dungeons: places of magical power that have taken the shape of a challenge, with stages, bosses and laws of their own.
+The Delvewright is an Intelligence-based battlefield shaper who reads the Grain of dungeons and turns their traps, walls and laws into tools. It is built for campaigns with LitRPG dungeons: places of magical power that have taken the shape of a challenge, with stages, bosses and, in special ones, laws of their own.
 
 ## Design pillars
 
@@ -99,7 +99,7 @@ You spend 1 minute with your hand on the ground, a wall or a tree. You read your
 
 - Is there a hazard here? If so, your Grain Sense bonus to find it is +2 instead of +1.
 - Is there a hidden door, passage or cache here?
-- Which local law applies here (“no flight”, “no open flame”)?
+- Does a local law apply here, and what does it say (“no flight”, “no open flame”)? Only special dungeons have local laws.
 - What happens if we stay here for 8 hours?
 
 **In a regular dungeon,** you can also ask:
@@ -374,7 +374,7 @@ Every Delvewright gets both actions at 1st level. Reroute steals hazards, and Ke
 You bend the lines of a trap. Choose one of the following.
 
 - **Shift a mark.** Move one of your marks up to 20 feet to an unoccupied square, without setting it off.
-- **Turn a hazard.** Choose a hazard you are aware of, including an enemy’s snare. Attempt a Crafting check against its Disable DC. If its level is more than 2 higher than yours, your result is one degree of success worse. Whatever the result, you can’t Reroute that hazard again for 10 minutes.
+- **Turn a hazard.** Choose a hazard you are aware of, including an enemy’s snare. Spells and the areas they create, such as wall spells, aren’t hazards. Attempt a Crafting check against its Disable DC. If its level is more than 2 higher than yours, your result is one degree of success worse. Whatever the result, you can’t Reroute that hazard again for 10 minutes.
 
 **Critical Success** As success, and you gain both effects.
 
@@ -451,7 +451,7 @@ You spot where an enemy is badly joined. It takes a –1 circumstance penalty to
 
 **Stolen Pattern (9th).** When you succeed at turning a hazard with Reroute, you can learn a pattern from it as if you had disabled it and studied it.
 
-**Turn Aside** (15th) · Class action · Concentrate, Delvewright
+**Turn Aside (15th)** · Class action · Concentrate, Delvewright
 
 **Actions** Reaction; **Frequency** once per 10 minutes; **Trigger** An enemy you can see within 60 feet uses an ability with an area
 
@@ -476,7 +476,7 @@ The table lists class features only. Ancestry, general and skill feats, skill in
 
 **Ready Ground (3rd).** When you roll initiative, you can use Lay Pattern once as a free action.
 
-**Twofold Laying** (5th) · Class action · Concentrate, Delvewright, Flourish, Manipulate
+**Twofold Laying (5th)** · Class action · Concentrate, Delvewright, Flourish, Manipulate
 
 **Actions** 1 action
 
@@ -488,7 +488,7 @@ Use Lay Pattern twice, with two different patterns.
 
 **Will master (17th).** When you roll a success on a Will save, you get a critical success instead.
 
-**Bend a Law** (19th) · Class action · Concentrate, Delvewright, Manipulate
+**Bend a Law (19th)** · Class action · Concentrate, Delvewright, Manipulate
 
 **Actions** 3 actions; **Frequency** once per day; **Area** 60-foot emanation; **Duration** 1 minute
 
@@ -498,7 +498,7 @@ For a moment, you are the one the place listens to. Write one law. It binds ever
 - **Nothing hides.** No creature can be hidden, undetected, concealed or invisible.
 - **Nothing leaves.** Teleportation into, out of and within the area fails. This doesn’t block a regular dungeon’s own exit.
 
-Inside a dungeon, you can instead suspend one of its local laws in the area.
+Inside a dungeon that has local laws, you can instead suspend one of them in the area.
 
 **Defense** Will. Each enemy attempts one save when it is first affected.
 
