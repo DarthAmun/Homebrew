@@ -152,7 +152,7 @@
    "traits": [
     "conduit"
    ],
-   "description": "Choose the domain you channel. It gives you your spell list, your tradition (used only for items, scrolls and rules that ask for one), your trained skills, your initial focus spell and your domain features. It also decides which tree your domain feats come from. You can't change your domain.\n\n**Rare domains.** Mimic, Slime, Strings, Ghost, Virus, Stars and Seals have the rare trait: take one only with the GM's permission. A rare domain may bend the usual rules (copying enemies, a body that splits apart, strings that steer creatures, a spirit that leaves its body, a sickness that spreads on its own) and asks more of the GM, but it uses the same skeleton, numbers and Domain resonance cap as every other domain. Rare means stranger, never stronger.\n\nYour initial focus spell gives you a focus pool of 1 Focus Point. Each focus spell you learn later adds 1 Focus Point, up to a maximum of 3. You Refocus by attuning yourself to your domain.\n\n### Domains at a glance\n\nEach domain plays like its own class. This table compares all sixteen; each domain's section has the full rules.\n\n| Domain | Signature resource | Turn rhythm | Main risk | Party role |\n| --- | --- | --- | --- | --- |\n| Water | Pools on the battlefield | Set up terrain, then exploit it every round | Slow start; needs pools in the right places | Controller; healer (Spring) |\n| Fire | Heat inside you | Build for 2–3 turns, then burst with Flashpoint | Overheat damages you if you wait too long | Striker; debuffer (Ash) |\n| Sand | Sand you carry | Spend Sand as hits come in, refill with Gather the Sand | Running dry under focused attack | Defender; single-target controller (Binding) |\n| Ice | Formations on the battlefield | Raise formations early, fight from behind them, Shatter them when enemies close in | Fire and heavy hitters break your formations; a slow first round | Fortifier (Glacier); area controller (Frost); area striker (Shard) |\n| Gravity | Pulses with a pause between them (the Interval) | Pulse, cast spells during the Interval, pulse again | Open fields with nothing to collide with; the turn after a pulse | Skirmisher (Repulsion); controller (Pressure); positioner (Orbit) |\n| Wood | A grove that grows while you stay rooted | Take Root early, grow and hold; uproot only when you must | Ranged enemies while you can't move; undead and constructs ignore poison and draining | Area controller (Forest); attrition striker (Thorn); drain healer (Blight) |\n| Lightning | Charges on your enemies | Spread charges for a turn or two, then Discharge through the whole group | Enemies that keep saving build no charges; little defense | Area striker (Storm); executioner (Bolt); controller (Shock) |\n| Time | Delayed spells | Cast a turn ahead, let it land stronger, set up the next one meanwhile | A slow first turn; enemies can step out of delayed areas | Tempo support (Haste); controller (Entropy); healer (Rewind) |\n| Fate | Omens: known d20 results | Hand out omens at the moments that matter, bless and curse in between | Bad omen rolls; low raw damage | Support (Blessing); debuffer (Doom); punisher (Karma) |\n| Mimic (rare) | Echoes of what enemies used | Copy as a reaction, throw it back on your turn | Enemies with nothing worth copying; a slow first round | Counter-caster (Thief); shapeshifter (Beast); duelist (Reflection) |\n| Slime (rare) | Blobs made of your own Hit Points | Split, Slosh, merge back to heal | Lost blobs are lost Hit Points; acid-immune enemies | Controller (Swarm); striker (Corrosion); defender (Engulf) |\n| Strings (rare) | Strings between creatures and things | Spin strings, then Tighten or Snap them | Little raw damage; incorporeal enemies slip free | Controller (Puppeteer); striker (Razor); protector (Web) |\n| Ghost (rare) | A shade that leaves your body | Step Out, fly through enemies, Return before your body is hit | Your empty body is off-guard and can't act; mindless enemies ignore fear | Controller (Haunt); support (Possession); drainer (Wraith) |\n| Virus (rare) | A strain that spreads on its own | Infect one enemy, let Spread carry it, Fester the crowd | Spread reaches allies too; undead and constructs are immune | Controller (Plague); debuffer (Fever); striker (Rot) |\n| Stars (rare) | Stars placed on the battlefield | Place stars, then Draw a Constellation every round | Enemies that won't stay between your stars; a slow first round | Area striker (Comet); protector (Zodiac); tactician (Navigator) |\n| Seals (rare) | Seals that wait for enemies | Inscribe on the enemy's path, let them set seals off, Release the rest | Ranged enemies never step on your seals; fights that start in your face | Protector (Ward); area striker (Trap); controller (Lock) |",
+   "description": "Choose the domain you channel. It gives you your spell list, your tradition (used only for items, scrolls and rules that ask for one), your trained skills, your initial focus spell and your domain features. It also decides which tree your domain feats come from. You can't change your domain.\n\n**Rare domains.** Mimic, Slime, Strings, Ghost, Virus, Stars, Seals and Curse have the rare trait: take one only with the GM's permission. A rare domain may bend the usual rules (copying enemies, a body that splits apart, strings that steer creatures, a spirit that leaves its body, a sickness that spreads on its own, a curse that claims a creature’s last Hit Points) and asks more of the GM, but it uses the same skeleton, numbers and Domain resonance cap as every other domain. Rare means stranger, never stronger.\n\nYour initial focus spell gives you a focus pool of 1 Focus Point. Each focus spell you learn later adds 1 Focus Point, up to a maximum of 3. You Refocus by attuning yourself to your domain.\n\n### Domains at a glance\n\nEach domain plays like its own class. This table compares all seventeen; each domain's section has the full rules.\n\n| Domain | Signature resource | Turn rhythm | Main risk | Party role |\n| --- | --- | --- | --- | --- |\n| Water | Pools on the battlefield | Set up terrain, then exploit it every round | Slow start; needs pools in the right places | Controller; healer (Spring) |\n| Fire | Heat inside you | Build for 2–3 turns, then burst with Flashpoint | Overheat damages you if you wait too long | Striker; debuffer (Ash) |\n| Sand | Sand you carry | Spend Sand as hits come in, refill with Gather the Sand | Running dry under focused attack | Defender; single-target controller (Binding) |\n| Ice | Formations on the battlefield | Raise formations early, fight from behind them, Shatter them when enemies close in | Fire and heavy hitters break your formations; a slow first round | Fortifier (Glacier); area controller (Frost); area striker (Shard) |\n| Gravity | Pulses with a pause between them (the Interval) | Pulse, cast spells during the Interval, pulse again | Open fields with nothing to collide with; the turn after a pulse | Skirmisher (Repulsion); controller (Pressure); positioner (Orbit) |\n| Wood | A grove that grows while you stay rooted | Take Root early, grow and hold; uproot only when you must | Ranged enemies while you can't move; undead and constructs ignore poison and draining | Area controller (Forest); attrition striker (Thorn); drain healer (Blight) |\n| Lightning | Charges on your enemies | Spread charges for a turn or two, then Discharge through the whole group | Enemies that keep saving build no charges; little defense | Area striker (Storm); executioner (Bolt); controller (Shock) |\n| Time | Delayed spells | Cast a turn ahead, let it land stronger, set up the next one meanwhile | A slow first turn; enemies can step out of delayed areas | Tempo support (Haste); controller (Entropy); healer (Rewind) |\n| Fate | Omens: known d20 results | Hand out omens at the moments that matter, bless and curse in between | Bad omen rolls; low raw damage | Support (Blessing); debuffer (Doom); punisher (Karma) |\n| Mimic (rare) | Echoes of what enemies used | Copy as a reaction, throw it back on your turn | Enemies with nothing worth copying; a slow first round | Counter-caster (Thief); shapeshifter (Beast); duelist (Reflection) |\n| Slime (rare) | Blobs made of your own Hit Points | Split, Slosh, merge back to heal | Lost blobs are lost Hit Points; acid-immune enemies | Controller (Swarm); striker (Corrosion); defender (Engulf) |\n| Strings (rare) | Strings between creatures and things | Spin strings, then Tighten or Snap them | Little raw damage; incorporeal enemies slip free | Controller (Puppeteer); striker (Razor); protector (Web) |\n| Ghost (rare) | A shade that leaves your body | Step Out, fly through enemies, Return before your body is hit | Your empty body is off-guard and can't act; mindless enemies ignore fear | Controller (Haunt); support (Possession); drainer (Wraith) |\n| Virus (rare) | A strain that spreads on its own | Infect one enemy, let Spread carry it, Fester the crowd | Spread reaches allies too; undead and constructs are immune | Controller (Plague); debuffer (Fever); striker (Rot) |\n| Stars (rare) | Stars placed on the battlefield | Place stars, then Draw a Constellation every round | Enemies that won't stay between your stars; a slow first round | Area striker (Comet); protector (Zodiac); tactician (Navigator) |\n| Seals (rare) | Seals that wait for enemies | Inscribe on the enemy's path, let them set seals off, Release the rest | Ranged enemies never step on your seals; fights that start in your face | Protector (Ward); area striker (Trap); controller (Lock) |\n| Curse (rare) | Malice on one or two victims | Curse the toughest enemy early, Deepen every round, claim it once your Malice matches its Hit Points | Nothing shows until the end; large groups and enemies that heal | Executioner (Threshold); debuffer (Wither); striker (Grudge) |",
    "sourceRefs": [],
    "publication": {
     "title": "Homebrew: The Conduit",
@@ -267,7 +267,7 @@
    "traits": [
     "conduit"
    ],
-   "description": "Your domain feeds your magic back to you in battle. Each domain names a **resonance trigger**. During an encounter, when your domain's trigger happens, you regain 1 Focus Point. This can't raise your focus pool above its maximum.\n\nYou can regain at most 1 Focus Point this way per round, and only a limited number of times per encounter: once at 1st level, twice at 7th level and three times at 15th level.\n\n| Domain | Resonance trigger |\n| --- | --- |\n| Water | A creature standing in one of your pools fails its save against your water spell. |\n| Fire | You use Flashpoint. |\n| Sand | You spend your last Sand. |\n| Ice | One of your formations is destroyed (you Shatter it, or a creature breaks it). |\n| Gravity | An enemy collides, or falls prone, because of your Gravity Pulse or one of your domain spells. |\n| Wood | At the start of your turn, you've stayed rooted since your last turn and at least one enemy is in your grove. |\n| Lightning | Your Discharge removes 3 or more charges in total. |\n| Time | One of your delayed spells resolves and affects at least one enemy. |\n| Fate | An omen you spend makes a result a critical success for you or an ally, or a critical failure for an enemy. |\n| Mimic | An echo you cast affects the creature you copied it from. |\n| Slime | A blob that damaged an enemy since it split merges back into you. |\n| Strings | You Snap a string and it damages two enemies. |\n| Ghost | On one of your turns, your shade's Cold Passage damages two or more enemies. |\n| Virus | Your strain spreads to an enemy through Spread (not through a spell). |\n| Stars | A constellation you draw affects three or more creatures. |\n| Seals | An enemy sets off one of your seals by its own movement or action (not by Release). |",
+   "description": "Your domain feeds your magic back to you in battle. Each domain names a **resonance trigger**. During an encounter, when your domain's trigger happens, you regain 1 Focus Point. This can't raise your focus pool above its maximum.\n\nYou can regain at most 1 Focus Point this way per round, and only a limited number of times per encounter: once at 1st level, twice at 7th level and three times at 15th level.\n\n| Domain | Resonance trigger |\n| --- | --- |\n| Water | A creature standing in one of your pools fails its save against your water spell. |\n| Fire | You use Flashpoint. |\n| Sand | You spend your last Sand. |\n| Ice | One of your formations is destroyed (you Shatter it, or a creature breaks it). |\n| Gravity | An enemy collides, or falls prone, because of your Gravity Pulse or one of your domain spells. |\n| Wood | At the start of your turn, you've stayed rooted since your last turn and at least one enemy is in your grove. |\n| Lightning | Your Discharge removes 3 or more charges in total. |\n| Time | One of your delayed spells resolves and affects at least one enemy. |\n| Fate | An omen you spend makes a result a critical success for you or an ally, or a critical failure for an enemy. |\n| Mimic | An echo you cast affects the creature you copied it from. |\n| Slime | A blob that damaged an enemy since it split merges back into you. |\n| Strings | You Snap a string and it damages two enemies. |\n| Ghost | On one of your turns, your shade's Cold Passage damages two or more enemies. |\n| Virus | Your strain spreads to an enemy through Spread (not through a spell). |\n| Stars | A constellation you draw affects three or more creatures. |\n| Seals | An enemy sets off one of your seals by its own movement or action (not by Release). |\n| Curse | An enemy starts withering because of its Malice, for the first time this encounter. |",
    "sourceRefs": [],
    "publication": {
     "title": "Homebrew: The Conduit",
@@ -635,7 +635,7 @@
    "traits": [
     "conduit"
    ],
-   "description": "A Fate Conduit reads the dice before they're thrown. At the start of every fight it sees a few of the coming rolls and decides who gets them: the lucky number for the ally's killing blow, the ruinous one for the enemy's save. You win by making the rolls that matter go your way.\n\n*Motto: \"The dice already know. I just told them where to land.\"*\n\n| Domain detail | Fate |\n| --- | --- |\n| Tradition | Divine |\n| Recommended key attribute | Wisdom |\n| Trained skills | Diplomacy and Religion |\n| Damage | Spirit and mental; each as a bypass for the other (Fateblade) |\n| Strong at | Support, turning key rolls into critical successes or failures, curses, protecting allies from bad luck, punishing enemies that hurt the party |\n| Weak at | Raw damage, terrain, mobility |\n| Not Fate | Time and haste belong to Time. Divination here never reaches beyond the current fight or a short divination; the GM's story stays the GM's |\n| Initial focus spell | {{spell: Read the Threads}} |\n| Tree branches | Blessing (luck for allies), Doom (curses and bad luck for enemies), Karma (debt and payback for enemies that hurt your party) |\n\n### Omens (1st, signature feature)\n\nYou see a few of the rolls that are coming.\n\n- **Rolling omens.** When you roll initiative, also roll 2d20 and write the results down. These are your **omens**. You can hold up to 2 omens at a time. Unspent omens fade when the encounter ends.\n- **Fortune and misfortune.** An omen spent on you or an ally has the fortune trait; one spent on an enemy has the misfortune trait. If a roll already has a fortune or misfortune effect of the other kind, the two cancel and the creature rolls normally.\n- **Natural results.** An omen of 20 or 1 counts as a natural 20 or natural 1.\n\n**Spend an Omen** · Domain action · Conduit, Prediction\n\n**Frequency** once per round; **Trigger** A creature within 60 feet that you can see is about to roll a d20 for a check or save; **Actions** Free action\n\nYou tell the dice where to land. The creature uses one of your omens as its d20 result instead of rolling. The omen is spent.\n\n**Resonance trigger.** An omen you spend makes the result a critical success for you or an ally, or a critical failure for an enemy. You regain 1 Focus Point (see Domain resonance).\n\n### Fate domain features\n\n| Level | Feature | Effect |\n| --- | --- | --- |\n| 1 | Omens | Omens and Spend an Omen (above); initial focus spell {{spell: Read the Threads}} |\n| 3 | Twist of Fate | When you spend an omen, you can add 1 to it or subtract 1 from it. |\n| 7 | Third Omen | You roll 3d20 for omens when you roll initiative and can hold up to 3. |\n| 9 | Fated | You gain spirit resistance equal to half your level and a +2 status bonus to saves against curses and misfortune effects. |\n| 11 | Twin Threads | You can Spend an Omen twice per round. |\n| 15 | Fourth Omen | You roll 4d20 for omens when you roll initiative and can hold up to 4. |\n| 19 | Domain apex | 10th-rank slot; you learn {{spell: The Loom Unwoven}}. |\n\n### Fate spell list\n\n5 official spells and 28 homebrew spells cover every rank, cantrips to 10, with 3 spells per rank from rank 1 to 9. Fate is the party's support domain, so its list leans on buffs, curses and protection, with enough damage to pull its weight.\n\n| Rank | Spell | Source | Role |\n| --- | --- | --- | --- |\n| Cantrip | {{spell: Karmic Lash}} | Homebrew | Single-target damage, more against an enemy that just hurt your side |\n| Cantrip | {{spell: Bad Luck}} | Homebrew | Penalty to an enemy's next roll |\n| Cantrip | {{spell: Good Fortune}} | Homebrew | Bonus to an ally's next save or check |\n| Cantrip | {{spell: Coin Toss}} | Homebrew | Small area damage |\n| Cantrip | {{spell: Read Palms}} | Homebrew | Utility: a glimpse of someone's past and near future |\n| 1 | {{spell: Sure Strike}} | Player Core | Your next attack rolls twice |\n| 1 | {{spell: Ill Omen}} | Player Core | An enemy rolls twice and takes the worse |\n| 1 | {{spell: Fortunate Blow}} | Homebrew | An ally's next Strike hits harder |\n| 2 | {{spell: Augury}} | Player Core | Divine the result of a plan |\n| 2 | {{spell: Calamity}} | Homebrew | Area accidents, prone |\n| 2 | {{spell: Fated Duel}} | Homebrew | Bind an ally and an enemy |\n| 3 | {{spell: Stay the Thread}} | Homebrew | An ally survives the next killing blow |\n| 3 | {{spell: Mass Misfortune}} | Homebrew | Up to 3 enemies roll twice and take the worse |\n| 3 | {{spell: Destined Path}} | Homebrew | Utility: find the way |\n| 4 | {{spell: Fate's Ward}} | Homebrew | Critical hits against allies become hits |\n| 4 | {{spell: Woven Doom}} | Homebrew | Single-target damage and misfortune |\n| 4 | {{spell: Luck Storm}} | Homebrew | Allies roll better, enemies worse |\n| 5 | {{spell: Rewrite}} | Homebrew | Reaction: force a reroll |\n| 5 | {{spell: Karmic Burden}} | Homebrew | Single-target damage, stupefied, more against an enemy that just hurt your side |\n| 5 | {{spell: Oracle's Question}} | Homebrew | Utility: a straight answer about the near future |\n| 6 | {{spell: Suspended Retribution}} | Dark Archive | Heavy damage if the target does what you forbid |\n| 6 | {{spell: Weave of Fortune}} | Homebrew | Fortune for the whole party |\n| 6 | {{spell: Death Foretold}} | Homebrew | Delayed doom on one creature (incapacitation) |\n| 7 | {{spell: Tribulation}} | Homebrew | Big area spirit damage, harsher on creatures that just hurt your side |\n| 7 | {{spell: Luck's Shield}} | Homebrew | Allies shrug off the first failed save |\n| 7 | {{spell: Unravel Fortune}} | Homebrew | Strip fortune and blessings from enemies |\n| 8 | {{spell: Doom of Thousands}} | Homebrew | Mass misfortune on saves |\n| 8 | {{spell: Destiny's Champion}} | Homebrew | One ally can't be critically hit and rolls twice to attack |\n| 8 | {{spell: Fate's Ledger}} | Homebrew | Utility: learn what a creature owes and is owed |\n| 9 | {{spell: Foresight}} | Player Core | Warning and fortune against danger |\n| 9 | {{spell: The Final Thread}} | Homebrew | Massive single-target damage |\n| 9 | {{spell: Rewrite Destiny}} | Homebrew | Undo one result from the last round |\n| 10 | {{spell: The Loom Unwoven}} | Homebrew apex | You decide the rolls of the battlefield |\n\n### Fate domain tree\n\nSame structure as the other domains: three branches and a root. You take 11 nodes between levels 1 and 20, and all 37 nodes are written in full in the appendix.\n\n| Level | Blessing (luck for allies) | Doom (curses for enemies) | Karma (debt and payback) | Root (any Fate Conduit) |\n| --- | --- | --- | --- | --- |\n| 1 | **Kind Fate**: omens for allies count 1 higher | **Cruel Fate**: omens for enemies count 1 lower | **Karmic Debt**: enemies that hurt your party build debt and take spirit damage | **Fortune's Favorite**: reroll your own check once a day |\n| 2 | **Lucky Break** (Kind Fate): reroll an ally's natural 1 | **Jinx** (Cruel Fate): an action that curses one roll | **Weight of Sin** (Karmic Debt): heavy debt weakens saves | **Read Fortunes**: sense luck and curses |\n| 4 | **Blessing of Fortune** (Kind Fate): fortune focus spell | **Seal Fate** (Cruel Fate): misfortune focus spell | **Karmic Recoil** (Karmic Debt): focus spell that cashes debt in as damage |  |\n| 6 | **Favored** (Kind Fate): one ally carries your luck all fight | **Unlucky Streak** (Jinx): Jinx lasts longer | **Debts Come Due** (Karmic Debt): debt turns into new omens | **Fateblade**: spirit instead of mental, or the reverse |\n| 8 | **Shared Fortune** (Blessing of Fortune): {{spell: Blessing of Fortune}} on two allies | **Harvest of Ruin** (Seal Fate): enemy critical failures give omens | **Inherited Sin** (Karmic Recoil or Weight of Sin): a fallen enemy's debt passes on | **Charmed Life**: better saves while you hold an omen |\n| 10 | **Fortune's Reach** (Lucky Break or Favored): Lucky Break every round | **Calamity Strikes** (Unlucky Streak or Seal Fate): cursed failures hurt | **Swift Karma** (Debts Come Due or Inherited Sin): karmic damage hits sooner and harder |  |\n| 12 | **Rising Star** (Favored): the favored ally's critical successes give omens | **Marked for Doom** (Calamity Strikes): {{spell: Seal Fate (Fate)}} in an area | **Mass Reckoning** (Karmic Recoil): {{spell: Karmic Recoil}} in an area | **Thread Mending**: slow a dying ally's fall |\n| 14 | **Destiny's Shield** (Shared Fortune): turn a critical hit into a hit | **Inescapable** (Harvest of Ruin): cursed enemies lose their luck | **Heavy Ledger** (Swift Karma or Inherited Sin): more debt per enemy |  |\n| 16 | **Golden Hour** (Blessing of Fortune): party-luck focus spell | **Ruin** (Seal Fate): mass-curse focus spell | **Day of Reckoning** (Karmic Recoil): area focus spell |  |\n| 18 |  | **Doom Spiral** (Inescapable): cursed saves get worse |  | **Omen Font**: an empty hand fills itself |\n| 20 | **Chosen by Fate** (Destiny's Shield or Golden Hour) | **The Thread Is Cut** (Doom Spiral) | **Final Reckoning** (Heavy Ledger or Day of Reckoning) |  |\n\nBlessing is the support caster who makes the party land its big moments, Doom is the debuffer who makes enemies fail when it counts, and Karma is the punisher who makes enemies pay for every blow they land on the party.",
+   "description": "A Fate Conduit reads the dice before they're thrown. At the start of every fight it sees a few of the coming rolls and decides who gets them: the lucky number for the ally's killing blow, the ruinous one for the enemy's save. You win by making the rolls that matter go your way.\n\n*Motto: \"The dice already know. I just told them where to land.\"*\n\n| Domain detail | Fate |\n| --- | --- |\n| Tradition | Divine |\n| Recommended key attribute | Wisdom |\n| Trained skills | Diplomacy and Religion |\n| Damage | Spirit and mental; each as a bypass for the other (Fateblade) |\n| Strong at | Support, turning key rolls into critical successes or failures, curses, protecting allies from bad luck, punishing enemies that hurt the party |\n| Weak at | Raw damage, terrain, mobility |\n| Not Fate | Time and haste belong to Time. Curses that wither and kill belong to Curse; Fate’s curses only bend rolls. Divination here never reaches beyond the current fight or a short divination; the GM's story stays the GM's |\n| Initial focus spell | {{spell: Read the Threads}} |\n| Tree branches | Blessing (luck for allies), Doom (curses and bad luck for enemies), Karma (debt and payback for enemies that hurt your party) |\n\n### Omens (1st, signature feature)\n\nYou see a few of the rolls that are coming.\n\n- **Rolling omens.** When you roll initiative, also roll 2d20 and write the results down. These are your **omens**. You can hold up to 2 omens at a time. Unspent omens fade when the encounter ends.\n- **Fortune and misfortune.** An omen spent on you or an ally has the fortune trait; one spent on an enemy has the misfortune trait. If a roll already has a fortune or misfortune effect of the other kind, the two cancel and the creature rolls normally.\n- **Natural results.** An omen of 20 or 1 counts as a natural 20 or natural 1.\n\n**Spend an Omen** · Domain action · Conduit, Prediction\n\n**Frequency** once per round; **Trigger** A creature within 60 feet that you can see is about to roll a d20 for a check or save; **Actions** Free action\n\nYou tell the dice where to land. The creature uses one of your omens as its d20 result instead of rolling. The omen is spent.\n\n**Resonance trigger.** An omen you spend makes the result a critical success for you or an ally, or a critical failure for an enemy. You regain 1 Focus Point (see Domain resonance).\n\n### Fate domain features\n\n| Level | Feature | Effect |\n| --- | --- | --- |\n| 1 | Omens | Omens and Spend an Omen (above); initial focus spell {{spell: Read the Threads}} |\n| 3 | Twist of Fate | When you spend an omen, you can add 1 to it or subtract 1 from it. |\n| 7 | Third Omen | You roll 3d20 for omens when you roll initiative and can hold up to 3. |\n| 9 | Fated | You gain spirit resistance equal to half your level and a +2 status bonus to saves against curses and misfortune effects. |\n| 11 | Twin Threads | You can Spend an Omen twice per round. |\n| 15 | Fourth Omen | You roll 4d20 for omens when you roll initiative and can hold up to 4. |\n| 19 | Domain apex | 10th-rank slot; you learn {{spell: The Loom Unwoven}}. |\n\n### Fate spell list\n\n5 official spells and 28 homebrew spells cover every rank, cantrips to 10, with 3 spells per rank from rank 1 to 9. Fate is the party's support domain, so its list leans on buffs, curses and protection, with enough damage to pull its weight.\n\n| Rank | Spell | Source | Role |\n| --- | --- | --- | --- |\n| Cantrip | {{spell: Karmic Lash}} | Homebrew | Single-target damage, more against an enemy that just hurt your side |\n| Cantrip | {{spell: Bad Luck}} | Homebrew | Penalty to an enemy's next roll |\n| Cantrip | {{spell: Good Fortune}} | Homebrew | Bonus to an ally's next save or check |\n| Cantrip | {{spell: Coin Toss}} | Homebrew | Small area damage |\n| Cantrip | {{spell: Read Palms}} | Homebrew | Utility: a glimpse of someone's past and near future |\n| 1 | {{spell: Sure Strike}} | Player Core | Your next attack rolls twice |\n| 1 | {{spell: Ill Omen}} | Player Core | An enemy rolls twice and takes the worse |\n| 1 | {{spell: Fortunate Blow}} | Homebrew | An ally's next Strike hits harder |\n| 2 | {{spell: Augury}} | Player Core | Divine the result of a plan |\n| 2 | {{spell: Calamity}} | Homebrew | Area accidents, prone |\n| 2 | {{spell: Fated Duel}} | Homebrew | Bind an ally and an enemy |\n| 3 | {{spell: Stay the Thread}} | Homebrew | An ally survives the next killing blow |\n| 3 | {{spell: Mass Misfortune}} | Homebrew | Up to 3 enemies roll twice and take the worse |\n| 3 | {{spell: Destined Path}} | Homebrew | Utility: find the way |\n| 4 | {{spell: Fate's Ward}} | Homebrew | Critical hits against allies become hits |\n| 4 | {{spell: Woven Doom}} | Homebrew | Single-target damage and misfortune |\n| 4 | {{spell: Luck Storm}} | Homebrew | Allies roll better, enemies worse |\n| 5 | {{spell: Rewrite}} | Homebrew | Reaction: force a reroll |\n| 5 | {{spell: Karmic Burden}} | Homebrew | Single-target damage, stupefied, more against an enemy that just hurt your side |\n| 5 | {{spell: Oracle's Question}} | Homebrew | Utility: a straight answer about the near future |\n| 6 | {{spell: Suspended Retribution}} | Dark Archive | Heavy damage if the target does what you forbid |\n| 6 | {{spell: Weave of Fortune}} | Homebrew | Fortune for the whole party |\n| 6 | {{spell: Death Foretold}} | Homebrew | Delayed doom on one creature (incapacitation) |\n| 7 | {{spell: Tribulation}} | Homebrew | Big area spirit damage, harsher on creatures that just hurt your side |\n| 7 | {{spell: Luck's Shield}} | Homebrew | Allies shrug off the first failed save |\n| 7 | {{spell: Unravel Fortune}} | Homebrew | Strip fortune and blessings from enemies |\n| 8 | {{spell: Doom of Thousands}} | Homebrew | Mass misfortune on saves |\n| 8 | {{spell: Destiny's Champion}} | Homebrew | One ally can't be critically hit and rolls twice to attack |\n| 8 | {{spell: Fate's Ledger}} | Homebrew | Utility: learn what a creature owes and is owed |\n| 9 | {{spell: Foresight}} | Player Core | Warning and fortune against danger |\n| 9 | {{spell: The Final Thread}} | Homebrew | Massive single-target damage |\n| 9 | {{spell: Rewrite Destiny}} | Homebrew | Undo one result from the last round |\n| 10 | {{spell: The Loom Unwoven}} | Homebrew apex | You decide the rolls of the battlefield |\n\n### Fate domain tree\n\nSame structure as the other domains: three branches and a root. You take 11 nodes between levels 1 and 20, and all 37 nodes are written in full in the appendix.\n\n| Level | Blessing (luck for allies) | Doom (curses for enemies) | Karma (debt and payback) | Root (any Fate Conduit) |\n| --- | --- | --- | --- | --- |\n| 1 | **Kind Fate**: omens for allies count 1 higher | **Cruel Fate**: omens for enemies count 1 lower | **Karmic Debt**: enemies that hurt your party build debt and take spirit damage | **Fortune's Favorite**: reroll your own check once a day |\n| 2 | **Lucky Break** (Kind Fate): reroll an ally's natural 1 | **Jinx** (Cruel Fate): an action that curses one roll | **Weight of Sin** (Karmic Debt): heavy debt weakens saves | **Read Fortunes**: sense luck and curses |\n| 4 | **Blessing of Fortune** (Kind Fate): fortune focus spell | **Seal Fate** (Cruel Fate): misfortune focus spell | **Karmic Recoil** (Karmic Debt): focus spell that cashes debt in as damage |  |\n| 6 | **Favored** (Kind Fate): one ally carries your luck all fight | **Unlucky Streak** (Jinx): Jinx lasts longer | **Debts Come Due** (Karmic Debt): debt turns into new omens | **Fateblade**: spirit instead of mental, or the reverse |\n| 8 | **Shared Fortune** (Blessing of Fortune): {{spell: Blessing of Fortune}} on two allies | **Harvest of Ruin** (Seal Fate): enemy critical failures give omens | **Inherited Sin** (Karmic Recoil or Weight of Sin): a fallen enemy's debt passes on | **Charmed Life**: better saves while you hold an omen |\n| 10 | **Fortune's Reach** (Lucky Break or Favored): Lucky Break every round | **Calamity Strikes** (Unlucky Streak or Seal Fate): cursed failures hurt | **Swift Karma** (Debts Come Due or Inherited Sin): karmic damage hits sooner and harder |  |\n| 12 | **Rising Star** (Favored): the favored ally's critical successes give omens | **Marked for Doom** (Calamity Strikes): {{spell: Seal Fate (Fate)}} in an area | **Mass Reckoning** (Karmic Recoil): {{spell: Karmic Recoil}} in an area | **Thread Mending**: slow a dying ally's fall |\n| 14 | **Destiny's Shield** (Shared Fortune): turn a critical hit into a hit | **Inescapable** (Harvest of Ruin): cursed enemies lose their luck | **Heavy Ledger** (Swift Karma or Inherited Sin): more debt per enemy |  |\n| 16 | **Golden Hour** (Blessing of Fortune): party-luck focus spell | **Ruin** (Seal Fate): mass-curse focus spell | **Day of Reckoning** (Karmic Recoil): area focus spell |  |\n| 18 |  | **Doom Spiral** (Inescapable): cursed saves get worse |  | **Omen Font**: an empty hand fills itself |\n| 20 | **Chosen by Fate** (Destiny's Shield or Golden Hour) | **The Thread Is Cut** (Doom Spiral) | **Final Reckoning** (Heavy Ledger or Day of Reckoning) |  |\n\nBlessing is the support caster who makes the party land its big moments, Doom is the debuffer who makes enemies fail when it counts, and Karma is the punisher who makes enemies pay for every blow they land on the party.",
    "sourceRefs": [],
    "publication": {
     "title": "Homebrew: The Conduit",
@@ -795,7 +795,7 @@
    "traits": [
     "conduit"
    ],
-   "description": "A Virus Conduit carries a sickness of its own making. One touch infects an enemy, and from there the strain spreads on its own, jumping from body to body, growing worse with every stage. You win by starting an outbreak in the enemy's ranks and keeping it out of your own.\n\n*Motto: \"I only touched one of them.\"*\n\n| Domain detail | Virus |\n| --- | --- |\n| Rarity | Rare: take it only with the GM's permission |\n| Tradition | Primal |\n| Recommended key attribute | Intelligence |\n| Trained skills | Medicine and Nature |\n| Damage | Void; mental as a bypass (Fever Dream) |\n| Strong at | Packed groups of enemies, damage that grows over a fight, weakening everyone at once |\n| Weak at | Undead and constructs (immune to disease), lone enemies, the first round, protecting your own party from your strain |\n| Not Virus | Poison and toxins belong to Wood; curses that follow the target belong to Fate. Virus is disease: it lives in the body and spreads by contact |\n| Initial focus spell | {{spell: Patient Zero}} |\n| Tree branches | Plague (spreading), Fever (debilitating stages), Rot (damage) |\n\n### Contagion (1st, signature feature)\n\nYou carry a **strain**, a magical sickness that you control. You're immune to it.\n\n- **Infection.** When a living creature fails its save against one of your domain spells with the disease trait, it becomes infected with your strain at stage 1 (stage 2 on a critical failure). An infected creature that gets infected again raises its stage by 1, to a maximum of 3. Creatures immune to disease can't be infected.\n- **Stages.** Stage 1 has no symptoms. Stage 2: the creature is sickened 1. Stage 3: it's sickened 1 and enfeebled 1. While a creature is infected, it can't reduce this sickened value by retching.\n- **Spread.** At the end of an infected creature's turn, each other living creature within 10 feet of it attempts a Fortitude save against your spell DC (once per round). On a failure, it becomes infected at stage 1. This includes your allies.\n- **Ending.** An infection ends when the encounter ends, or when you Cure it.\n\n**Fester** · Domain action · Concentrate, Conduit, Disease, Void\n\n**Frequency** once per round; **Actions** 1 action; **Range** 60 feet\n\n**Defense** basic Fortitude; **Damage** 1d4 void per stage\n\nYour strain flares up. Each infected creature you choose within range takes 1d4 void damage per stage (1d6 per stage at 5th level, 1d8 at 9th, 1d10 at 13th, 1d12 at 17th), with a basic Fortitude save against your spell DC. On a critical failure, its stage increases by 1. Fester isn't a spell, so domain potency doesn't apply to it.\n\n**Cure** · Domain action · Concentrate, Conduit, Healing\n\n**Actions** 1 action; **Range** 30 feet\n\nYou call your strain back out of one creature within range. Its infection ends.\n\n**Resonance trigger.** Your strain spreads to an enemy through Spread (not through a spell). You regain 1 Focus Point (see Domain resonance).\n\n### Virus domain features\n\n| Level | Feature | Effect |\n| --- | --- | --- |\n| 1 | Contagion | Contagion, Fester and Cure (above); initial focus spell {{spell: Patient Zero}} |\n| 3 | Carrier | You gain a +2 status bonus to saves against diseases and poisons, and you can Treat Disease on yourself. |\n| 7 | Virulent | Spread reaches creatures within 15 feet. |\n| 9 | Plague Body | You gain void resistance equal to half your level, and diseases can't make you sickened. |\n| 11 | Epidemic | You can Fester twice per round. A creature takes damage from Fester only once per round. |\n| 15 | Pandemic | Spread reaches creatures within 20 feet. |\n| 19 | Domain apex | 10th-rank slot; you learn {{spell: The Last Plague}}. |\n\n### Virus spell list\n\n5 official spells and 28 homebrew spells cover every rank, cantrips to 10, with 3 spells per rank from rank 1 to 9. Homebrew spells with the disease trait infect creatures that fail their save, as described under Contagion.\n\n| Rank | Spell | Source | Role |\n| --- | --- | --- | --- |\n| Cantrip | {{spell: Contagious Touch}} | Homebrew | Single-target void damage that infects |\n| Cantrip | {{spell: Miasma}} | Homebrew | Small area void damage that infects |\n| Cantrip | {{spell: Diagnose}} | Homebrew | Utility: read a creature's sicknesses and wounds |\n| Cantrip | {{spell: Sterilize}} | Homebrew | Utility: purify food, water and tools |\n| Cantrip | {{spell: Plague Mask}} | Homebrew | Protect against inhaled sickness |\n| 1 | {{spell: Sickening Wave}} | Homebrew | Cone damage that infects |\n| 1 | {{spell: Bad Air}} | Homebrew | A sickly fog that infects and hides |\n| 1 | {{spell: Antibodies}} | Homebrew | An ally resists disease and shakes off sickened |\n| 2 | {{spell: Fungal Infestation}} | Player Core 2 | Spores, persistent poison, weaknesses |\n| 2 | {{spell: Sudden Blight}} | Player Core 2 | Area void damage |\n| 2 | {{spell: Vomit Swarm}} | Player Core 2 | Cone of vermin, sickened |\n| 3 | {{spell: Fever Wave}} | Homebrew | Area damage that infects |\n| 3 | {{spell: Plague Rats}} | Homebrew | A swarm of rats that bites and infects |\n| 3 | {{spell: Immunity}} | Homebrew | An ally can't be infected or sickened |\n| 4 | {{spell: Contagion Bomb}} | Homebrew | Area damage that infects badly |\n| 4 | {{spell: Weakening Plague}} | Homebrew | Single-target stage raise, enfeebled |\n| 4 | {{spell: Purge}} | Homebrew | Cure an area and heal allies |\n| 5 | {{spell: Toxic Cloud}} | Player Core | A drifting cloud of poison |\n| 5 | {{spell: Wasting Curse}} | Homebrew | Single-target damage, drained |\n| 5 | {{spell: Plague Carrier}} | Homebrew | Make an enemy spread your strain to its friends |\n| 6 | {{spell: Black Death}} | Homebrew | Big area damage that infects |\n| 6 | {{spell: Quarantine}} | Homebrew | A wall of sickness that infects whoever crosses |\n| 6 | {{spell: Mutate Strain}} | Homebrew | Your strain gains a new symptom for a minute |\n| 7 | {{spell: Rot Wave}} | Homebrew | Huge line damage |\n| 7 | {{spell: Grave Fever}} | Homebrew | Single-target stage 3 and paralysis (incapacitation) |\n| 7 | {{spell: Cleanse the Land}} | Homebrew | Utility: end plagues across a region |\n| 8 | {{spell: Spiritual Epidemic}} | Player Core 2 | A spreading curse on the spirit |\n| 8 | {{spell: Plague Wind}} | Homebrew | Huge area damage that infects |\n| 8 | {{spell: Swarm Body}} | Homebrew | Become a cloud of plague |\n| 9 | {{spell: Extinction}} | Homebrew | The biggest single-target damage |\n| 9 | {{spell: Great Pestilence}} | Homebrew | Infect a whole battlefield |\n| 9 | {{spell: The Cure}} | Homebrew | Mass cure and healing |\n| 10 | {{spell: The Last Plague}} | Homebrew apex | Every enemy on the field falls sick |\n\n### Virus domain tree\n\nSame structure as the other domains: three branches and a root. You take 11 nodes between levels 1 and 20, and all 37 nodes are written in full in the appendix.\n\n| Level | Plague (spreading) | Fever (stages) | Rot (damage) | Root (any Virus Conduit) |\n| --- | --- | --- | --- | --- |\n| 1 | **Airborne**: Spread reaches farther | **Burning Fever**: stage 2 also clumsy | **Necrosis**: Fester uses bigger dice | **Plague Doctor**: better at treating disease |\n| 2 | **Selective Strain** (Airborne): your allies are safe from Spread | **Delirium** (Burning Fever): stage 3 also stupefied | **Open Sores** (Necrosis): infected enemies take more from weapons | **Sense Infection**: know where your strain is |\n| 4 | **Outbreak** (Airborne): area infection focus spell | **Fever Spike** (Burning Fever): stage-raising focus spell | **Wasting Touch** (Necrosis): heavy touch focus spell |  |\n| 6 | **Superspreader** (Airborne): stage 3 carriers spread stage 2 | **Wasting** (Burning Fever): stage 3 slows | **Blight Bloom** (Necrosis): infected enemies burst when they die | **Fever Dream**: mental instead of void, or the reverse |\n| 8 | **Corpse Bloom** (Outbreak): the dead spread the strain | **Coughing Fits** (Fever Spike): stage 3 spoils spells | **Feeding Rot** (Wasting Touch): Fester heals you | **Resistant Host**: better saves against disease and poison |\n| 10 | **Long Reach** (Superspreader or Selective Strain): Spread reaches farther still | **Bedridden** (Wasting or Delirium): stage 3 is off-guard | **Deep Rot** (Blight Bloom or Open Sores): Fester beats void resistance |  |\n| 12 | **Wider Outbreak** (Outbreak): bigger {{spell: Outbreak}} | **Spiking Fever** (Fever Spike): {{spell: Fever Spike}} on two creatures | **Rot Reach** (Wasting Touch): {{spell: Wasting Touch}} at range | **Inoculate**: protect allies for the day |\n| 14 | **Unstoppable** (Corpse Bloom or Long Reach): enemies resist Spread worse | **Terminal** (Bedridden or Coughing Fits): stage 3 sickened 2 | **Gangrene** (Deep Rot): Fester causes bleeding |  |\n| 16 | **Pandemic Wave** (Outbreak): huge infection focus spell | **Black Fever** (Fever Spike): mass stage-raising focus spell | **Necrotic Bloom** (Wasting Touch): area damage focus spell |  |\n| 18 |  | **Lethal Strain** (Terminal): Fester doubles at stage 3 |  | **Endemic**: start each fight with an infection |\n| 20 | **Extinction Event** (Pandemic Wave or Unstoppable) | **Final Stage** (Black Fever or Lethal Strain) | **Eater of Worlds** (Necrotic Bloom or Gangrene) |  |\n\nPlague is the controller who turns one infection into a room-wide outbreak, Fever is the debuffer who drives every infected enemy to stage 3, and Rot is the striker whose Fester hits harder every round.",
+   "description": "A Virus Conduit carries a sickness of its own making. One touch infects an enemy, and from there the strain spreads on its own, jumping from body to body, growing worse with every stage. You win by starting an outbreak in the enemy's ranks and keeping it out of your own.\n\n*Motto: \"I only touched one of them.\"*\n\n| Domain detail | Virus |\n| --- | --- |\n| Rarity | Rare: take it only with the GM's permission |\n| Tradition | Primal |\n| Recommended key attribute | Intelligence |\n| Trained skills | Medicine and Nature |\n| Damage | Void; mental as a bypass (Fever Dream) |\n| Strong at | Packed groups of enemies, damage that grows over a fight, weakening everyone at once |\n| Weak at | Undead and constructs (immune to disease), lone enemies, the first round, protecting your own party from your strain |\n| Not Virus | Poison and toxins belong to Wood; curses that wither and kill belong to Curse, bad luck to Fate. Virus is disease: it lives in the body and spreads by contact |\n| Initial focus spell | {{spell: Patient Zero}} |\n| Tree branches | Plague (spreading), Fever (debilitating stages), Rot (damage) |\n\n### Contagion (1st, signature feature)\n\nYou carry a **strain**, a magical sickness that you control. You're immune to it.\n\n- **Infection.** When a living creature fails its save against one of your domain spells with the disease trait, it becomes infected with your strain at stage 1 (stage 2 on a critical failure). An infected creature that gets infected again raises its stage by 1, to a maximum of 3. Creatures immune to disease can't be infected.\n- **Stages.** Stage 1 has no symptoms. Stage 2: the creature is sickened 1. Stage 3: it's sickened 1 and enfeebled 1. While a creature is infected, it can't reduce this sickened value by retching.\n- **Spread.** At the end of an infected creature's turn, each other living creature within 10 feet of it attempts a Fortitude save against your spell DC (once per round). On a failure, it becomes infected at stage 1. This includes your allies.\n- **Ending.** An infection ends when the encounter ends, or when you Cure it.\n\n**Fester** · Domain action · Concentrate, Conduit, Disease, Void\n\n**Frequency** once per round; **Actions** 1 action; **Range** 60 feet\n\n**Defense** basic Fortitude; **Damage** 1d4 void per stage\n\nYour strain flares up. Each infected creature you choose within range takes 1d4 void damage per stage (1d6 per stage at 5th level, 1d8 at 9th, 1d10 at 13th, 1d12 at 17th), with a basic Fortitude save against your spell DC. On a critical failure, its stage increases by 1. Fester isn't a spell, so domain potency doesn't apply to it.\n\n**Cure** · Domain action · Concentrate, Conduit, Healing\n\n**Actions** 1 action; **Range** 30 feet\n\nYou call your strain back out of one creature within range. Its infection ends.\n\n**Resonance trigger.** Your strain spreads to an enemy through Spread (not through a spell). You regain 1 Focus Point (see Domain resonance).\n\n### Virus domain features\n\n| Level | Feature | Effect |\n| --- | --- | --- |\n| 1 | Contagion | Contagion, Fester and Cure (above); initial focus spell {{spell: Patient Zero}} |\n| 3 | Carrier | You gain a +2 status bonus to saves against diseases and poisons, and you can Treat Disease on yourself. |\n| 7 | Virulent | Spread reaches creatures within 15 feet. |\n| 9 | Plague Body | You gain void resistance equal to half your level, and diseases can't make you sickened. |\n| 11 | Epidemic | You can Fester twice per round. A creature takes damage from Fester only once per round. |\n| 15 | Pandemic | Spread reaches creatures within 20 feet. |\n| 19 | Domain apex | 10th-rank slot; you learn {{spell: The Last Plague}}. |\n\n### Virus spell list\n\n5 official spells and 28 homebrew spells cover every rank, cantrips to 10, with 3 spells per rank from rank 1 to 9. Homebrew spells with the disease trait infect creatures that fail their save, as described under Contagion.\n\n| Rank | Spell | Source | Role |\n| --- | --- | --- | --- |\n| Cantrip | {{spell: Contagious Touch}} | Homebrew | Single-target void damage that infects |\n| Cantrip | {{spell: Miasma}} | Homebrew | Small area void damage that infects |\n| Cantrip | {{spell: Diagnose}} | Homebrew | Utility: read a creature's sicknesses and wounds |\n| Cantrip | {{spell: Sterilize}} | Homebrew | Utility: purify food, water and tools |\n| Cantrip | {{spell: Plague Mask}} | Homebrew | Protect against inhaled sickness |\n| 1 | {{spell: Sickening Wave}} | Homebrew | Cone damage that infects |\n| 1 | {{spell: Bad Air}} | Homebrew | A sickly fog that infects and hides |\n| 1 | {{spell: Antibodies}} | Homebrew | An ally resists disease and shakes off sickened |\n| 2 | {{spell: Fungal Infestation}} | Player Core 2 | Spores, persistent poison, weaknesses |\n| 2 | {{spell: Sudden Blight}} | Player Core 2 | Area void damage |\n| 2 | {{spell: Vomit Swarm}} | Player Core 2 | Cone of vermin, sickened |\n| 3 | {{spell: Fever Wave}} | Homebrew | Area damage that infects |\n| 3 | {{spell: Plague Rats}} | Homebrew | A swarm of rats that bites and infects |\n| 3 | {{spell: Immunity}} | Homebrew | An ally can't be infected or sickened |\n| 4 | {{spell: Contagion Bomb}} | Homebrew | Area damage that infects badly |\n| 4 | {{spell: Weakening Plague}} | Homebrew | Single-target stage raise, enfeebled |\n| 4 | {{spell: Purge}} | Homebrew | Cure an area and heal allies |\n| 5 | {{spell: Toxic Cloud}} | Player Core | A drifting cloud of poison |\n| 5 | {{spell: Wasting Curse}} | Homebrew | Single-target damage, drained |\n| 5 | {{spell: Plague Carrier}} | Homebrew | Make an enemy spread your strain to its friends |\n| 6 | {{spell: Black Death}} | Homebrew | Big area damage that infects |\n| 6 | {{spell: Quarantine}} | Homebrew | A wall of sickness that infects whoever crosses |\n| 6 | {{spell: Mutate Strain}} | Homebrew | Your strain gains a new symptom for a minute |\n| 7 | {{spell: Rot Wave}} | Homebrew | Huge line damage |\n| 7 | {{spell: Grave Fever}} | Homebrew | Single-target stage 3 and paralysis (incapacitation) |\n| 7 | {{spell: Cleanse the Land}} | Homebrew | Utility: end plagues across a region |\n| 8 | {{spell: Spiritual Epidemic}} | Player Core 2 | A spreading curse on the spirit |\n| 8 | {{spell: Plague Wind}} | Homebrew | Huge area damage that infects |\n| 8 | {{spell: Swarm Body}} | Homebrew | Become a cloud of plague |\n| 9 | {{spell: Extinction}} | Homebrew | The biggest single-target damage |\n| 9 | {{spell: Great Pestilence}} | Homebrew | Infect a whole battlefield |\n| 9 | {{spell: The Cure}} | Homebrew | Mass cure and healing |\n| 10 | {{spell: The Last Plague}} | Homebrew apex | Every enemy on the field falls sick |\n\n### Virus domain tree\n\nSame structure as the other domains: three branches and a root. You take 11 nodes between levels 1 and 20, and all 37 nodes are written in full in the appendix.\n\n| Level | Plague (spreading) | Fever (stages) | Rot (damage) | Root (any Virus Conduit) |\n| --- | --- | --- | --- | --- |\n| 1 | **Airborne**: Spread reaches farther | **Burning Fever**: stage 2 also clumsy | **Necrosis**: Fester uses bigger dice | **Plague Doctor**: better at treating disease |\n| 2 | **Selective Strain** (Airborne): your allies are safe from Spread | **Delirium** (Burning Fever): stage 3 also stupefied | **Open Sores** (Necrosis): infected enemies take more from weapons | **Sense Infection**: know where your strain is |\n| 4 | **Outbreak** (Airborne): area infection focus spell | **Fever Spike** (Burning Fever): stage-raising focus spell | **Wasting Touch** (Necrosis): heavy touch focus spell |  |\n| 6 | **Superspreader** (Airborne): stage 3 carriers spread stage 2 | **Wasting** (Burning Fever): stage 3 slows | **Blight Bloom** (Necrosis): infected enemies burst when they die | **Fever Dream**: mental instead of void, or the reverse |\n| 8 | **Corpse Bloom** (Outbreak): the dead spread the strain | **Coughing Fits** (Fever Spike): stage 3 spoils spells | **Feeding Rot** (Wasting Touch): Fester heals you | **Resistant Host**: better saves against disease and poison |\n| 10 | **Long Reach** (Superspreader or Selective Strain): Spread reaches farther still | **Bedridden** (Wasting or Delirium): stage 3 is off-guard | **Deep Rot** (Blight Bloom or Open Sores): Fester beats void resistance |  |\n| 12 | **Wider Outbreak** (Outbreak): bigger {{spell: Outbreak}} | **Spiking Fever** (Fever Spike): {{spell: Fever Spike}} on two creatures | **Rot Reach** (Wasting Touch): {{spell: Wasting Touch}} at range | **Inoculate**: protect allies for the day |\n| 14 | **Unstoppable** (Corpse Bloom or Long Reach): enemies resist Spread worse | **Terminal** (Bedridden or Coughing Fits): stage 3 sickened 2 | **Gangrene** (Deep Rot): Fester causes bleeding |  |\n| 16 | **Pandemic Wave** (Outbreak): huge infection focus spell | **Black Fever** (Fever Spike): mass stage-raising focus spell | **Necrotic Bloom** (Wasting Touch): area damage focus spell |  |\n| 18 |  | **Lethal Strain** (Terminal): Fester doubles at stage 3 |  | **Endemic**: start each fight with an infection |\n| 20 | **Extinction Event** (Pandemic Wave or Unstoppable) | **Final Stage** (Black Fever or Lethal Strain) | **Eater of Worlds** (Necrotic Bloom or Gangrene) |  |\n\nPlague is the controller who turns one infection into a room-wide outbreak, Fever is the debuffer who drives every infected enemy to stage 3, and Rot is the striker whose Fester hits harder every round.",
    "sourceRefs": [],
    "publication": {
     "title": "Homebrew: The Conduit",
@@ -869,6 +869,38 @@
     "homebrew",
     "conduit",
     "seals"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "classfeature",
+   "cost": null,
+   "prerequisites": [],
+   "optionOf": [
+    "conduit-domain"
+   ]
+  },
+  {
+   "id": "86a2ab6c-a69a-5d71-ba34-21f2fbc808fa",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Curse Domain",
+   "sortName": "curse domain",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "conduit"
+   ],
+   "description": "A Curse Conduit doesn't strike enemies down. It wishes them dead, again and again, until the wish comes true. Your malice settles on a victim like a second shadow and grows while your party fights. When it outweighs what life the victim has left, the curse claims it. You win by picking the right victim early and deciding how it dies.\n\n*Motto: \"I'm not going to kill you. I'm only going to wait.\"*\n\n| Domain detail | Curse |\n| --- | --- |\n| Rarity | Rare: take it only with the GM's permission |\n| Tradition | Occult |\n| Recommended key attribute | Charisma |\n| Trained skills | Intimidation and Occultism |\n| Damage | Malice, which isn't damage at all; spirit for area spells, void as a bypass (Grave Spirit) |\n| Strong at | Single tough enemies, enemies with resistances, finishing what the party has worn down, weakening a victim as it nears death |\n| Weak at | Large groups, fights that end in a round or two, enemies that heal, showing results before the end |\n| Not Curse | Bad luck, misfortune and karma belong to Fate. Sickness that spreads belongs to Virus. Curse is ill will aimed at one or two victims: it withers and it kills, but it never changes a die roll or jumps through a crowd |\n| Initial focus spell | {{spell: Black Mark}} |\n| Tree branches | Threshold (the moment of death), Wither (weakening victims), Grudge (paying with your own Hit Points) |\n\n### Malice (1st, signature feature)\n\nYour curses put **Malice** on a creature: a number that shows how much of its life your curse already owns. Say the total out loud when it changes. The GM compares it to the creature's current Hit Points.\n\n- **Gaining Malice.** Only your enemies can have Malice. Malice isn't damage, so resistances, weaknesses and temporary Hit Points don't affect it. When an effect gives Malice with a basic save, the creature gains none on a critical success, half on a success, all of it on a failure and double on a critical failure. Domain potency applies to a spell's initial Malice as if it were damage.\n- **Victims.** You can have Malice on up to 2 enemies at a time. If another enemy would gain Malice from you, choose which victim loses all of its Malice.\n- **Withering.** While a creature's Malice equals or exceeds half its current Hit Points, it's **withering**: it's enfeebled 1. Some effects make a creature wither no matter how much Malice it has.\n- **Claiming.** When a creature's Malice equals or exceeds its current Hit Points, you **claim** it, no matter whose damage or which effect tipped the balance. It drops to 0 Hit Points and loses all its Malice. See Death's door for what happens next.\n- **Ending.** Malice ends when the encounter ends. An effect that counteracts curses can remove all Malice from one creature (your curse's counteract rank is half your level, rounded up). If a party has more than one Curse Conduit, their Malice on a creature adds together, and whoever last added some claims it.\n\n**Death's door.** What claiming does depends on the creature.\n\n- **Creatures that use the dying rules** (the GM decides which, usually named villains and important enemies) gain dying 1, plus their wounded value as normal, and attempt recovery checks as normal.\n- **Ordinary creatures** die, or you can leave them unconscious at 0 Hit Points instead. You can also **hold** one at death's door: it stays unconscious at 0 Hit Points and gains dying 1, plus its wounded value. A held creature doesn't attempt recovery checks. Instead, its dying value increases by 1 at the start of each of your turns until it dies. You can hold one creature at a time, and you can let it go as a free action (it dies, or it loses the dying condition and stays unconscious).\n- **Undead, constructs** and other creatures that are destroyed at 0 Hit Points are destroyed. You can't hold them.\n\n**Leaking.** Whenever a creature you claimed gains dying or its dying value increases, your curse leaks out of it. For each point gained, choose one enemy within 30 feet of it; that enemy gains Malice equal to half your level (minimum 1). A creature 4 or more levels below you doesn't leak.\n\n**Example.** An ogre has 75 Hit Points. The party's fighter brings it down to 40, and your curses have put 20 Malice on it: it's withering. The fighter deals 10 more, leaving 30, and your next curse adds 10 Malice. 30 Malice against 30 Hit Points: the ogre is claimed.\n\n**Deepen** · Domain action · Concentrate, Conduit, Curse\n\n**Frequency** once per round; **Actions** 1 action; **Range** 60 feet; **Targets** 1 enemy with Malice\n\n**Defense** basic Will\n\nYou whisper the victim's end a little closer. The target gains 2d6 Malice with a basic Will save against your spell DC. The Malice increases by 1d6 at 3rd level and every 2 levels after that. Deepen isn't a spell, so domain potency doesn't apply to it.\n\n**Resonance trigger.** An enemy starts withering because of its Malice, for the first time this encounter (not because an effect forces it to wither). You regain 1 Focus Point (see Domain resonance).\n\n### Curse domain features\n\n| Level | Feature | Effect |\n| --- | --- | --- |\n| 1 | Malice | Malice, Death's door and Deepen (above); initial focus spell {{spell: Black Mark}} |\n| 3 | Shadow of Malice | You always know the direction and distance to each of your victims, and whether it's withering. Your victims can't be concealed or hidden from you while they're within 60 feet. |\n| 7 | Third Victim | You can have Malice on up to 3 enemies. |\n| 9 | Accursed | You gain void resistance equal to half your level and a +2 status bonus to saves against curses. |\n| 11 | Patient Hatred | You can Deepen twice per round, each time on a different target. |\n| 15 | Fourth Victim | You can have Malice on up to 4 enemies and hold up to 2 creatures at death's door. |\n| 19 | Domain apex | 10th-rank slot; you learn {{spell: The Grave's Due}}. |\n\n### Curse spell list\n\n5 official spells and 28 homebrew spells cover every rank, cantrips to 10, with 3 spells per rank from rank 1 to 9. Spells that say \"Malice\" build your curse as described under Malice. The area spells deal real damage instead, so a Curse Conduit isn't helpless against a crowd.\n\n| Rank | Spell | Source | Role |\n| --- | --- | --- | --- |\n| Cantrip | {{spell: Whispered Curse}} | Homebrew | Single-target Malice |\n| Cantrip | {{spell: Grave Dust}} | Homebrew | Small area spirit damage |\n| Cantrip | {{spell: Heavy Shadow}} | Homebrew | Slow a creature's steps |\n| Cantrip | {{spell: Sense Malice}} | Homebrew | Utility: find curses and ill will |\n| Cantrip | {{spell: Sour the Milk}} | Homebrew | Utility: spoil food, wilt plants |\n| 1 | {{spell: Enfeeble}} | Player Core | Weaken a foe's body |\n| 1 | {{spell: Hateful Word}} | Homebrew | Single-target Malice |\n| 1 | {{spell: Knotted Charm}} | Homebrew | An ally's attacker gains Malice |\n| 2 | {{spell: Stolen Breath}} | Homebrew | Malice, and temporary Hit Points for you |\n| 2 | {{spell: Crow's Feast}} | Homebrew | Area spirit damage |\n| 2 | {{spell: Death Rattle}} | Homebrew | Push a dying creature closer to death |\n| 3 | {{spell: Web of Spite}} | Homebrew | Malice on several victims |\n| 3 | {{spell: Nailed Shadow}} | Homebrew | Pin a creature in place |\n| 3 | {{spell: Grave's Refusal}} | Homebrew | Pull an ally back from dying |\n| 4 | {{spell: Outcast'S Curse}} | Player Core | Make a creature hated wherever it goes |\n| 4 | {{spell: Slow Death}} | Homebrew | Malice that grows every round |\n| 4 | {{spell: Carrion Wind}} | Homebrew | Cone spirit damage |\n| 5 | {{spell: Withered Hand}} | Homebrew | Heavy single-target Malice, enfeebled |\n| 5 | {{spell: Share the Noose}} | Homebrew | Two enemies share one curse |\n| 5 | {{spell: Unbind the Cursed}} | Homebrew | Break curses on an ally |\n| 6 | {{spell: Cursed Metamorphosis}} | Player Core | Turn a foe into a harmless animal (incapacitation) |\n| 6 | {{spell: Hundred Crows}} | Homebrew | Big area spirit damage |\n| 6 | {{spell: Life for a Life}} | Homebrew | Pay Hit Points for a huge curse |\n| 7 | {{spell: Execute}} | Player Core | Heavy void damage, kills outright at 0 Hit Points |\n| 7 | {{spell: Many Graves}} | Homebrew | Heavy Malice on all your victims |\n| 7 | {{spell: Death's Favorite}} | Homebrew | An ally refuses to fall |\n| 8 | {{spell: Canticle Of Everlasting Grief}} | Player Core | Fear and grief that strip a foe's bonuses |\n| 8 | {{spell: Black Harvest}} | Homebrew | Huge area spirit damage |\n| 8 | {{spell: Mirror of Spite}} | Homebrew | Whoever hurts you is cursed |\n| 9 | {{spell: Struck from the Book}} | Homebrew | The biggest single-target Malice |\n| 9 | {{spell: Everyone Pays}} | Homebrew | Malice on every victim around you, and it can't be healed away |\n| 9 | {{spell: Dawn without Curses}} | Homebrew | Mass curse removal and healing |\n| 10 | {{spell: The Grave's Due}} | Homebrew apex | Every victim is called to the grave at once |\n\n### Curse domain tree\n\nSame structure as the other domains: three branches and a root. You take 11 nodes between levels 1 and 20, and all 37 nodes are written in full in the appendix.\n\n| Level | Threshold (dying) | Wither (weakening) | Grudge (paying in blood) | Root (any Curse Conduit) |\n| --- | --- | --- | --- | --- |\n| 1 | **Closing Fist**: Deepen hits withering victims harder | **Frail**: withering victims are also clumsy | **Spiteful Price**: pay Hit Points to deepen a curse | **Curse Reader**: better at finding and breaking curses |\n| 2 | **Deathbound** (Closing Fist): claimed creatures start at a higher dying value | **Dulled Wits** (Frail): withering victims are also stupefied | **Shared Pain** (Spiteful Price): whoever hurts you gains Malice | **Petty Curses**: small harmless curses that last a day |\n| 4 | **Drag Under** (Closing Fist): finishing focus spell | **Withering Gaze** (Frail): focus spell that forces withering | **Straw Effigy** (Spiteful Price): focus spell that ties a victim to your pain |  |\n| 6 | **Old Wounds** (Deathbound): withering victims become wounded | **Creeping Decay** (Frail): withering starts sooner | **Bitter Blood** (Spiteful Price): pay for your spells too | **Grave Spirit**: void instead of spirit, or the reverse |\n| 8 | **No Way Back** (Drag Under or Old Wounds): victims heal badly | **Heavy Limbs** (Withering Gaze): withering victims are slower | **Misery Loves Company** (Straw Effigy): your victim shares your conditions | **Hard to Curse**: better saves against curses, for allies too |\n| 10 | **Spilled Malice** (Deathbound or No Way Back): spare Malice finds a new victim | **Sapped Strength** (Creeping Decay or Dulled Wits): withering victims are more enfeebled | **Paid in Full** (Bitter Blood or Shared Pain): claiming a victim heals you |  |\n| 12 | **Double Grave** (Drag Under): {{spell: Drag Under}} on two victims | **Shared Misery** (Withering Gaze): {{spell: Withering Gaze}} on two creatures | **Twin Effigies** (Straw Effigy): {{spell: Straw Effigy}} on two creatures | **Break the Curse**: end a curse with a touch |\n| 14 | **Marked for the Grave** (Old Wounds): withering victims are doomed | **Brittle** (Sapped Strength or Heavy Limbs): withering victims are off-guard | **Spite Unspent** (Paid in Full or Misery Loves Company): falling curses all your victims |  |\n| 16 | **Open Grave** (Drag Under): mass-Malice focus spell | **Autumn of All Things** (Withering Gaze): mass-withering focus spell | **Scapegoat** (Straw Effigy): focus spell that passes your wounds on |  |\n| 18 |  | **Husk** (Brittle): withering takes body and mind |  | **Name on the List**: start each fight with a victim |\n| 20 | **Death Comes When Called** (Marked for the Grave or Open Grave) | **Living Corpse** (Husk or Autumn of All Things) | **Till Death Do Us Part** (Spite Unspent or Scapegoat) |  |\n\nThreshold is the executioner who decides when and how victims die, Wither is the debuffer who makes a dying enemy useless long before it falls, and Grudge is the striker who trades its own blood for faster curses.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
    ],
    "createdAt": "2026-10-30T12:00:00.000Z",
    "updatedAt": "2026-10-30T12:00:00.000Z",
@@ -1610,6 +1642,37 @@
     "homebrew",
     "conduit",
     "seals"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "cost": 1,
+   "category": "offensive",
+   "frequency": "once per round"
+  },
+  {
+   "id": "b565217c-da99-5a1d-a427-fbc59e9cbc05",
+   "origin": "user",
+   "kind": "action",
+   "game": "pf2e",
+   "name": "Deepen",
+   "sortName": "deepen",
+   "level": 0,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse"
+   ],
+   "description": "**Range** 60 feet; **Targets** 1 enemy with Malice; **Defense** basic Will\n\nYou whisper the victim's end a little closer. The target gains 2d6 Malice with a basic Will save against your spell DC. The Malice increases by 1d6 at 3rd level and every 2 levels after that. Deepen isn't a spell, so domain potency doesn't apply to it.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
    ],
    "createdAt": "2026-10-30T12:00:00.000Z",
    "updatedAt": "2026-10-30T12:00:00.000Z",
@@ -45965,6 +46028,2712 @@
    "prerequisites": [
     "Seal the Gate or Seal of Ages"
    ],
+   "frequency": "once per 10 minutes"
+  },
+  {
+   "id": "8a3a02fb-5e8d-5d0d-8227-4f0182670a19",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Black Mark",
+   "sortName": "black mark",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse",
+    "manipulate"
+   ],
+   "description": "A dark stain spreads under the target's skin. The target gains 2d6 Malice with a basic Will save. On a failure, it also withers until the end of its next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "focus",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 1d6."
+    }
+   ]
+  },
+  {
+   "id": "b2a59dda-8ce4-5f86-a78f-e6ab94276044",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Drag Under",
+   "sortName": "drag under",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse",
+    "manipulate"
+   ],
+   "description": "Cold hands reach up for the target. It gains 3d6 Malice with a basic Will save. If this claims the target, increase its dying value by 1 if it has one.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "focus",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 1d6."
+    }
+   ]
+  },
+  {
+   "id": "08678eb6-cec4-5443-b399-ac2f30cbea65",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Withering Gaze",
+   "sortName": "withering gaze",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You look at the target and see the corpse it will be.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target withers until the end of its next turn.\n\n**Failure** The target withers for 1 minute.\n\n**Critical Failure** As failure, and the target is slowed 1 until the end of its next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "focus",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "defense": {
+    "save": "will",
+    "basic": false
+   },
+   "heightened": []
+  },
+  {
+   "id": "700c1338-bc9f-56f9-907b-0ee8b7ce9573",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Straw Effigy",
+   "sortName": "straw effigy",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You twist straw into the target's shape and hold it against your heart. The target gains 2d6 Malice with a basic Will save. On a failure, it's also bound to the effigy for the duration. The first time each round you lose Hit Points, a bound target gains that much Malice, up to your level.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "focus",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "duration": "1 minute",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The initial Malice increases by 1d6."
+    }
+   ]
+  },
+  {
+   "id": "71c20d7d-9a59-5aac-801b-60a08ab0fc96",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Open Grave",
+   "sortName": "open grave",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse",
+    "manipulate"
+   ],
+   "description": "The ground remembers that it's owed. Each target gains 8d6 Malice with a basic Will save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "focus",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "120 feet",
+   "targets": "any number of enemies you have Malice on",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 1d6."
+    }
+   ]
+  },
+  {
+   "id": "4a10bcf9-679b-596c-8c01-ef7273a58a53",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Autumn of All Things",
+   "sortName": "autumn of all things",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse",
+    "manipulate"
+   ],
+   "description": "Color drains out of the area like leaves in autumn. Each enemy in it attempts a Will save, whether it has Malice or not.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature withers until the end of its next turn.\n\n**Failure** The creature withers for 1 minute.\n\n**Critical Failure** As failure, and the creature is slowed 1 until the end of its next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "focus",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "120 feet",
+   "area": "30-foot burst",
+   "defense": {
+    "save": "will",
+    "basic": false
+   },
+   "heightened": []
+  },
+  {
+   "id": "710f0d97-e76c-5ad5-a67e-004d0fcf8c35",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Scapegoat",
+   "sortName": "scapegoat",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "conduit",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You name the one who will suffer in your place. While the target is your scapegoat, you gain resistance 10 to all damage, and the first time each round this resistance reduces damage, the target gains Malice equal to the amount prevented.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is your scapegoat until the start of your next turn.\n\n**Failure** The target is your scapegoat for 1 minute.\n\n**Critical Failure** As failure, and the target gains twice the amount prevented.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "focus",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "duration": "varies",
+   "defense": {
+    "save": "will",
+    "basic": false
+   },
+   "heightened": [
+    {
+     "trigger": "10th",
+     "text": "The resistance is 12."
+    }
+   ]
+  },
+  {
+   "id": "e384e98a-0132-5d0b-a95c-fc998d4ccfbd",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Whispered Curse",
+   "sortName": "whispered curse",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "cantrip",
+    "concentrate",
+    "curse"
+   ],
+   "description": "You say something under your breath, and the target hears it anyway. It gains 2d4 Malice with a basic Will save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 1d4."
+    }
+   ]
+  },
+  {
+   "id": "517da8f4-d4ac-5209-a45e-cc81c265bce6",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Grave Dust",
+   "sortName": "grave dust",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "cantrip",
+    "concentrate",
+    "manipulate",
+    "spirit"
+   ],
+   "description": "You blow a handful of cold dust over the area. Each creature in it takes 2d4 spirit damage with a basic Fortitude save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "30 feet",
+   "area": "5-foot burst",
+   "defense": {
+    "save": "fort",
+    "basic": true
+   },
+   "damage": [
+    {
+     "formula": "2d4",
+     "type": "spirit"
+    }
+   ],
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The damage increases by 1d4."
+    }
+   ]
+  },
+  {
+   "id": "ce371eda-40b8-5a33-9aff-69a25c2af5d4",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Heavy Shadow",
+   "sortName": "heavy shadow",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "cantrip",
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "The target's shadow drags behind it like a wet cloak.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target takes a –5-foot status penalty to its Speeds until the start of your next turn.\n\n**Failure** The target takes a –10-foot status penalty to its Speeds and can't Step until the start of your next turn.\n\n**Critical Failure** As failure, but the penalty is –15 feet.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "30 feet",
+   "targets": "1 creature",
+   "defense": {
+    "save": "will",
+    "basic": false
+   },
+   "heightened": []
+  },
+  {
+   "id": "a36916ae-367a-5d2a-b79f-f31dd17a2931",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Sense Malice",
+   "sortName": "sense malice",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "cantrip",
+    "concentrate",
+    "detection"
+   ],
+   "description": "You listen for ill will. You learn whether there are any curses or cursed creatures and objects in the area, and where the strongest one is. You don't learn what the curse does.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "area": "30-foot emanation",
+   "defense": null,
+   "heightened": []
+  },
+  {
+   "id": "88089f48-8020-5506-8f62-8b7257d74d41",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Sour the Milk",
+   "sortName": "sour the milk",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "cantrip",
+    "concentrate",
+    "manipulate"
+   ],
+   "description": "The target spoils, curdles or wilts at once. It's no longer fit to eat, but it isn't poisonous.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "30 feet",
+   "targets": "up to 1 cubic foot of food, drink or non-magical plants",
+   "defense": null,
+   "heightened": []
+  },
+  {
+   "id": "fb1b2173-0c41-5991-a915-41d1454237d0",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Hateful Word",
+   "sortName": "hateful word",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You speak one word that means the target's death. It gains 2d6 Malice with a basic Will save. On a critical failure, it's also frightened 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "58f77c74-ade4-5ce9-a655-fa8c8a8fa98c",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Knotted Charm",
+   "sortName": "knotted charm",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You tie a knot of hair and thread around the target's wrist. The target gains a +1 status bonus to saves against curses. The first time an enemy damages the target, the knot snaps: that enemy gains 2d6 Malice with a basic Will save against your spell DC, and the spell ends.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "touch",
+   "targets": "1 willing creature",
+   "duration": "10 minutes",
+   "defense": null,
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 1d6."
+    }
+   ]
+  },
+  {
+   "id": "caa74b02-d5c1-583c-9f63-9ea2e6e6e20b",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Stolen Breath",
+   "sortName": "stolen breath",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You breathe in, and the target's breath comes with it. The target gains 3d6 Malice with a basic Fortitude save. You gain temporary Hit Points equal to half the Malice it gained, which last for 1 minute.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 living enemy",
+   "defense": {
+    "save": "fort",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "08ab7704-524f-563f-a399-0840cf57167b",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Crow's Feast",
+   "sortName": "crow's feast",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "manipulate",
+    "spirit"
+   ],
+   "description": "Spectral crows drop out of the sky and tear at everything in the area. Each creature in it takes 4d6 spirit damage with a basic Reflex save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "area": "10-foot burst",
+   "defense": {
+    "save": "ref",
+    "basic": true
+   },
+   "damage": [
+    {
+     "formula": "4d6",
+     "type": "spirit"
+    }
+   ],
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The damage increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "53034647-6f9c-51e9-91e6-63c218ce2d29",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Death Rattle",
+   "sortName": "death rattle",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "death"
+   ],
+   "description": "You hurry the target along.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target's dying value increases by 1.\n\n**Failure** The target's dying value increases by 2.\n\n**Critical Failure** The target's dying value increases by 3.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 1,
+   "range": "60 feet",
+   "targets": "1 enemy that has the dying condition",
+   "defense": {
+    "save": "fort",
+    "basic": false
+   },
+   "heightened": []
+  },
+  {
+   "id": "ea65c9de-f276-5b31-89fa-af89bc2275f8",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Web of Spite",
+   "sortName": "web of spite",
+   "level": 3,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "Black threads run from your fingers to every target. Each target gains 5d6 Malice with a basic Will save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "up to 2 enemies",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 2d6."
+    },
+    {
+     "trigger": "4th",
+     "text": "You can target up to 3 enemies."
+    }
+   ]
+  },
+  {
+   "id": "2c1d39c6-5cbd-5cea-bdf7-47acd77a0296",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Nailed Shadow",
+   "sortName": "nailed shadow",
+   "level": 3,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You drive a phantom nail through the target's shadow.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target takes a –10-foot status penalty to its Speeds until the end of its next turn.\n\n**Failure** The target is immobilized until the end of its next turn, or for 1 minute if it's withering. At the end of each of its turns, it can attempt a new Will save to end the effect.\n\n**Critical Failure** As failure, but the target is immobilized for 1 minute even if it isn't withering.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 creature",
+   "defense": {
+    "save": "will",
+    "basic": false
+   },
+   "heightened": []
+  },
+  {
+   "id": "08fff969-cf6d-53f8-be35-ed781f2f191f",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Grave's Refusal",
+   "sortName": "grave's refusal",
+   "level": 3,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "healing"
+   ],
+   "description": "You tell the grave to wait. The target loses the dying condition, doesn't gain the wounded condition or increase its value from this, and regains 1d8 Hit Points.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 1,
+   "range": "60 feet",
+   "targets": "1 dying ally",
+   "defense": null,
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The healing increases by 1d8."
+    }
+   ]
+  },
+  {
+   "id": "ef3f3891-6ed4-50dd-b459-e248b64c88c6",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Slow Death",
+   "sortName": "slow death",
+   "level": 4,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "The curse sits down next to the target and waits. The target gains 4d6 Malice with a basic Will save. On a failure, it also gains 2d6 Malice at the start of each of its turns for the duration (no save). At the end of each of its turns, it attempts a new Will save and ends the spell on a success.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "duration": "1 minute",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The initial Malice increases by 1d6. At 6th, 8th and 10th rank, the Malice each turn also increases by 1d6."
+    }
+   ]
+  },
+  {
+   "id": "ed69dc65-1145-500d-a33f-017a5d6db2b6",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Carrion Wind",
+   "sortName": "carrion wind",
+   "level": 4,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "manipulate",
+    "spirit"
+   ],
+   "description": "A wind that smells of old battlefields blows out from you. Each creature in the area takes 7d6 spirit damage with a basic Fortitude save. On a failure, it's also sickened 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "area": "30-foot cone",
+   "defense": {
+    "save": "fort",
+    "basic": true
+   },
+   "damage": [
+    {
+     "formula": "7d6",
+     "type": "spirit"
+    }
+   ],
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The damage increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "4b4a6c1d-e604-546f-9b11-1f9cfad1ee8c",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Withered Hand",
+   "sortName": "withered hand",
+   "level": 5,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "The target's arm shrivels to bone and leather. It gains 10d6 Malice with a basic Fortitude save. On a failure, it's also enfeebled 2 until the end of your next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 living enemy",
+   "defense": {
+    "save": "fort",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "7733a002-db87-53e5-b601-3cbb8e7bf19e",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Share the Noose",
+   "sortName": "share the noose",
+   "level": 5,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "One rope, two necks. Each target attempts a Will save. The spell has an effect only if at least one of them fails.\n\n**Success** The creature isn't bound.\n\n**Failure** The creature is bound for the duration. Once per round, when the other target gains Malice from your spell or Deepen, the bound creature gains half as much (no save).\n\n**Critical Failure** As failure, and the creature takes a –1 status penalty to saves against your curses for the duration.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "2 enemies within 60 feet of each other",
+   "duration": "1 minute",
+   "defense": {
+    "save": "will",
+    "basic": false
+   },
+   "heightened": []
+  },
+  {
+   "id": "f054d425-be0c-511b-9b1e-604442876c1c",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Unbind the Cursed",
+   "sortName": "unbind the cursed",
+   "level": 5,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "healing",
+    "manipulate"
+   ],
+   "description": "You know every knot, so you know how to undo them. Attempt to counteract one curse affecting the target. If you succeed, the target also regains 5d8 Hit Points, and it's immune to that curse for 24 hours.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "30 feet",
+   "targets": "1 willing creature",
+   "defense": null,
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The healing increases by 1d8."
+    }
+   ]
+  },
+  {
+   "id": "e3008280-5d5d-54d6-8ac2-e576daa07efe",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Hundred Crows",
+   "sortName": "hundred crows",
+   "level": 6,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "manipulate",
+    "spirit"
+   ],
+   "description": "The sky goes black with wings. Each creature in the area takes 11d6 spirit damage with a basic Reflex save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "120 feet",
+   "area": "30-foot burst",
+   "defense": {
+    "save": "ref",
+    "basic": true
+   },
+   "damage": [
+    {
+     "formula": "11d6",
+     "type": "spirit"
+    }
+   ],
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The damage increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "0ae9cfb5-c27a-5198-9217-8bc78e3b4972",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Life for a Life",
+   "sortName": "life for a life",
+   "level": 6,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You open your own palm and name a price. When you Cast this Spell, you can lose up to 30 Hit Points; nothing can reduce or prevent this loss, and you can't pay more than your current Hit Points minus 1. The target gains 10d6 Malice plus the Hit Points you lost, with a basic Will save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "60 feet",
+   "targets": "1 enemy",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 2d6, and the most you can pay increases by 5."
+    }
+   ]
+  },
+  {
+   "id": "0bb3e28c-1cfb-5b8a-8ce2-9b9904c67802",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Many Graves",
+   "sortName": "many graves",
+   "level": 7,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You dig a grave in your mind for each of them. Each target gains 12d6 Malice with a basic Will save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "120 feet",
+   "targets": "any number of enemies you have Malice on",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "0f490573-3bf5-553c-b3a5-44d403bf1e6f",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Death's Favorite",
+   "sortName": "death's favorite",
+   "level": 7,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "manipulate"
+   ],
+   "description": "Death has taken a liking to the target and keeps putting it off. While the spell lasts, the target ignores the wounded and doomed conditions, and the first time it would gain the dying condition, it instead stays at 1 Hit Point and the spell ends. Death effects that kill outright still work.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "30 feet",
+   "targets": "1 willing creature",
+   "duration": "1 minute",
+   "defense": null,
+   "heightened": []
+  },
+  {
+   "id": "b2e4ceb1-a3fd-5bcf-b466-337ddfa88b37",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Black Harvest",
+   "sortName": "black harvest",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "manipulate",
+    "spirit"
+   ],
+   "description": "An unseen scythe sweeps the field. Each creature in the area takes 15d6 spirit damage with a basic Fortitude save.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "500 feet",
+   "area": "40-foot burst",
+   "defense": {
+    "save": "fort",
+    "basic": true
+   },
+   "damage": [
+    {
+     "formula": "15d6",
+     "type": "spirit"
+    }
+   ],
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The damage increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "53a932f8-eecc-5c27-ae99-ad003b58dccf",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Mirror of Spite",
+   "sortName": "mirror of spite",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "Your eyes turn to black glass. Once per round, when an enemy within 60 feet damages you, it gains 7d6 Malice with a basic Will save against your spell DC.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "duration": "1 minute",
+   "defense": null,
+   "heightened": [
+    {
+     "trigger": "+1",
+     "text": "The Malice increases by 1d6."
+    }
+   ]
+  },
+  {
+   "id": "489e86ad-a54e-5838-88a8-11ab82d5ac11",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Struck from the Book",
+   "sortName": "struck from the book",
+   "level": 9,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You cross the target's name out of the world. It gains 21d6 Malice with a basic Will save. On a failure, it also withers for 1 minute.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 2,
+   "range": "120 feet",
+   "targets": "1 enemy",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "10th",
+     "text": "The Malice increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "4f00517a-fee1-5425-9ab9-96d612bf5e53",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Everyone Pays",
+   "sortName": "everyone pays",
+   "level": 9,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "Every grudge you hold comes due. Each enemy in the area that you have Malice on gains 16d6 Malice with a basic Will save. A creature that fails can't regain Hit Points until the end of its next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 3,
+   "area": "60-foot emanation",
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": [
+    {
+     "trigger": "10th",
+     "text": "The Malice increases by 2d6."
+    }
+   ]
+  },
+  {
+   "id": "e0b5cc42-96aa-5fb9-ae43-c3cfde17bc8e",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "Dawn without Curses",
+   "sortName": "dawn without curses",
+   "level": 9,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "healing",
+    "manipulate"
+   ],
+   "description": "For once, you wish everyone well. Each ally in the area regains 10d8 Hit Points, and you attempt to counteract each curse affecting it.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 3,
+   "area": "60-foot emanation",
+   "defense": null,
+   "heightened": []
+  },
+  {
+   "id": "c610c96c-9728-5bb1-9b64-0e797a3bcc98",
+   "origin": "user",
+   "kind": "spell",
+   "game": "pf2e",
+   "name": "The Grave's Due",
+   "sortName": "the grave's due",
+   "level": 10,
+   "rarity": "rare",
+   "traits": [
+    "concentrate",
+    "curse",
+    "manipulate"
+   ],
+   "description": "You read out the names, and the grave answers to each of them. Each target gains 18d6 Malice with a basic Will save and withers for the duration, whatever its result. While the spell lasts, creatures you claim gain 1 more dying, and each time you Sustain the spell, you can Deepen one victim as part of that action, in addition to your normal Deepen.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "spellType": "spell",
+   "traditions": [
+    "occult"
+   ],
+   "cast": 3,
+   "range": "120 feet",
+   "targets": "up to 4 enemies",
+   "duration": "sustained up to 1 minute",
+   "sustained": true,
+   "defense": {
+    "save": "will",
+    "basic": true
+   },
+   "heightened": []
+  },
+  {
+   "id": "913002c0-b110-522f-bb5a-8726bcdc25de",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Closing Fist",
+   "sortName": "closing fist",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "When you Deepen a withering creature, roll d8s instead of d6s.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "8166a9b8-da71-5df3-97b3-2a09db1f4eb0",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Frail",
+   "sortName": "frail",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "A creature withering because of your curse is also clumsy 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "d88d4b08-50d8-53e2-a8f5-b50f015c0db6",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Spiteful Price",
+   "sortName": "spiteful price",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "Once per round, when you Deepen, you can first lose Hit Points equal to your level. If you do, add your level to the Malice before the target attempts its save. Nothing can reduce or prevent this loss, and you can't pay if it would bring you to 0 Hit Points.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "e320f4b5-a22f-5567-b90f-7fc5e575b342",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Curse Reader",
+   "sortName": "curse reader",
+   "level": 1,
+   "rarity": "rare",
+   "traits": [
+    "conduit"
+   ],
+   "description": "You gain a +1 circumstance bonus to checks to Identify Magic on a curse, to Recall Knowledge about curses and cursed creatures, and to counteract curses.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "539c0f9f-6075-5e09-9824-0ba250f5185c",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Deathbound",
+   "sortName": "deathbound",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "When you claim a creature and it gains the dying condition, its dying value is 1 higher. A held creature therefore starts at dying 2, and your curse leaks twice at once.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Closing Fist"
+   ]
+  },
+  {
+   "id": "6303a691-3848-5ba8-a670-b6cb0df3f732",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Dulled Wits",
+   "sortName": "dulled wits",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "A creature withering because of your curse is also stupefied 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Frail"
+   ]
+  },
+  {
+   "id": "d69c2ba7-8b62-555a-b2e6-270c8aa8a3c4",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Shared Pain",
+   "sortName": "shared pain",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "The enemy gains Malice equal to half the damage you took, up to twice your level.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": "reaction",
+   "prerequisites": [
+    "Spiteful Price"
+   ],
+   "trigger": "An enemy within 60 feet damages you"
+  },
+  {
+   "id": "818e5870-f4a7-5df5-93f8-d14ec85b97f0",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Petty Curses",
+   "sortName": "petty curses",
+   "level": 2,
+   "rarity": "rare",
+   "traits": [
+    "conduit"
+   ],
+   "description": "You can spend 10 minutes, or 1 action on a creature that has just been rude to you, to lay a petty curse on a creature you can see: its shoes squeak, its beer goes flat, dogs bark at it, or something similar. The target can resist with a Will save against your spell DC. The curse lasts 24 hours, never causes damage, conditions or penalties, and you can have up to 3 at a time.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "cf841d9a-bd38-502e-a064-0b44e31eba16",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Drag Under",
+   "sortName": "drag under",
+   "level": 4,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "You learn the {{spell: Drag Under}} focus spell.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Closing Fist"
+   ]
+  },
+  {
+   "id": "ba2c13f8-8f20-5b6b-a3e6-5c2f2b101ce6",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Withering Gaze",
+   "sortName": "withering gaze",
+   "level": 4,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "You learn the {{spell: Withering Gaze}} focus spell.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Frail"
+   ]
+  },
+  {
+   "id": "681c6d98-51a5-5f60-b70e-aac90a933a65",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Straw Effigy",
+   "sortName": "straw effigy",
+   "level": 4,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "You learn the {{spell: Straw Effigy}} focus spell.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Spiteful Price"
+   ]
+  },
+  {
+   "id": "b1e04e1e-98c4-50a3-a65d-376de19ce0b6",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Old Wounds",
+   "sortName": "old wounds",
+   "level": 6,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "The first time each encounter a creature starts withering because of your curse, it also becomes wounded 1, unless it's already wounded. Until the end of the encounter, any Hit Points it regains are reduced by half your level.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Deathbound"
+   ]
+  },
+  {
+   "id": "c3a68c30-223f-585b-b402-b2782e660b73",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Creeping Decay",
+   "sortName": "creeping decay",
+   "level": 6,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "A creature withers while its Malice equals or exceeds one quarter of its current Hit Points, instead of half.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Frail"
+   ]
+  },
+  {
+   "id": "5083efbe-de81-5cb5-90cc-c403edef8ef9",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Bitter Blood",
+   "sortName": "bitter blood",
+   "level": 6,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "You can also use Spiteful Price when you Cast a Spell that gives one creature Malice, adding your level to the Malice before the save. You can use Spiteful Price twice per round, but only once on Deepen and once on a spell.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Spiteful Price"
+   ]
+  },
+  {
+   "id": "defd2563-dd5b-56ef-a46a-1ed34738ae52",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Grave Spirit",
+   "sortName": "grave spirit",
+   "level": 6,
+   "rarity": "rare",
+   "traits": [
+    "conduit"
+   ],
+   "description": "When you Cast a Spell from your domain list that deals spirit damage, you can have it deal void damage instead, or the reverse.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "c4701dbe-3612-5d84-8f2a-ef798581c779",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "No Way Back",
+   "sortName": "no way back",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "A creature with your Malice regains only half as many Hit Points from any effect. An effect that would restore Hit Points to a creature you claimed must first counteract your curse (counteract rank half your level, rounded up, against your spell DC), or it does nothing.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Drag Under or Old Wounds"
+   ]
+  },
+  {
+   "id": "da6bde5a-97ab-5500-b47e-da6514d36de3",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Heavy Limbs",
+   "sortName": "heavy limbs",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "A creature withering because of your curse takes a –10-foot status penalty to its Speeds.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Withering Gaze"
+   ]
+  },
+  {
+   "id": "a3cc1c0b-94e1-5ca6-a8f5-8dc3521ad9c9",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Misery Loves Company",
+   "sortName": "misery loves company",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "When you become clumsy, enfeebled, frightened, sickened or stupefied, each creature bound to your {{spell: Straw Effigy}} gains the same condition at the same value until the end of its next turn.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Straw Effigy"
+   ]
+  },
+  {
+   "id": "d78bf95d-a339-5f4b-a40e-70a7864e466c",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Hard to Curse",
+   "sortName": "hard to curse",
+   "level": 8,
+   "rarity": "rare",
+   "traits": [
+    "conduit"
+   ],
+   "description": "You gain a +2 status bonus to saves against curses, which increases to +3 once you have Accursed. Allies within 10 feet of you gain a +1 status bonus to saves against curses.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "7396ee9a-fade-56b0-ad40-424bf46889d2",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Spilled Malice",
+   "sortName": "spilled malice",
+   "level": 10,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "When you claim a creature with more Malice than it had Hit Points, choose one enemy within 30 feet of it. That enemy gains the difference as Malice, up to twice your level.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Deathbound or No Way Back"
+   ]
+  },
+  {
+   "id": "6d1aec77-a35a-52ff-845e-9b86707b75ed",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Sapped Strength",
+   "sortName": "sapped strength",
+   "level": 10,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "A creature withering because of your curse is enfeebled 2 instead of enfeebled 1.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Creeping Decay or Dulled Wits"
+   ]
+  },
+  {
+   "id": "ffff9c4b-bb2d-5d93-ae29-93f150748281",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Paid in Full",
+   "sortName": "paid in full",
+   "level": 10,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "Once per round, when you claim a creature, you regain Hit Points equal to twice your level. You don't regain any from a creature 4 or more levels below you.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Bitter Blood or Shared Pain"
+   ]
+  },
+  {
+   "id": "1a405522-7f60-50e2-8bbe-82bff120d3d6",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Double Grave",
+   "sortName": "double grave",
+   "level": 12,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "Your {{spell: Drag Under}} can target up to 2 enemies.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Drag Under"
+   ]
+  },
+  {
+   "id": "10400ef2-60f9-521e-bba9-10afe2ddb20e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Shared Misery",
+   "sortName": "shared misery",
+   "level": 12,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "Your {{spell: Withering Gaze}} can target up to 2 enemies.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Withering Gaze"
+   ]
+  },
+  {
+   "id": "19193abf-22a5-52fc-b39f-6724d9ce2186",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Twin Effigies",
+   "sortName": "twin effigies",
+   "level": 12,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "Your {{spell: Straw Effigy}} can target up to 2 enemies.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Straw Effigy"
+   ]
+  },
+  {
+   "id": "a6712720-e1ea-57a8-abea-715aae538335",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Break the Curse",
+   "sortName": "break the curse",
+   "level": 12,
+   "rarity": "rare",
+   "traits": [
+    "conduit"
+   ],
+   "description": "You touch a creature and attempt to counteract one curse affecting it (counteract rank half your level, rounded up). If you fail, you can't try again on the same curse until your next daily preparations.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": 2,
+   "prerequisites": [],
+   "frequency": "once per 10 minutes"
+  },
+  {
+   "id": "1b74acd2-cbed-5280-aa7c-5727396ebc3a",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Marked for the Grave",
+   "sortName": "marked for the grave",
+   "level": 14,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "A creature withering because of your curse is doomed 1 while it withers, and it stays doomed 1 if you claim it. This can't raise its doomed value above 1. Together with Deathbound and Old Wounds, a creature you claim usually reaches its maximum dying value and dies at once, and your curse leaks for every point.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Old Wounds"
+   ]
+  },
+  {
+   "id": "3ac5f89e-d98e-5c08-a544-1a43f05b4821",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Brittle",
+   "sortName": "brittle",
+   "level": 14,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "A creature withering because of your curse is off-guard.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Sapped Strength or Heavy Limbs"
+   ]
+  },
+  {
+   "id": "d2fcfac8-a97b-57e6-8219-19009dceb812",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Spite Unspent",
+   "sortName": "spite unspent",
+   "level": 14,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "When you're reduced to 0 Hit Points, each enemy you have Malice on gains Malice equal to three times your level, with a basic Will save against your spell DC.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Paid in Full or Misery Loves Company"
+   ]
+  },
+  {
+   "id": "e1bb471a-2b2c-596c-a695-710a00f8238e",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Open Grave",
+   "sortName": "open grave",
+   "level": 16,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "You learn the {{spell: Open Grave}} focus spell.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Drag Under"
+   ]
+  },
+  {
+   "id": "f25ec03c-b50b-568e-92b1-db813febdf6a",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Autumn of All Things",
+   "sortName": "autumn of all things",
+   "level": 16,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "You learn the {{spell: Autumn of All Things}} focus spell.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Withering Gaze"
+   ]
+  },
+  {
+   "id": "e725cd6a-ec27-5bb8-a4b3-6c3c8502b338",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Scapegoat",
+   "sortName": "scapegoat",
+   "level": 16,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "You learn the {{spell: Scapegoat}} focus spell.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Straw Effigy"
+   ]
+  },
+  {
+   "id": "5a3747e9-d660-5d18-b5d1-3434195155cf",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Husk",
+   "sortName": "husk",
+   "level": 18,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "A creature withering because of your curse is clumsy 2 and stupefied 2 (instead of any lower value from your feats).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Brittle"
+   ]
+  },
+  {
+   "id": "143bd86b-4e89-50ae-9ab1-e8e795801efc",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Name on the List",
+   "sortName": "name on the list",
+   "level": 18,
+   "rarity": "rare",
+   "traits": [
+    "conduit"
+   ],
+   "description": "When you roll initiative, choose one enemy you can see. It gains Malice equal to twice your level, with a basic Will save against your spell DC.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": []
+  },
+  {
+   "id": "a8a61f36-1bec-5629-a960-5cb1365ffecf",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Death Comes When Called",
+   "sortName": "death comes when called",
+   "level": 20,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "threshold"
+   ],
+   "description": "You can cast {{spell: Open Grave}} without spending a Focus Point, even if you haven't learned it. In addition, you now claim a creature when its Malice plus your level equals or exceeds its current Hit Points. This second benefit is always active.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Marked for the Grave or Open Grave"
+   ],
+   "frequency": "once per 10 minutes"
+  },
+  {
+   "id": "4a8c5a2e-d451-5dd5-b300-777d6f44847d",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Living Corpse",
+   "sortName": "living corpse",
+   "level": 20,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "wither"
+   ],
+   "description": "You can cast {{spell: Autumn of All Things}} without spending a Focus Point, even if you haven't learned it. For the rest of the encounter, a creature withering because of your curse is also slowed 1; this effect has the incapacitation trait.",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": null,
+   "prerequisites": [
+    "Husk or Autumn of All Things"
+   ],
+   "frequency": "once per 10 minutes"
+  },
+  {
+   "id": "1a52c3ed-3430-5d14-a678-7a5fac40ebc1",
+   "origin": "user",
+   "kind": "feat",
+   "game": "pf2e",
+   "name": "Till Death Do Us Part",
+   "sortName": "till death do us part",
+   "level": 20,
+   "rarity": "rare",
+   "traits": [
+    "conduit",
+    "grudge"
+   ],
+   "description": "You stay at 1 Hit Point instead. Choose one enemy you have Malice on; it gains Malice equal to the damage you would have taken (no save).",
+   "sourceRefs": [],
+   "publication": {
+    "title": "Homebrew: The Conduit",
+    "remaster": true
+   },
+   "tags": [
+    "homebrew",
+    "conduit",
+    "curse"
+   ],
+   "createdAt": "2026-10-30T12:00:00.000Z",
+   "updatedAt": "2026-10-30T12:00:00.000Z",
+   "category": "class",
+   "cost": "reaction",
+   "prerequisites": [
+    "Spite Unspent or Scapegoat"
+   ],
+   "trigger": "Damage would reduce you to 0 Hit Points",
    "frequency": "once per 10 minutes"
   }
  ]

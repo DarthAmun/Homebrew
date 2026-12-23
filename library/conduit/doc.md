@@ -1,6 +1,6 @@
 ## Overview
 
-The Conduit is a spellcaster bound to one domain of reality, and each domain plays like its own class. This doc holds the shared skeleton and sixteen domains, each fully drafted from level 1 to 20: nine common ones (Water, Fire, Sand, Ice, Gravity, Wood, Lightning, Time and Fate) and seven rare ones (Mimic, Slime, Strings, Ghost, Virus, Stars and Seals).
+The Conduit is a spellcaster bound to one domain of reality, and each domain plays like its own class. This doc holds the shared skeleton and seventeen domains, each fully drafted from level 1 to 20: nine common ones (Water, Fire, Sand, Ice, Gravity, Wood, Lightning, Time and Fate) and eight rare ones (Mimic, Slime, Strings, Ghost, Virus, Stars, Seals and Curse).
 
 ## Concept and design pillars
 
@@ -70,7 +70,7 @@ Proficiency features (magical fortitude, expert spellcaster, reflex expertise, p
 
 Choose the domain you channel. It gives you your spell list, your tradition (used only for items, scrolls and rules that ask for one), your trained skills, your initial focus spell and your domain features. It also decides which tree your domain feats come from. You can't change your domain.
 
-**Rare domains.** Mimic, Slime, Strings, Ghost, Virus, Stars and Seals have the rare trait: take one only with the GM's permission. A rare domain may bend the usual rules (copying enemies, a body that splits apart, strings that steer creatures, a spirit that leaves its body, a sickness that spreads on its own) and asks more of the GM, but it uses the same skeleton, numbers and Domain resonance cap as every other domain. Rare means stranger, never stronger.
+**Rare domains.** Mimic, Slime, Strings, Ghost, Virus, Stars, Seals and Curse have the rare trait: take one only with the GM's permission. A rare domain may bend the usual rules (copying enemies, a body that splits apart, strings that steer creatures, a spirit that leaves its body, a sickness that spreads on its own, a curse that claims a creature’s last Hit Points) and asks more of the GM, but it uses the same skeleton, numbers and Domain resonance cap as every other domain. Rare means stranger, never stronger.
 
 Your initial focus spell gives you a focus pool of 1 Focus Point. Each focus spell you learn later adds 1 Focus Point, up to a maximum of 3. You Refocus by attuning yourself to your domain.
 
@@ -110,6 +110,7 @@ You can regain at most 1 Focus Point this way per round, and only a limited numb
 | Virus | Your strain spreads to an enemy through Spread (not through a spell). |
 | Stars | A constellation you draw affects three or more creatures. |
 | Seals | An enemy sets off one of your seals by its own movement or action (not by Release). |
+| Curse | An enemy starts withering because of its Malice, for the first time this encounter. |
 
 ### Domain features (1st, 3rd, 7th, 9th, 11th, 15th)
 
@@ -125,7 +126,7 @@ You gain a single 10th-rank spell slot and learn your domain's apex spell, which
 
 ### Domains at a glance
 
-Each domain plays like its own class. This table compares all sixteen; each domain's section has the full rules.
+Each domain plays like its own class. This table compares all seventeen; each domain's section has the full rules.
 
 | Domain | Signature resource | Turn rhythm | Main risk | Party role |
 | --- | --- | --- | --- | --- |
@@ -145,6 +146,7 @@ Each domain plays like its own class. This table compares all sixteen; each doma
 | Virus (rare) | A strain that spreads on its own | Infect one enemy, let Spread carry it, Fester the crowd | Spread reaches allies too; undead and constructs are immune | Controller (Plague); debuffer (Fever); striker (Rot) |
 | Stars (rare) | Stars placed on the battlefield | Place stars, then Draw a Constellation every round | Enemies that won't stay between your stars; a slow first round | Area striker (Comet); protector (Zodiac); tactician (Navigator) |
 | Seals (rare) | Seals that wait for enemies | Inscribe on the enemy's path, let them set seals off, Release the rest | Ranged enemies never step on your seals; fights that start in your face | Protector (Ward); area striker (Trap); controller (Lock) |
+| Curse (rare) | Malice on one or two victims | Curse the toughest enemy early, Deepen every round, claim it once your Malice matches its Hit Points | Nothing shows until the end; large groups and enemies that heal | Executioner (Threshold); debuffer (Wither); striker (Grudge) |
 
 ## Water domain
 
@@ -1052,7 +1054,7 @@ A Fate Conduit reads the dice before they're thrown. At the start of every fight
 | Damage | Spirit and mental; each as a bypass for the other (Fateblade) |
 | Strong at | Support, turning key rolls into critical successes or failures, curses, protecting allies from bad luck, punishing enemies that hurt the party |
 | Weak at | Raw damage, terrain, mobility |
-| Not Fate | Time and haste belong to Time. Divination here never reaches beyond the current fight or a short divination; the GM's story stays the GM's |
+| Not Fate | Time and haste belong to Time. Curses that wither and kill belong to Curse; Fate’s curses only bend rolls. Divination here never reaches beyond the current fight or a short divination; the GM's story stays the GM's |
 | Initial focus spell | *read the threads* |
 | Tree branches | Blessing (luck for allies), Doom (curses and bad luck for enemies), Karma (debt and payback for enemies that hurt your party) |
 
@@ -1626,7 +1628,7 @@ A Virus Conduit carries a sickness of its own making. One touch infects an enemy
 | Damage | Void; mental as a bypass (Fever Dream) |
 | Strong at | Packed groups of enemies, damage that grows over a fight, weakening everyone at once |
 | Weak at | Undead and constructs (immune to disease), lone enemies, the first round, protecting your own party from your strain |
-| Not Virus | Poison and toxins belong to Wood; curses that follow the target belong to Fate. Virus is disease: it lives in the body and spreads by contact |
+| Not Virus | Poison and toxins belong to Wood; curses that wither and kill belong to Curse, bad luck to Fate. Virus is disease: it lives in the body and spreads by contact |
 | Initial focus spell | *patient zero* |
 | Tree branches | Plague (spreading), Fever (debilitating stages), Rot (damage) |
 
@@ -1966,6 +1968,127 @@ Same structure as the other domains: three branches and a root. You take 11 node
 | 20 | **Inviolable** (Sanctum or Unbreakable) | **Glyph Master** (Cataclysm Glyph or Rune of Ruin) | **Absolute Seal** (Seal the Gate or Seal of Ages) |  |
 
 Ward is the protector whose seals take the blows meant for allies, Trap is the striker who mines the ground the enemy must cross, and Lock is the controller who shuts away the one ability that would win the fight.
+
+## Curse domain
+
+A Curse Conduit doesn't strike enemies down. It wishes them dead, again and again, until the wish comes true. Your malice settles on a victim like a second shadow and grows while your party fights. When it outweighs what life the victim has left, the curse claims it. You win by picking the right victim early and deciding how it dies.
+
+*Motto: "I'm not going to kill you. I'm only going to wait."*
+
+| Domain detail | Curse |
+| --- | --- |
+| Rarity | Rare: take it only with the GM's permission |
+| Tradition | Occult |
+| Recommended key attribute | Charisma |
+| Trained skills | Intimidation and Occultism |
+| Damage | Malice, which isn't damage at all; spirit for area spells, void as a bypass (Grave Spirit) |
+| Strong at | Single tough enemies, enemies with resistances, finishing what the party has worn down, weakening a victim as it nears death |
+| Weak at | Large groups, fights that end in a round or two, enemies that heal, showing results before the end |
+| Not Curse | Bad luck, misfortune and karma belong to Fate. Sickness that spreads belongs to Virus. Curse is ill will aimed at one or two victims: it withers and it kills, but it never changes a die roll or jumps through a crowd |
+| Initial focus spell | *black mark* |
+| Tree branches | Threshold (the moment of death), Wither (weakening victims), Grudge (paying with your own Hit Points) |
+
+### Malice (1st, signature feature)
+
+Your curses put **Malice** on a creature: a number that shows how much of its life your curse already owns. Say the total out loud when it changes. The GM compares it to the creature's current Hit Points.
+
+- **Gaining Malice.** Only your enemies can have Malice. Malice isn't damage, so resistances, weaknesses and temporary Hit Points don't affect it. When an effect gives Malice with a basic save, the creature gains none on a critical success, half on a success, all of it on a failure and double on a critical failure. Domain potency applies to a spell's initial Malice as if it were damage.
+- **Victims.** You can have Malice on up to 2 enemies at a time. If another enemy would gain Malice from you, choose which victim loses all of its Malice.
+- **Withering.** While a creature's Malice equals or exceeds half its current Hit Points, it's **withering**: it's enfeebled 1. Some effects make a creature wither no matter how much Malice it has.
+- **Claiming.** When a creature's Malice equals or exceeds its current Hit Points, you **claim** it, no matter whose damage or which effect tipped the balance. It drops to 0 Hit Points and loses all its Malice. See Death's door for what happens next.
+- **Ending.** Malice ends when the encounter ends. An effect that counteracts curses can remove all Malice from one creature (your curse's counteract rank is half your level, rounded up). If a party has more than one Curse Conduit, their Malice on a creature adds together, and whoever last added some claims it.
+
+**Death's door.** What claiming does depends on the creature.
+
+- **Creatures that use the dying rules** (the GM decides which, usually named villains and important enemies) gain dying 1, plus their wounded value as normal, and attempt recovery checks as normal.
+- **Ordinary creatures** die, or you can leave them unconscious at 0 Hit Points instead. You can also **hold** one at death's door: it stays unconscious at 0 Hit Points and gains dying 1, plus its wounded value. A held creature doesn't attempt recovery checks. Instead, its dying value increases by 1 at the start of each of your turns until it dies. You can hold one creature at a time, and you can let it go as a free action (it dies, or it loses the dying condition and stays unconscious).
+- **Undead, constructs** and other creatures that are destroyed at 0 Hit Points are destroyed. You can't hold them.
+
+**Leaking.** Whenever a creature you claimed gains dying or its dying value increases, your curse leaks out of it. For each point gained, choose one enemy within 30 feet of it; that enemy gains Malice equal to half your level (minimum 1). A creature 4 or more levels below you doesn't leak.
+
+**Example.** An ogre has 75 Hit Points. The party's fighter brings it down to 40, and your curses have put 20 Malice on it: it's withering. The fighter deals 10 more, leaving 30, and your next curse adds 10 Malice. 30 Malice against 30 Hit Points: the ogre is claimed.
+
+**Deepen** · Domain action · Concentrate, Conduit, Curse
+
+**Frequency** once per round; **Actions** 1 action; **Range** 60 feet; **Targets** 1 enemy with Malice
+
+**Defense** basic Will
+
+You whisper the victim's end a little closer. The target gains 2d6 Malice with a basic Will save against your spell DC. The Malice increases by 1d6 at 3rd level and every 2 levels after that. Deepen isn't a spell, so domain potency doesn't apply to it.
+
+**Resonance trigger.** An enemy starts withering because of its Malice, for the first time this encounter (not because an effect forces it to wither). You regain 1 Focus Point (see Domain resonance).
+
+### Curse domain features
+
+| Level | Feature | Effect |
+| --- | --- | --- |
+| 1 | Malice | Malice, Death's door and Deepen (above); initial focus spell *black mark* |
+| 3 | Shadow of Malice | You always know the direction and distance to each of your victims, and whether it's withering. Your victims can't be concealed or hidden from you while they're within 60 feet. |
+| 7 | Third Victim | You can have Malice on up to 3 enemies. |
+| 9 | Accursed | You gain void resistance equal to half your level and a +2 status bonus to saves against curses. |
+| 11 | Patient Hatred | You can Deepen twice per round, each time on a different target. |
+| 15 | Fourth Victim | You can have Malice on up to 4 enemies and hold up to 2 creatures at death's door. |
+| 19 | Domain apex | 10th-rank slot; you learn *the grave's due*. |
+
+## Curse spell list
+
+5 official spells and 28 homebrew spells cover every rank, cantrips to 10, with 3 spells per rank from rank 1 to 9. Spells that say "Malice" build your curse as described under Malice. The area spells deal real damage instead, so a Curse Conduit isn't helpless against a crowd.
+
+| Rank | Spell | Source | Role |
+| --- | --- | --- | --- |
+| Cantrip | *whispered curse* | Homebrew | Single-target Malice |
+| Cantrip | *grave dust* | Homebrew | Small area spirit damage |
+| Cantrip | *heavy shadow* | Homebrew | Slow a creature's steps |
+| Cantrip | *sense malice* | Homebrew | Utility: find curses and ill will |
+| Cantrip | *sour the milk* | Homebrew | Utility: spoil food, wilt plants |
+| 1 | [*enfeeble*](https://2e.aonprd.com/Spells.aspx?ID=1513) | Player Core | Weaken a foe's body |
+| 1 | *hateful word* | Homebrew | Single-target Malice |
+| 1 | *knotted charm* | Homebrew | An ally's attacker gains Malice |
+| 2 | *stolen breath* | Homebrew | Malice, and temporary Hit Points for you |
+| 2 | *crow's feast* | Homebrew | Area spirit damage |
+| 2 | *death rattle* | Homebrew | Push a dying creature closer to death |
+| 3 | *web of spite* | Homebrew | Malice on several victims |
+| 3 | *nailed shadow* | Homebrew | Pin a creature in place |
+| 3 | *grave's refusal* | Homebrew | Pull an ally back from dying |
+| 4 | [*outcast's curse*](https://2e.aonprd.com/Spells.aspx?ID=1620) | Player Core | Make a creature hated wherever it goes |
+| 4 | *slow death* | Homebrew | Malice that grows every round |
+| 4 | *carrion wind* | Homebrew | Cone spirit damage |
+| 5 | *withered hand* | Homebrew | Heavy single-target Malice, enfeebled |
+| 5 | *share the noose* | Homebrew | Two enemies share one curse |
+| 5 | *unbind the cursed* | Homebrew | Break curses on an ally |
+| 6 | [*cursed metamorphosis*](https://2e.aonprd.com/Spells.aspx?ID=1479) | Player Core | Turn a foe into a harmless animal (incapacitation) |
+| 6 | *hundred crows* | Homebrew | Big area spirit damage |
+| 6 | *life for a life* | Homebrew | Pay Hit Points for a huge curse |
+| 7 | [*execute*](https://2e.aonprd.com/Spells.aspx?ID=1519) | Player Core | Heavy void damage, kills outright at 0 Hit Points |
+| 7 | *many graves* | Homebrew | Heavy Malice on all your victims |
+| 7 | *death's favorite* | Homebrew | An ally refuses to fall |
+| 8 | [*canticle of everlasting grief*](https://2e.aonprd.com/Spells.aspx?ID=1459) | Player Core | Fear and grief that strip a foe's bonuses |
+| 8 | *black harvest* | Homebrew | Huge area spirit damage |
+| 8 | *mirror of spite* | Homebrew | Whoever hurts you is cursed |
+| 9 | *struck from the book* | Homebrew | The biggest single-target Malice |
+| 9 | *everyone pays* | Homebrew | Malice on every victim around you, and it can't be healed away |
+| 9 | *dawn without curses* | Homebrew | Mass curse removal and healing |
+| 10 | *the grave's due* | Homebrew apex | Every victim is called to the grave at once |
+
+## Curse domain tree
+
+Same structure as the other domains: three branches and a root. You take 11 nodes between levels 1 and 20, and all 37 nodes are written in full in the appendix.
+
+| Level | Threshold (dying) | Wither (weakening) | Grudge (paying in blood) | Root (any Curse Conduit) |
+| --- | --- | --- | --- | --- |
+| 1 | **Closing Fist**: Deepen hits withering victims harder | **Frail**: withering victims are also clumsy | **Spiteful Price**: pay Hit Points to deepen a curse | **Curse Reader**: better at finding and breaking curses |
+| 2 | **Deathbound** (Closing Fist): claimed creatures start at a higher dying value | **Dulled Wits** (Frail): withering victims are also stupefied | **Shared Pain** (Spiteful Price): whoever hurts you gains Malice | **Petty Curses**: small harmless curses that last a day |
+| 4 | **Drag Under** (Closing Fist): finishing focus spell | **Withering Gaze** (Frail): focus spell that forces withering | **Straw Effigy** (Spiteful Price): focus spell that ties a victim to your pain |  |
+| 6 | **Old Wounds** (Deathbound): withering victims become wounded | **Creeping Decay** (Frail): withering starts sooner | **Bitter Blood** (Spiteful Price): pay for your spells too | **Grave Spirit**: void instead of spirit, or the reverse |
+| 8 | **No Way Back** (Drag Under or Old Wounds): victims heal badly | **Heavy Limbs** (Withering Gaze): withering victims are slower | **Misery Loves Company** (Straw Effigy): your victim shares your conditions | **Hard to Curse**: better saves against curses, for allies too |
+| 10 | **Spilled Malice** (Deathbound or No Way Back): spare Malice finds a new victim | **Sapped Strength** (Creeping Decay or Dulled Wits): withering victims are more enfeebled | **Paid in Full** (Bitter Blood or Shared Pain): claiming a victim heals you |  |
+| 12 | **Double Grave** (Drag Under): *drag under* on two victims | **Shared Misery** (Withering Gaze): *withering gaze* on two creatures | **Twin Effigies** (Straw Effigy): *straw effigy* on two creatures | **Break the Curse**: end a curse with a touch |
+| 14 | **Marked for the Grave** (Old Wounds): withering victims are doomed | **Brittle** (Sapped Strength or Heavy Limbs): withering victims are off-guard | **Spite Unspent** (Paid in Full or Misery Loves Company): falling curses all your victims |  |
+| 16 | **Open Grave** (Drag Under): mass-Malice focus spell | **Autumn of All Things** (Withering Gaze): mass-withering focus spell | **Scapegoat** (Straw Effigy): focus spell that passes your wounds on |  |
+| 18 |  | **Husk** (Brittle): withering takes body and mind |  | **Name on the List**: start each fight with a victim |
+| 20 | **Death Comes When Called** (Marked for the Grave or Open Grave) | **Living Corpse** (Husk or Autumn of All Things) | **Till Death Do Us Part** (Spite Unspent or Scapegoat) |  |
+
+Threshold is the executioner who decides when and how victims die, Wither is the debuffer who makes a dying enemy useless long before it falls, and Grudge is the striker who trades its own blood for faster curses.
 
 ## Appendix: Water stat blocks
 
@@ -11865,6 +11988,638 @@ You can cast *cataclysm glyph* without spending a Focus Point, and Release has n
 
 You can cast *seal the gate* without spending a Focus Point. A target that fails its save suffers the critical failure effect instead.
 
+## Appendix: Curse stat blocks
+
+Full stat blocks in table order: focus spells, homebrew spells by rank, then tree feats by level. Malice, withering, claiming, holding and leaking are defined under Malice (1st). "Victims" are enemies you have Malice on, and your limit on victims applies to every spell and feat here.
+
+### Focus spells
+
+**Black Mark** · Focus 1 · Concentrate, Conduit, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy
+
+**Defense** basic Will
+
+A dark stain spreads under the target's skin. The target gains 2d6 Malice with a basic Will save. On a failure, it also withers until the end of its next turn.
+
+**Heightened (+1)** The Malice increases by 1d6.
+
+**Drag Under** · Focus 2 · Concentrate, Conduit, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy
+
+**Defense** basic Will
+
+Cold hands reach up for the target. It gains 3d6 Malice with a basic Will save. If this claims the target, increase its dying value by 1 if it has one.
+
+**Heightened (+1)** The Malice increases by 1d6.
+
+**Withering Gaze** · Focus 2 · Concentrate, Conduit, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy
+
+**Defense** Will
+
+You look at the target and see the corpse it will be.
+
+**Critical Success** The target is unaffected.
+
+**Success** The target withers until the end of its next turn.
+
+**Failure** The target withers for 1 minute.
+
+**Critical Failure** As failure, and the target is slowed 1 until the end of its next turn.
+
+**Straw Effigy** · Focus 2 · Concentrate, Conduit, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy; **Duration** 1 minute
+
+**Defense** basic Will
+
+You twist straw into the target's shape and hold it against your heart. The target gains 2d6 Malice with a basic Will save. On a failure, it's also bound to the effigy for the duration. The first time each round you lose Hit Points, a bound target gains that much Malice, up to your level.
+
+**Heightened (+1)** The initial Malice increases by 1d6.
+
+**Open Grave** · Focus 8 · Concentrate, Conduit, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 120 feet; **Targets** any number of enemies you have Malice on
+
+**Defense** basic Will
+
+The ground remembers that it's owed. Each target gains 8d6 Malice with a basic Will save.
+
+**Heightened (+1)** The Malice increases by 1d6.
+
+**Autumn of All Things** · Focus 8 · Concentrate, Conduit, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 120 feet; **Area** 30-foot burst
+
+**Defense** Will
+
+Color drains out of the area like leaves in autumn. Each enemy in it attempts a Will save, whether it has Malice or not.
+
+**Critical Success** The creature is unaffected.
+
+**Success** The creature withers until the end of its next turn.
+
+**Failure** The creature withers for 1 minute.
+
+**Critical Failure** As failure, and the creature is slowed 1 until the end of its next turn.
+
+**Scapegoat** · Focus 8 · Concentrate, Conduit, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy; **Duration** varies
+
+**Defense** Will
+
+You name the one who will suffer in your place. While the target is your scapegoat, you gain resistance 10 to all damage, and the first time each round this resistance reduces damage, the target gains Malice equal to the amount prevented.
+
+**Critical Success** The target is unaffected.
+
+**Success** The target is your scapegoat until the start of your next turn.
+
+**Failure** The target is your scapegoat for 1 minute.
+
+**Critical Failure** As failure, and the target gains twice the amount prevented.
+
+**Heightened (10th)** The resistance is 12.
+
+### Cantrips
+
+**Whispered Curse** · Cantrip 1 · Cantrip, Concentrate, Curse
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy
+
+**Defense** basic Will
+
+You say something under your breath, and the target hears it anyway. It gains 2d4 Malice with a basic Will save.
+
+**Heightened (+1)** The Malice increases by 1d4.
+
+**Grave Dust** · Cantrip 1 · Cantrip, Concentrate, Manipulate, Spirit
+
+**Actions** 2 actions; **Range** 30 feet; **Area** 5-foot burst
+
+**Defense** basic Fortitude; **Damage** 2d4 spirit
+
+You blow a handful of cold dust over the area. Each creature in it takes 2d4 spirit damage with a basic Fortitude save.
+
+**Heightened (+1)** The damage increases by 1d4.
+
+**Heavy Shadow** · Cantrip 1 · Cantrip, Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 30 feet; **Targets** 1 creature
+
+**Defense** Will
+
+The target's shadow drags behind it like a wet cloak.
+
+**Critical Success** The target is unaffected.
+
+**Success** The target takes a –5-foot status penalty to its Speeds until the start of your next turn.
+
+**Failure** The target takes a –10-foot status penalty to its Speeds and can't Step until the start of your next turn.
+
+**Critical Failure** As failure, but the penalty is –15 feet.
+
+**Sense Malice** · Cantrip 1 · Cantrip, Concentrate, Detection
+
+**Actions** 2 actions; **Area** 30-foot emanation
+
+You listen for ill will. You learn whether there are any curses or cursed creatures and objects in the area, and where the strongest one is. You don't learn what the curse does.
+
+**Sour the Milk** · Cantrip 1 · Cantrip, Concentrate, Manipulate
+
+**Actions** 2 actions; **Range** 30 feet; **Targets** up to 1 cubic foot of food, drink or non-magical plants
+
+The target spoils, curdles or wilts at once. It's no longer fit to eat, but it isn't poisonous.
+
+### Rank 1
+
+**Hateful Word** · Spell 1 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy
+
+**Defense** basic Will
+
+You speak one word that means the target's death. It gains 2d6 Malice with a basic Will save. On a critical failure, it's also frightened 1.
+
+**Heightened (+1)** The Malice increases by 2d6.
+
+**Knotted Charm** · Spell 1 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** touch; **Targets** 1 willing creature; **Duration** 10 minutes
+
+You tie a knot of hair and thread around the target's wrist. The target gains a +1 status bonus to saves against curses. The first time an enemy damages the target, the knot snaps: that enemy gains 2d6 Malice with a basic Will save against your spell DC, and the spell ends.
+
+**Heightened (+1)** The Malice increases by 1d6.
+
+### Rank 2
+
+**Stolen Breath** · Spell 2 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 living enemy
+
+**Defense** basic Fortitude
+
+You breathe in, and the target's breath comes with it. The target gains 3d6 Malice with a basic Fortitude save. You gain temporary Hit Points equal to half the Malice it gained, which last for 1 minute.
+
+**Heightened (+1)** The Malice increases by 2d6.
+
+**Crow's Feast** · Spell 2 · Concentrate, Manipulate, Spirit
+
+**Actions** 2 actions; **Range** 60 feet; **Area** 10-foot burst
+
+**Defense** basic Reflex; **Damage** 4d6 spirit
+
+Spectral crows drop out of the sky and tear at everything in the area. Each creature in it takes 4d6 spirit damage with a basic Reflex save.
+
+**Heightened (+1)** The damage increases by 2d6.
+
+**Death Rattle** · Spell 2 · Concentrate, Curse, Death
+
+**Actions** 1 action; **Range** 60 feet; **Targets** 1 enemy that has the dying condition
+
+**Defense** Fortitude
+
+You hurry the target along.
+
+**Critical Success** The target is unaffected.
+
+**Success** The target's dying value increases by 1.
+
+**Failure** The target's dying value increases by 2.
+
+**Critical Failure** The target's dying value increases by 3.
+
+### Rank 3
+
+**Web of Spite** · Spell 3 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** up to 2 enemies
+
+**Defense** basic Will
+
+Black threads run from your fingers to every target. Each target gains 5d6 Malice with a basic Will save.
+
+**Heightened (+1)** The Malice increases by 2d6.
+
+**Heightened (4th)** You can target up to 3 enemies.
+
+**Nailed Shadow** · Spell 3 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 creature
+
+**Defense** Will
+
+You drive a phantom nail through the target's shadow.
+
+**Critical Success** The target is unaffected.
+
+**Success** The target takes a –10-foot status penalty to its Speeds until the end of its next turn.
+
+**Failure** The target is immobilized until the end of its next turn, or for 1 minute if it's withering. At the end of each of its turns, it can attempt a new Will save to end the effect.
+
+**Critical Failure** As failure, but the target is immobilized for 1 minute even if it isn't withering.
+
+**Grave's Refusal** · Spell 3 · Concentrate, Healing
+
+**Actions** 1 action; **Range** 60 feet; **Targets** 1 dying ally
+
+You tell the grave to wait. The target loses the dying condition, doesn't gain the wounded condition or increase its value from this, and regains 1d8 Hit Points.
+
+**Heightened (+1)** The healing increases by 1d8.
+
+### Rank 4
+
+**Slow Death** · Spell 4 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy; **Duration** 1 minute
+
+**Defense** basic Will
+
+The curse sits down next to the target and waits. The target gains 4d6 Malice with a basic Will save. On a failure, it also gains 2d6 Malice at the start of each of its turns for the duration (no save). At the end of each of its turns, it attempts a new Will save and ends the spell on a success.
+
+**Heightened (+1)** The initial Malice increases by 1d6. At 6th, 8th and 10th rank, the Malice each turn also increases by 1d6.
+
+**Carrion Wind** · Spell 4 · Concentrate, Manipulate, Spirit
+
+**Actions** 2 actions; **Area** 30-foot cone
+
+**Defense** basic Fortitude; **Damage** 7d6 spirit
+
+A wind that smells of old battlefields blows out from you. Each creature in the area takes 7d6 spirit damage with a basic Fortitude save. On a failure, it's also sickened 1.
+
+**Heightened (+1)** The damage increases by 2d6.
+
+### Rank 5
+
+**Withered Hand** · Spell 5 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 living enemy
+
+**Defense** basic Fortitude
+
+The target's arm shrivels to bone and leather. It gains 10d6 Malice with a basic Fortitude save. On a failure, it's also enfeebled 2 until the end of your next turn.
+
+**Heightened (+1)** The Malice increases by 2d6.
+
+**Share the Noose** · Spell 5 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 2 enemies within 60 feet of each other; **Duration** 1 minute
+
+**Defense** Will
+
+One rope, two necks. Each target attempts a Will save. The spell has an effect only if at least one of them fails.
+
+**Success** The creature isn't bound.
+
+**Failure** The creature is bound for the duration. Once per round, when the other target gains Malice from your spell or Deepen, the bound creature gains half as much (no save).
+
+**Critical Failure** As failure, and the creature takes a –1 status penalty to saves against your curses for the duration.
+
+**Unbind the Cursed** · Spell 5 · Concentrate, Healing, Manipulate
+
+**Actions** 2 actions; **Range** 30 feet; **Targets** 1 willing creature
+
+You know every knot, so you know how to undo them. Attempt to counteract one curse affecting the target. If you succeed, the target also regains 5d8 Hit Points, and it's immune to that curse for 24 hours.
+
+**Heightened (+1)** The healing increases by 1d8.
+
+### Rank 6
+
+**Hundred Crows** · Spell 6 · Concentrate, Manipulate, Spirit
+
+**Actions** 2 actions; **Range** 120 feet; **Area** 30-foot burst
+
+**Defense** basic Reflex; **Damage** 11d6 spirit
+
+The sky goes black with wings. Each creature in the area takes 11d6 spirit damage with a basic Reflex save.
+
+**Heightened (+1)** The damage increases by 2d6.
+
+**Life for a Life** · Spell 6 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 60 feet; **Targets** 1 enemy
+
+**Defense** basic Will
+
+You open your own palm and name a price. When you Cast this Spell, you can lose up to 30 Hit Points; nothing can reduce or prevent this loss, and you can't pay more than your current Hit Points minus 1. The target gains 10d6 Malice plus the Hit Points you lost, with a basic Will save.
+
+**Heightened (+1)** The Malice increases by 2d6, and the most you can pay increases by 5.
+
+### Rank 7
+
+**Many Graves** · Spell 7 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 120 feet; **Targets** any number of enemies you have Malice on
+
+**Defense** basic Will
+
+You dig a grave in your mind for each of them. Each target gains 12d6 Malice with a basic Will save.
+
+**Heightened (+1)** The Malice increases by 2d6.
+
+**Death's Favorite** · Spell 7 · Concentrate, Manipulate
+
+**Actions** 2 actions; **Range** 30 feet; **Targets** 1 willing creature; **Duration** 1 minute
+
+Death has taken a liking to the target and keeps putting it off. While the spell lasts, the target ignores the wounded and doomed conditions, and the first time it would gain the dying condition, it instead stays at 1 Hit Point and the spell ends. Death effects that kill outright still work.
+
+### Rank 8
+
+**Black Harvest** · Spell 8 · Concentrate, Manipulate, Spirit
+
+**Actions** 2 actions; **Range** 500 feet; **Area** 40-foot burst
+
+**Defense** basic Fortitude; **Damage** 15d6 spirit
+
+An unseen scythe sweeps the field. Each creature in the area takes 15d6 spirit damage with a basic Fortitude save.
+
+**Heightened (+1)** The damage increases by 2d6.
+
+**Mirror of Spite** · Spell 8 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Duration** 1 minute
+
+Your eyes turn to black glass. Once per round, when an enemy within 60 feet damages you, it gains 7d6 Malice with a basic Will save against your spell DC.
+
+**Heightened (+1)** The Malice increases by 1d6.
+
+### Rank 9
+
+**Struck from the Book** · Spell 9 · Concentrate, Curse, Manipulate
+
+**Actions** 2 actions; **Range** 120 feet; **Targets** 1 enemy
+
+**Defense** basic Will
+
+You cross the target's name out of the world. It gains 21d6 Malice with a basic Will save. On a failure, it also withers for 1 minute.
+
+**Heightened (10th)** The Malice increases by 2d6.
+
+**Everyone Pays** · Spell 9 · Concentrate, Curse, Manipulate
+
+**Actions** 3 actions; **Area** 60-foot emanation
+
+**Defense** basic Will
+
+Every grudge you hold comes due. Each enemy in the area that you have Malice on gains 16d6 Malice with a basic Will save. A creature that fails can't regain Hit Points until the end of its next turn.
+
+**Heightened (10th)** The Malice increases by 2d6.
+
+**Dawn without Curses** · Spell 9 · Concentrate, Healing, Manipulate
+
+**Actions** 3 actions; **Area** 60-foot emanation
+
+For once, you wish everyone well. Each ally in the area regains 10d8 Hit Points, and you attempt to counteract each curse affecting it.
+
+### Rank 10 (domain apex)
+
+**The Grave's Due** · Spell 10 · Concentrate, Curse, Manipulate
+
+**Actions** 3 actions; **Range** 120 feet; **Targets** up to 4 enemies; **Duration** sustained up to 1 minute
+
+**Defense** basic Will
+
+You read out the names, and the grave answers to each of them. Each target gains 18d6 Malice with a basic Will save and withers for the duration, whatever its result. While the spell lasts, creatures you claim gain 1 more dying, and each time you Sustain the spell, you can Deepen one victim as part of that action, in addition to your normal Deepen.
+
+### Tree feats, level 1
+
+**Closing Fist** · Feat 1 · Conduit, Threshold
+
+When you Deepen a withering creature, roll d8s instead of d6s.
+
+**Frail** · Feat 1 · Conduit, Wither
+
+A creature withering because of your curse is also clumsy 1.
+
+**Spiteful Price** · Feat 1 · Conduit, Grudge
+
+Once per round, when you Deepen, you can first lose Hit Points equal to your level. If you do, add your level to the Malice before the target attempts its save. Nothing can reduce or prevent this loss, and you can't pay if it would bring you to 0 Hit Points.
+
+**Curse Reader** · Feat 1 · Conduit
+
+You gain a +1 circumstance bonus to checks to Identify Magic on a curse, to Recall Knowledge about curses and cursed creatures, and to counteract curses.
+
+### Tree feats, level 2
+
+**Deathbound** · Feat 2 · Conduit, Threshold
+
+**Prerequisites** Closing Fist
+
+When you claim a creature and it gains the dying condition, its dying value is 1 higher. A held creature therefore starts at dying 2, and your curse leaks twice at once.
+
+**Dulled Wits** · Feat 2 · Conduit, Wither
+
+**Prerequisites** Frail
+
+A creature withering because of your curse is also stupefied 1.
+
+**Shared Pain** · Feat 2 · Conduit, Grudge
+
+**Prerequisites** Spiteful Price
+
+**Trigger** An enemy within 60 feet damages you; **Actions** Reaction
+
+The enemy gains Malice equal to half the damage you took, up to twice your level.
+
+**Petty Curses** · Feat 2 · Conduit
+
+You can spend 10 minutes, or 1 action on a creature that has just been rude to you, to lay a petty curse on a creature you can see: its shoes squeak, its beer goes flat, dogs bark at it, or something similar. The target can resist with a Will save against your spell DC. The curse lasts 24 hours, never causes damage, conditions or penalties, and you can have up to 3 at a time.
+
+### Tree feats, level 4
+
+**Drag Under** · Feat 4 · Conduit, Threshold
+
+**Prerequisites** Closing Fist
+
+You learn the *drag under* focus spell.
+
+**Withering Gaze** · Feat 4 · Conduit, Wither
+
+**Prerequisites** Frail
+
+You learn the *withering gaze* focus spell.
+
+**Straw Effigy** · Feat 4 · Conduit, Grudge
+
+**Prerequisites** Spiteful Price
+
+You learn the *straw effigy* focus spell.
+
+### Tree feats, level 6
+
+**Old Wounds** · Feat 6 · Conduit, Threshold
+
+**Prerequisites** Deathbound
+
+The first time each encounter a creature starts withering because of your curse, it also becomes wounded 1, unless it's already wounded. Until the end of the encounter, any Hit Points it regains are reduced by half your level.
+
+**Creeping Decay** · Feat 6 · Conduit, Wither
+
+**Prerequisites** Frail
+
+A creature withers while its Malice equals or exceeds one quarter of its current Hit Points, instead of half.
+
+**Bitter Blood** · Feat 6 · Conduit, Grudge
+
+**Prerequisites** Spiteful Price
+
+You can also use Spiteful Price when you Cast a Spell that gives one creature Malice, adding your level to the Malice before the save. You can use Spiteful Price twice per round, but only once on Deepen and once on a spell.
+
+**Grave Spirit** · Feat 6 · Conduit
+
+When you Cast a Spell from your domain list that deals spirit damage, you can have it deal void damage instead, or the reverse.
+
+### Tree feats, level 8
+
+**No Way Back** · Feat 8 · Conduit, Threshold
+
+**Prerequisites** Drag Under or Old Wounds
+
+A creature with your Malice regains only half as many Hit Points from any effect. An effect that would restore Hit Points to a creature you claimed must first counteract your curse (counteract rank half your level, rounded up, against your spell DC), or it does nothing.
+
+**Heavy Limbs** · Feat 8 · Conduit, Wither
+
+**Prerequisites** Withering Gaze
+
+A creature withering because of your curse takes a –10-foot status penalty to its Speeds.
+
+**Misery Loves Company** · Feat 8 · Conduit, Grudge
+
+**Prerequisites** Straw Effigy
+
+When you become clumsy, enfeebled, frightened, sickened or stupefied, each creature bound to your *straw effigy* gains the same condition at the same value until the end of its next turn.
+
+**Hard to Curse** · Feat 8 · Conduit
+
+You gain a +2 status bonus to saves against curses, which increases to +3 once you have Accursed. Allies within 10 feet of you gain a +1 status bonus to saves against curses.
+
+### Tree feats, level 10
+
+**Spilled Malice** · Feat 10 · Conduit, Threshold
+
+**Prerequisites** Deathbound or No Way Back
+
+When you claim a creature with more Malice than it had Hit Points, choose one enemy within 30 feet of it. That enemy gains the difference as Malice, up to twice your level.
+
+**Sapped Strength** · Feat 10 · Conduit, Wither
+
+**Prerequisites** Creeping Decay or Dulled Wits
+
+A creature withering because of your curse is enfeebled 2 instead of enfeebled 1.
+
+**Paid in Full** · Feat 10 · Conduit, Grudge
+
+**Prerequisites** Bitter Blood or Shared Pain
+
+Once per round, when you claim a creature, you regain Hit Points equal to twice your level. You don't regain any from a creature 4 or more levels below you.
+
+### Tree feats, level 12
+
+**Double Grave** · Feat 12 · Conduit, Threshold
+
+**Prerequisites** Drag Under
+
+Your *drag under* can target up to 2 enemies.
+
+**Shared Misery** · Feat 12 · Conduit, Wither
+
+**Prerequisites** Withering Gaze
+
+Your *withering gaze* can target up to 2 enemies.
+
+**Twin Effigies** · Feat 12 · Conduit, Grudge
+
+**Prerequisites** Straw Effigy
+
+Your *straw effigy* can target up to 2 enemies.
+
+**Break the Curse** · Feat 12 · Conduit
+
+**Frequency** once per 10 minutes; **Actions** 2 actions
+
+You touch a creature and attempt to counteract one curse affecting it (counteract rank half your level, rounded up). If you fail, you can't try again on the same curse until your next daily preparations.
+
+### Tree feats, level 14
+
+**Marked for the Grave** · Feat 14 · Conduit, Threshold
+
+**Prerequisites** Old Wounds
+
+A creature withering because of your curse is doomed 1 while it withers, and it stays doomed 1 if you claim it. This can't raise its doomed value above 1. Together with Deathbound and Old Wounds, a creature you claim usually reaches its maximum dying value and dies at once, and your curse leaks for every point.
+
+**Brittle** · Feat 14 · Conduit, Wither
+
+**Prerequisites** Sapped Strength or Heavy Limbs
+
+A creature withering because of your curse is off-guard.
+
+**Spite Unspent** · Feat 14 · Conduit, Grudge
+
+**Prerequisites** Paid in Full or Misery Loves Company
+
+When you're reduced to 0 Hit Points, each enemy you have Malice on gains Malice equal to three times your level, with a basic Will save against your spell DC.
+
+### Tree feats, level 16
+
+**Open Grave** · Feat 16 · Conduit, Threshold
+
+**Prerequisites** Drag Under
+
+You learn the *open grave* focus spell.
+
+**Autumn of All Things** · Feat 16 · Conduit, Wither
+
+**Prerequisites** Withering Gaze
+
+You learn the *autumn of all things* focus spell.
+
+**Scapegoat** · Feat 16 · Conduit, Grudge
+
+**Prerequisites** Straw Effigy
+
+You learn the *scapegoat* focus spell.
+
+### Tree feats, level 18
+
+**Husk** · Feat 18 · Conduit, Wither
+
+**Prerequisites** Brittle
+
+A creature withering because of your curse is clumsy 2 and stupefied 2 (instead of any lower value from your feats).
+
+**Name on the List** · Feat 18 · Conduit
+
+When you roll initiative, choose one enemy you can see. It gains Malice equal to twice your level, with a basic Will save against your spell DC.
+
+### Tree feats, level 20 (capstones)
+
+**Death Comes When Called** · Feat 20 · Conduit, Threshold
+
+**Prerequisites** Marked for the Grave or Open Grave
+
+**Frequency** once per 10 minutes
+
+You can cast *open grave* without spending a Focus Point, even if you haven't learned it. In addition, you now claim a creature when its Malice plus your level equals or exceeds its current Hit Points. This second benefit is always active.
+
+**Living Corpse** · Feat 20 · Conduit, Wither
+
+**Prerequisites** Husk or Autumn of All Things
+
+**Frequency** once per 10 minutes
+
+You can cast *autumn of all things* without spending a Focus Point, even if you haven't learned it. For the rest of the encounter, a creature withering because of your curse is also slowed 1; this effect has the incapacitation trait.
+
+**Till Death Do Us Part** · Feat 20 · Conduit, Grudge
+
+**Prerequisites** Spite Unspent or Scapegoat
+
+**Frequency** once per 10 minutes; **Trigger** Damage would reduce you to 0 Hit Points; **Actions** Reaction
+
+You stay at 1 Hit Point instead. Choose one enemy you have Malice on; it gains Malice equal to the damage you would have taken (no save).
+
 ## Sources
 
 - [Sorcerer (Player Core 2)](https://2e.aonprd.com/Classes.aspx?ID=62): hit points, proficiencies, spell slots, sorcerous potency, signature spells, bloodline paragon.
@@ -11890,3 +12645,5 @@ You can cast *seal the gate* without spending a Focus Point. A target that fails
 * Virus spells: [*fungal infestation*](https://2e.aonprd.com/Spells.aspx?ID=1993), [*sudden blight*](https://2e.aonprd.com/Spells.aspx?ID=2033), [*vomit swarm*](https://2e.aonprd.com/Spells.aspx?ID=2041), [*toxic cloud*](https://2e.aonprd.com/Spells.aspx?ID=1722), [*spiritual epidemic*](https://2e.aonprd.com/Spells.aspx?ID=2030).
 * Stars spells: [*light*](https://2e.aonprd.com/Spells.aspx?ID=1585), [*teleport*](https://2e.aonprd.com/Spells.aspx?ID=1720), [*collective transposition*](https://2e.aonprd.com/Spells.aspx?ID=1978), [*interplanar teleport*](https://2e.aonprd.com/Spells.aspx?ID=1576), [*falling stars*](https://2e.aonprd.com/Spells.aspx?ID=1521).
 * Seals spells: [*sigil*](https://2e.aonprd.com/Spells.aspx?ID=1673), [*lock*](https://2e.aonprd.com/Spells.aspx?ID=1589), [*dispel magic*](https://2e.aonprd.com/Spells.aspx?ID=78), [*banishment*](https://2e.aonprd.com/Spells.aspx?ID=1448), [*repulsion*](https://2e.aonprd.com/Spells.aspx?ID=1650); benchmark [*silence*](https://2e.aonprd.com/Spells.aspx?ID=1674).
+
+- Curse spells: [*enfeeble*](https://2e.aonprd.com/Spells.aspx?ID=1513), [*outcast's curse*](https://2e.aonprd.com/Spells.aspx?ID=1620), [*cursed metamorphosis*](https://2e.aonprd.com/Spells.aspx?ID=1479), [*execute*](https://2e.aonprd.com/Spells.aspx?ID=1519), [*canticle of everlasting grief*](https://2e.aonprd.com/Spells.aspx?ID=1459); benchmark [*thunderstrike*](https://2e.aonprd.com/Spells.aspx?ID=1721); rules [dying, wounded and doomed](https://2e.aonprd.com/Conditions.aspx), [knocked out and dying](https://2e.aonprd.com/Rules.aspx?ID=2324).
