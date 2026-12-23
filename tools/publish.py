@@ -96,6 +96,25 @@ def is_cutout(p):
     return 'A' in im.getbands() and im.getchannel('A').getextrema()[0] < 250
 
 
+def find_trees(h):
+    """Chapters with a feat tree (Level | branches | Root) or a feat list (Feat, Level): the site draws them as a planner."""
+    text = (LIB / h['id'] / 'doc.md').read_text(encoding='utf-8')
+    out = []
+    for i, b in enumerate(re.split(r'^## .+$', text, flags=re.M)[1:]):
+        for m in re.finditer(r'^\|(.+)\|\n\|[\s|:-]+\|$', b, re.M):
+            head = [c.strip() for c in m.group(1).split('|')]
+            if (head[0] == 'Level' and head[-1].startswith('Root')) or {'Feat', 'Level'} <= set(head):
+                out.append([i, re.sub(r'( domain| path)? tree$', '', h['sections'][i][1])])
+                break
+    h['trees'] = out
+    # pictures of trees are not needed any more
+    drawn = {h['sections'][i][1] for i, _ in out}
+    for x in [x for x in h.get('images', []) if x['at'] in drawn and not x['cut']]:
+        (LIB / h['id'] / x['name']).unlink(missing_ok=True)
+        h['images'].remove(x)
+        print('left out the picture of a tree, the site draws it itself:', x['at'])
+
+
 def find_features(h, secs):
     """Work out which chapter each featured part is in. Without --feature, domains and paths with art are used."""
     text = (LIB / h['id'] / 'doc.md').read_text(encoding='utf-8')
@@ -143,6 +162,7 @@ def rebuild(cat):
             if 'cut' not in x:
                 x['cut'] = is_cutout(LIB / h['id'] / x['name'])
         find_features(h, h['sections'])
+        find_trees(h)
         sec = -1
         for line in doc.read_text(encoding='utf-8').split('\n'):
             if line.startswith('## '):

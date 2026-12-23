@@ -456,3 +456,117 @@ dialog form { border-bottom: 2px solid; border-image: var(--gold) 1; }
 @media (max-width: 40rem) { .stat header { flex-wrap: wrap; gap: .4rem 1rem; } }
 .stat header h4, .sheet h3 span { min-width: 0; overflow-wrap: anywhere; }
 .stat header > span { max-width: 100%; }
+
+/* ---------- feat planner ---------- */
+.planner { --bright: light-dark(var(--ground), var(--accent)); margin: 1.5rem 0 2.5rem; }
+.sheet > .planner { max-width: none; }
+.trees { display: flex; gap: .15rem; overflow-x: auto; margin: 0 calc(var(--pad) * -1) .75rem; padding: 0 calc(var(--pad) - .6rem); scrollbar-width: none; }
+.trees a { flex: none; padding: .6rem .7rem; font: 600 1.2rem/1 var(--display); text-decoration: none; color: var(--ink); background: radial-gradient(circle, var(--trim) 2px, transparent 2.6px) 100% 50% / 6px 6px no-repeat; }
+.trees a:last-child { background: none; }
+.trees [aria-current] { color: var(--mark); text-decoration: underline; text-decoration-color: var(--trim); text-decoration-thickness: 2px; text-underline-offset: .35em; }
+.groups { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: 1.25rem; }
+.groups > span { flex-basis: 100%; font-weight: 700; }
+.groups button, .chip { --cut: polygon(.5rem 0, calc(100% - .5rem) 0, 100% 50%, calc(100% - .5rem) 100%, .5rem 100%, 0 50%); position: relative; isolation: isolate; min-height: 2.5rem; padding: .35rem 1rem; line-height: 1.1; background: var(--trim); clip-path: var(--cut); color: var(--ink); }
+.groups button::before, .chip::before { content: ""; position: absolute; z-index: -1; inset: 1.5px 2px; background: var(--band); clip-path: var(--cut); }
+.groups [aria-pressed=true], .chip.on { color: white; font-weight: 700; }
+.groups [aria-pressed=true]::before, .chip.on::before { background: var(--ground); }
+.groups button:focus-visible, .chip:focus-visible { outline: none; text-decoration: underline; }
+
+.lanes, .nodes { display: grid; grid-template-columns: 1.9rem repeat(var(--cols, 4), minmax(0, 1fr)); column-gap: .35rem; }
+.lanes { position: sticky; top: 3.9rem; z-index: 3; margin: 0 calc(var(--pad) * -1); padding: .55rem var(--pad) .5rem; background: linear-gradient(var(--trim), var(--trim)) 0 100% / 100% 1px no-repeat, var(--sheet); text-align: center; }
+.lanes div:first-child { grid-column: 2; }
+.lanes strong { display: block; font: 600 clamp(1rem, 4.4vw, 1.5rem)/1 var(--display); color: var(--mark); }
+.lanes small { display: none; }
+.board { margin-inline: -.6rem; }
+.field { position: relative; padding-top: 1.1rem; }
+.wires { position: absolute; inset: 0; width: 100%; overflow: visible; pointer-events: none; }
+.wires path { fill: none; stroke: var(--trim); stroke-width: 1.3; opacity: .6; }
+.wires circle { fill: var(--trim); opacity: .8; }
+.wires .either path { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 1.9; opacity: .9; }
+.wires .dim { opacity: .3; }
+.wires .hot path, .wires .on path { stroke: var(--bright); stroke-width: 2.6; opacity: 1; }
+.wires .hot circle, .wires .on circle { fill: var(--bright); opacity: 1; r: 3.4px; }
+.nodes { position: relative; row-gap: 1.75rem; }
+.lvl { grid-column: 1; justify-self: start; display: grid; place-items: center; width: 1.75rem; height: 2.55rem; margin-top: .45rem; font: 600 1.05rem/1 var(--display); color: var(--ink); background: radial-gradient(circle, var(--trim) 1.8px, transparent 2.4px) 50% 0 / 6px 6px no-repeat, radial-gradient(circle, var(--trim) 1.8px, transparent 2.4px) 50% 100% / 6px 6px no-repeat; }
+.node { display: flex; flex-direction: column; align-items: center; justify-self: stretch; align-self: start; padding: 0; min-width: 0; text-align: center; color: var(--ink); scroll-margin-top: 7.5rem; transition: opacity .2s; }
+.stone { display: block; width: 2.4rem; height: 3.5rem; padding: 2px; background: var(--gold); clip-path: var(--gem); transition: transform .15s; }
+.stone > span { display: grid; place-items: center; height: 100%; clip-path: var(--gem); color: var(--accent); background: radial-gradient(circle at 50% 35%, var(--lit), var(--ground) 70%); }
+.stone i { width: .45rem; height: .45rem; border-radius: 50%; background: currentColor; }
+.stone .act { height: .85rem; }
+.node b { margin-top: .3rem; font-size: .9rem; line-height: 1.08; hyphens: auto; overflow-wrap: break-word; max-width: 100%; }
+.node small { display: none; }
+.node em { font-size: .82rem; line-height: 1.1; color: var(--mark); }
+.node:hover .stone { transform: scale(1.08); }
+.node:focus-visible { outline: none; } .node:focus-visible b { text-decoration: underline; text-decoration-thickness: 2px; } .node:focus-visible .stone { transform: scale(1.14); }
+.node.shut .stone { background: color-mix(in oklab, var(--trim) 55%, var(--sheet)); }
+.node.shut .stone > span { background: light-dark(color-mix(in oklab, var(--ground) 30%, white), color-mix(in oklab, var(--ground) 45%, black)); color: light-dark(var(--ground), color-mix(in oklab, var(--accent) 65%, var(--ground))); }
+.node.on .stone { padding: 3px; }
+.node.on .stone > span { background: radial-gradient(circle at 50% 35%, white, var(--accent) 65%); color: var(--deep); }
+.node.cap .stone { width: 3rem; height: 4.4rem; padding: 3px; }
+.node.sel b { color: var(--mark); text-decoration: underline; text-decoration-color: var(--trim); text-decoration-thickness: 2px; }
+.node.sel .stone { transform: scale(1.14); }
+.node.far { opacity: .42; }
+
+.dock { display: flex; align-items: center; gap: .75rem; }
+.dock .count { text-align: left; line-height: 1.15; padding: .4rem 0; white-space: nowrap; }
+.dock .count strong { display: block; font: 600 1.25rem/1.05 var(--display); }
+.dock .count span { font-size: .95rem; text-decoration: underline; text-underline-offset: .15em; }
+.dock ol { display: flex; flex: 1; justify-content: space-between; list-style: none; padding: 0 !important; margin: 0 !important; }
+.dock li { margin: 0 !important; flex: 0 1 1.7rem; }
+.dock li > * { position: relative; isolation: isolate; display: grid; place-items: center; width: 100%; height: 2.2rem; padding: 0; font-size: .82rem; line-height: 1; clip-path: var(--gem); background: color-mix(in oklab, #d9a441 60%, transparent); color: color-mix(in oklab, var(--ground) 25%, white); }
+.dock li > *::before { content: ""; position: absolute; z-index: -1; inset: 1px; clip-path: var(--gem); background: var(--deep); }
+.dock li button { font-weight: 700; color: var(--deep); background: var(--gold); }
+.dock li button::before { inset: 1.5px; background: var(--accent); }
+.info { position: relative; }
+.info .stat { margin-top: 1rem; }
+.info h4 { font-size: 1.6rem; margin: 0 0 .6rem; }
+.shutit { position: absolute; right: -.4rem; top: -.5rem; width: 2.75rem; height: 2.75rem; font-size: 1.9rem; line-height: 1; z-index: 1; }
+.deal { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; min-height: 3.1rem; padding-right: 2.5rem; }
+.deal p { margin: 0; flex: 1 1 11rem; line-height: 1.3; }
+.kin { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin-top: .7rem; }
+.kin > span { font-weight: 700; flex-basis: 4.6rem; } .kin i { font-style: normal; }
+.deeds { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.info .btn { min-height: 2.75rem; padding-inline: 1.25rem; font-size: 1.05rem; }
+.info .time { padding: 0 !important; margin: 0 !important; }
+.info .time li { display: grid; grid-template-columns: 4.6rem 1fr; align-items: baseline; margin: 0; padding: 0 0 .55rem 1.6rem; }
+.info .time li::before { left: .1rem; top: .2rem; width: .8rem; height: 1.15rem; }
+.info .time li::after { left: calc(.5rem - 3.5px); top: 1.45rem; bottom: -.1rem; }
+.info .time li:last-child::after { display: none; }
+.info .time .none::before { background: var(--trim); width: 7px; height: 7px; border-radius: 50%; clip-path: none; left: calc(.5rem - 3.5px); top: .55rem; }
+.info .time .none::after { top: 1.1rem; }
+.info .time small { margin: 0; }
+.info .time button { text-align: left; padding: .1rem 0; font-weight: 700; text-decoration: underline; text-decoration-color: var(--trim); text-underline-offset: .18em; }
+.info .time .none span { color: color-mix(in oklab, var(--ink) 65%, var(--sheet)); }
+.astable { margin-bottom: 2rem; }
+
+/* narrow: the route bar sticks to the bottom and the panel opens above it */
+@media (max-width: 75.99rem) {
+  .side { position: sticky; bottom: 0; z-index: 4; margin: 1.5rem calc(var(--pad) * -1) 0; }
+  .dock { padding: .5rem var(--pad) max(.5rem, env(safe-area-inset-bottom)); background: var(--ground); color: white; border-top: 2px solid; border-image: var(--gold) 1; }
+  .info { display: none; position: absolute; inset: auto 0 100%; max-height: 54dvh; overflow: auto; overscroll-behavior: contain; padding: 1.1rem var(--pad) 1.25rem; background: var(--sheet); border-top: 3px solid; border-image: var(--gold) 1; box-shadow: 0 -1rem 2rem color-mix(in oklab, var(--deep) 30%, transparent); }
+  .opened .info { display: block; }
+  .shutit { position: sticky; float: right; top: -.6rem; right: 0; margin: -.6rem -.6rem 0 0; background: var(--sheet); }
+}
+@media (min-width: 48rem) {
+  .lanes small { display: block; line-height: 1.15; margin-top: .2rem; }
+  .node b { font-size: 1.05rem; }
+  .node small { display: block; font-size: .95rem; line-height: 1.2; margin-top: .15rem; padding: 0 .3rem; color: color-mix(in oklab, var(--ink) 80%, var(--sheet)); }
+  .lanes, .nodes { column-gap: 1.1rem; }
+  .stone { width: 2.9rem; height: 4.2rem; } .node.cap .stone { width: 3.5rem; height: 5.1rem; }
+  .nodes { row-gap: 2.1rem; }
+  .board { margin-inline: 0; }
+}
+@media (min-width: 76rem) {
+  .desk { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: 2.5rem; align-items: start; }
+  .lanes { margin: 0; padding-inline: 0; }
+  .side { position: sticky; top: 5rem; max-height: calc(100dvh - 6rem); display: flex; flex-direction: column; background: var(--band); padding: 1rem 1.25rem; background: var(--gold) 0 0 / 100% 2px no-repeat, var(--gold) 0 100% / 100% 2px no-repeat, var(--band); }
+  .dock { flex-wrap: wrap; gap: .3rem; padding-bottom: .8rem; }
+  .dock .count span { display: none; } .dock ol { flex-basis: 100%; }
+  .dock li > span { color: var(--ink); } .dock li > span::before { background: var(--sheet); }
+  .info { overflow: auto; padding: .5rem .25rem .25rem 0; min-height: 12rem; }
+  .shutit { right: 0; top: 0; } .info h4 ~ .shutit, .side .info:has(> h4) .shutit { display: none; }
+}
+
+/* names cover the wires that pass behind them */
+.node b, .node small, .node em { position: relative; background: var(--sheet); box-shadow: 0 0 0 2px var(--sheet); }
+.field { overflow-x: clip; }

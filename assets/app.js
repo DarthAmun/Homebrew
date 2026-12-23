@@ -1,4 +1,5 @@
 import { marked } from './marked.js';
+import { readTree, mount } from './planner.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const main = $('#main');
@@ -166,6 +167,12 @@ function groups() {
   return null;
 }
 
+function lastTree(h) { // the tree this player looked at last, or the first one
+  const slugs = h.trees.map(t => h.sections[t[0]][0]);
+  let s; try { s = localStorage.getItem(`tree:${h.id}`); } catch {}
+  return slugs.includes(s) ? s : slugs[0];
+}
+
 function showcase(h) {
   paint(h);
   document.title = `${h.title} – DarthAmun's Homebrew`;
@@ -188,6 +195,7 @@ function showcase(h) {
       ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
       <div class="acts">
         <a class="btn" href="#/${h.id}/read/${h.sections[0][0]}">Read it</a>
+        ${h.trees?.length ? `<a class="btn quiet" href="#/${h.id}/read/${lastTree(h)}">Plan feats</a>` : ''}
         ${h.files.length ? `<a class="btn quiet" href="#downloads" data-jump="downloads">Downloads</a>` : ''}
       </div>
     </div>
@@ -328,6 +336,11 @@ async function reader(h, slug, find) {
     document.body.className = 'read'; return;
   }
   document.body.className = 'read';
+  // a chapter with a feat tree or feat list shows the planner in place of its table
+  const T = (h.trees || []).some(t => t[0] === i) ? readTree(h, i, parts) : null;
+  const body = !T ? render(parts[i], h) : `${render(T.before, h)}<section class="planner"></section>${T.table ? `<details class="astable"><summary>Show as a table</summary>${render(T.table, h)}</details>` : ''}${render(T.after, h)}`;
+  const route = find?.startsWith('~') ? find.slice(1) : '';
+  if (route) find = '';
   const step = (s, dir) => s ? `<a class="${dir}" href="#/${h.id}/read/${s[0]}"><span>${dir === 'prev' ? 'Previous' : 'Next'}</span>${esc(s[1])}</a>` : '<span></span>';
   const item = (s, t) => `<li><a href="#/${h.id}/read/${s.slug}" ${s.i === i ? 'aria-current="page"' : ''}>${esc(t)}</a></li>`;
   const toc = chapters(h).map(x => x.items ? `<li class="set"><details ${x.items.some(p => p.i === i) ? 'open' : ''}><summary>${esc(x.name)}</summary><ol>${x.items.map(p => item(p, p.part)).join('')}</ol></details></li>` : item(x, x.title)).join('');
@@ -339,12 +352,13 @@ async function reader(h, slug, find) {
     </aside>
     <div class="sheet">
       <header class="opening">${hero && hero.cut !== false ? `<img src="${imgUrl(h, hero)}" width="${hero.w}" height="${hero.h}" alt="">` : ''}<h1>${esc(title)}</h1>${RULE}</header>
-      ${hero && hero.cut === false ? plate(h, hero) : ''}${render(parts[i], h)}
+      ${hero && hero.cut === false ? plate(h, hero) : ''}${body}
       <nav class="steps" aria-label="Chapters">${step(h.sections[i - 1], 'prev')}${step(h.sections[i + 1], 'next')}</nav>
     </div>
   </div>`;
   const on = $('.toc [aria-current]'), box = $('.toc .list');
   if (on && box) box.scrollTop = on.offsetTop - 120;
+  if (T) mount($('.planner'), T, h, i, { esc, glyph, render, toast, ICON }, route);
   const target = find && document.getElementById('s-' + find);
   if (target) { target.scrollIntoView({ block: 'start' }); target.classList.add('found'); }
   else scrollTo(0, 0);

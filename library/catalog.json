@@ -228,6 +228,12 @@
      "hash": "fcbe5b9880",
      "cut": true
     }
+   ],
+   "trees": [
+    [
+     8,
+     "Delvewright feats"
+    ]
    ]
   },
   {
@@ -588,14 +594,6 @@
      "cut": true
     },
     {
-     "at": "Water domain tree",
-     "name": "img-water-domain-tree.webp",
-     "w": 932,
-     "h": 1200,
-     "hash": "e1f222e9c6",
-     "cut": false
-    },
-    {
      "at": "Fire domain",
      "name": "img-fire-domain.webp",
      "w": 961,
@@ -610,14 +608,6 @@
      "h": 665,
      "hash": "cbb250b13d",
      "cut": true
-    },
-    {
-     "at": "Fire domain tree",
-     "name": "img-fire-domain-tree.webp",
-     "w": 1033,
-     "h": 1200,
-     "hash": "5e8d4dba85",
-     "cut": false
     },
     {
      "at": "Sand domain",
@@ -636,14 +626,6 @@
      "cut": true
     },
     {
-     "at": "Sand domain tree",
-     "name": "img-sand-domain-tree.webp",
-     "w": 1017,
-     "h": 1200,
-     "hash": "f6f0b20dc8",
-     "cut": false
-    },
-    {
      "at": "Ice domain",
      "name": "img-ice-domain.webp",
      "w": 1200,
@@ -658,14 +640,6 @@
      "h": 695,
      "hash": "6300437b59",
      "cut": true
-    },
-    {
-     "at": "Ice domain tree",
-     "name": "img-ice-domain-tree.webp",
-     "w": 967,
-     "h": 1200,
-     "hash": "51c6292fb5",
-     "cut": false
     },
     {
      "at": "Gravity domain",
@@ -684,14 +658,6 @@
      "cut": true
     },
     {
-     "at": "Gravity domain tree",
-     "name": "img-gravity-domain-tree.webp",
-     "w": 1018,
-     "h": 1200,
-     "hash": "c6239638ee",
-     "cut": false
-    },
-    {
      "at": "Wood domain",
      "name": "img-wood-domain.webp",
      "w": 641,
@@ -706,14 +672,6 @@
      "h": 627,
      "hash": "31d60baba3",
      "cut": true
-    },
-    {
-     "at": "Wood domain tree",
-     "name": "img-wood-domain-tree.webp",
-     "w": 992,
-     "h": 1200,
-     "hash": "7c32c0cef4",
-     "cut": false
     },
     {
      "at": "Lightning domain",
@@ -732,14 +690,6 @@
      "cut": true
     },
     {
-     "at": "Lightning domain tree",
-     "name": "img-lightning-domain-tree.webp",
-     "w": 1004,
-     "h": 1200,
-     "hash": "a205d72b02",
-     "cut": false
-    },
-    {
      "at": "Time domain",
      "name": "img-time-domain.webp",
      "w": 522,
@@ -754,14 +704,6 @@
      "h": 673,
      "hash": "156911f781",
      "cut": true
-    },
-    {
-     "at": "Time domain tree",
-     "name": "img-time-domain-tree.webp",
-     "w": 1018,
-     "h": 1200,
-     "hash": "e5feb4fe30",
-     "cut": false
     },
     {
      "at": "Fate domain",
@@ -780,14 +722,6 @@
      "cut": true
     },
     {
-     "at": "Fate domain tree",
-     "name": "img-fate-domain-tree.webp",
-     "w": 978,
-     "h": 1200,
-     "hash": "441edf022f",
-     "cut": false
-    },
-    {
      "at": "Mimic domain",
      "name": "img-mimic-domain.webp",
      "w": 721,
@@ -802,14 +736,6 @@
      "h": 449,
      "hash": "adb693f83d",
      "cut": true
-    },
-    {
-     "at": "Mimic domain tree",
-     "name": "img-mimic-domain-tree.webp",
-     "w": 966,
-     "h": 1200,
-     "hash": "eb67fea813",
-     "cut": false
     },
     {
      "at": "Slime domain",
@@ -828,14 +754,6 @@
      "cut": true
     },
     {
-     "at": "Slime domain tree",
-     "name": "img-slime-domain-tree.webp",
-     "w": 1006,
-     "h": 1200,
-     "hash": "673fc20e6a",
-     "cut": false
-    },
-    {
      "at": "Strings domain",
      "name": "img-strings-domain.webp",
      "w": 575,
@@ -850,14 +768,6 @@
      "h": 726,
      "hash": "5fce1d8de4",
      "cut": true
-    },
-    {
-     "at": "Strings domain tree",
-     "name": "img-strings-domain-tree.webp",
-     "w": 979,
-     "h": 1200,
-     "hash": "e23ea39682",
-     "cut": false
     },
     {
      "at": "Ghost domain",
@@ -876,14 +786,6 @@
      "cut": true
     },
     {
-     "at": "Ghost domain tree",
-     "name": "img-ghost-domain-tree.webp",
-     "w": 1019,
-     "h": 1200,
-     "hash": "53e8ec3ca4",
-     "cut": false
-    },
-    {
      "at": "Virus domain",
      "name": "img-virus-domain.webp",
      "w": 947,
@@ -898,14 +800,6 @@
      "h": 600,
      "hash": "ab82401ea0",
      "cut": true
-    },
-    {
-     "at": "Virus domain tree",
-     "name": "img-virus-domain-tree.webp",
-     "w": 1005,
-     "h": 1200,
-     "hash": "1e9567818c",
-     "cut": false
     },
     {
      "at": "Stars domain",
@@ -924,14 +818,6 @@
      "cut": true
     },
     {
-     "at": "Stars domain tree",
-     "name": "img-stars-domain-tree.webp",
-     "w": 1061,
-     "h": 1200,
-     "hash": "d4e2ed3246",
-     "cut": false
-    },
-    {
      "at": "Seals domain",
      "name": "img-seals-domain.webp",
      "w": 994,
@@ -948,14 +834,6 @@
      "cut": true
     },
     {
-     "at": "Seals domain tree",
-     "name": "img-seals-domain-tree.webp",
-     "w": 1019,
-     "h": 1200,
-     "hash": "c928738dcd",
-     "cut": false
-    },
-    {
      "at": "Curse domain",
      "name": "img-curse-domain.webp",
      "w": 705,
@@ -970,14 +848,6 @@
      "h": 730,
      "hash": "0ba590d615",
      "cut": true
-    },
-    {
-     "at": "Curse domain tree",
-     "name": "img-curse-domain-tree.webp",
-     "w": 966,
-     "h": 1200,
-     "hash": "168d137bb3",
-     "cut": false
     }
    ],
    "status": "playtest",
@@ -1190,6 +1060,76 @@
      "Curse domain",
      "Curse@48,26"
     ]
+   ],
+   "trees": [
+    [
+     5,
+     "Water"
+    ],
+    [
+     8,
+     "Fire"
+    ],
+    [
+     11,
+     "Sand"
+    ],
+    [
+     14,
+     "Ice"
+    ],
+    [
+     17,
+     "Gravity"
+    ],
+    [
+     20,
+     "Wood"
+    ],
+    [
+     23,
+     "Lightning"
+    ],
+    [
+     26,
+     "Time"
+    ],
+    [
+     29,
+     "Fate"
+    ],
+    [
+     32,
+     "Mimic"
+    ],
+    [
+     35,
+     "Slime"
+    ],
+    [
+     38,
+     "Strings"
+    ],
+    [
+     41,
+     "Ghost"
+    ],
+    [
+     44,
+     "Virus"
+    ],
+    [
+     47,
+     "Stars"
+    ],
+    [
+     50,
+     "Seals"
+    ],
+    [
+     53,
+     "Curse"
+    ]
    ]
   },
   {
@@ -1351,7 +1291,8 @@
      "Ossuary"
     ]
    ],
-   "featureTitle": "Ready to run"
+   "featureTitle": "Ready to run",
+   "trees": []
   },
   {
    "id": "shaman",
@@ -1670,7 +1611,13 @@
      "Confluence@36"
     ]
    ],
-   "featureTitle": "Rites"
+   "featureTitle": "Rites",
+   "trees": [
+    [
+     7,
+     "Shaman feats"
+    ]
+   ]
   },
   {
    "id": "monstrumologist",
@@ -1864,7 +1811,13 @@
      "Grafter"
     ]
    ],
-   "featureTitle": "Studies"
+   "featureTitle": "Studies",
+   "trees": [
+    [
+     6,
+     "Class feats"
+    ]
+   ]
   },
   {
    "id": "soulbow",
@@ -2055,14 +2008,6 @@
      "cut": true
     },
     {
-     "at": "Soulbow feat tree",
-     "name": "img-soulbow-feat-tree.webp",
-     "w": 942,
-     "h": 1200,
-     "hash": "546be18375",
-     "cut": false
-    },
-    {
      "at": "Soulbow items",
      "name": "img-soulbow-items.webp",
      "w": 1200,
@@ -2151,6 +2096,12 @@
     [
      "Bloom path",
      "Bloom@46"
+    ]
+   ],
+   "trees": [
+    [
+     12,
+     "Soulbow feat"
     ]
    ]
   },
@@ -2326,7 +2277,8 @@
      "Catalog@50"
     ]
    ],
-   "featureTitle": "Inside"
+   "featureTitle": "Inside",
+   "trees": []
   },
   {
    "id": "conduit-bestiary",
@@ -3014,7 +2966,8 @@
      "Seals@50,42"
     ]
    ],
-   "featureTitle": "Masters of the domains"
+   "featureTitle": "Masters of the domains",
+   "trees": []
   },
   {
    "id": "cultivator",
@@ -3341,6 +3294,12 @@
     [
      "Path: Tribulation",
      "Tribulation@50"
+    ]
+   ],
+   "trees": [
+    [
+     4,
+     "Cultivator feats"
     ]
    ]
   }
